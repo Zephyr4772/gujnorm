@@ -79,3 +79,22 @@ through the identical pipeline as a third arm, `gujnorm_v010`:
 - **Reporting:** both comparisons are reported side by side. The held-out arm (raw vs v0.1.0) is the answer to "does
   this approach generalise to unseen text". The v0.1.1 arm is the answer to "what does the current code do". No rule in
   either version is changed.
+
+## Addendum B (15 Dec 2026, written before any fresh-test audio was generated): out-of-sample test of the current code
+**Why.** Addendum A showed that v0.1.1 is not independent of the benchmark. The only test of the current code is text
+that no gujnorm version was written against.
+
+**Data.** 66 real Gujarati news sentences with numbers, from `mteb/GujaratiNewsClassification` (MIT), pinned revision
+`7f43891`, sampled per category with seed 20261215 by `fresh_sample.py`: time 4 (all the corpus has), unit 10,
+range 8, percent 12, decimal 12, money 12, other 8. Frozen in commit `cbb2456` before any gujnorm version was run on it.
+Accepted readings (`fresh/refs_fresh.py`) were frozen in `d142a72`, also before any gujnorm run, by the same drafting
+process as `refs.py`. They have not been reviewed by a native speaker.
+
+**Arms.** `raw`; `gujnorm` = v0.1.1 at commit `65d8d92` (the current code: **primary**); `gujnorm_v010` = v0.1.0 at
+`3646f4b` (secondary). The same TTS settings, voices and 2 samples per arm per voice for each sentence an arm changes.
+Same STT (Saaras v4 batch, verbatim, 2 passes) and the same scoring rules 1–7, with per-category tables in place of the
+benchmark domains.
+
+**Reporting.** The primary result is raw vs v0.1.1, overall and per category, with CI, permutation test and audit.
+Every sentence that is worse beyond sample noise is listed, including product names and model numbers ("Nokia 8.1",
+"2.0", "5G"), where a normaliser can do harm. Nothing in gujnorm or in the readings is changed after seeing results.
