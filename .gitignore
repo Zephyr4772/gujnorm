@@ -17,3 +17,8 @@ BENCH_REFS_REVIEW.md
 keys.txt
 benchmark/translit_cache.json
 benchmark/results/transcripts.json
+review/key.json
+review/key.json
+review/audio/
+review/index.html
+review/answers.json.bak

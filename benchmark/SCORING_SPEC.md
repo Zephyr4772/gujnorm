@@ -98,3 +98,22 @@ benchmark domains.
 **Reporting.** The primary result is raw vs v0.1.1, overall and per category, with CI, permutation test and audit.
 Every sentence that is worse beyond sample noise is listed, including product names and model numbers ("Nokia 8.1",
 "2.0", "5G"), where a normaliser can do harm. Nothing in gujnorm or in the readings is changed after seeing results.
+
+## Addendum C (16 Dec 2026, written before the native-speaker review was done): how the review is applied
+**Review.** The native speaker (the author) reviews, without being shown which arm or voice produced anything
+(`review/build_review.py`):
+- **Part A:** every accepted reading of every span in a sentence that some gujnorm version changes (160 spans, 486
+  readings, benchmark and news set). Each reading is unticked if wrong, and missing correct readings are added.
+- **Part B:** blind A/B listening on the 11 sentences that were worse beyond noise (raw vs v0.1.1, one voice, sample 1,
+  random order, with the key kept out of the page).
+- **Part C:** three policy questions: literal decimals, English readings in code-mixed text, and "rupees".
+
+**Application.** No result above is replaced:
+1. The pre-registered results stay the headline.
+2. The review produces **reviewed references**: rejected readings removed, added readings included. If Part C says
+   "rupees" is correct, રૂપીસ/રૂપીઝ forms are added to every ₹ span. If it says literal decimals are not correct, the
+   readings unticked in Part A already carry that decision.
+3. All three comparisons are re-scored with the reviewed references and reported next to the headline as
+   "native-reviewed readings".
+4. Part B is reported as counts (gujnorm correct / raw correct / both / neither), with the key published afterwards.
+5. gujnorm is not changed.

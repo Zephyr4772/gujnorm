@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="gu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gujarati readings review</title>
+<style>
+  :root { --bg:#fafaf9; --card:#fff; --ink:#1c1917; --muted:#57534e; --line:#e7e5e4; --accent:#4338ca; --bad:#b91c1c; --ok:#15803d; --hl:#fef3c7; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#141414; --card:#1e1e1e; --ink:#f5f5f4; --muted:#a8a29e; --line:#333; --accent:#818cf8; --bad:#f87171; --ok:#4ade80; --hl:#4a3b10; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.55 system-ui, "Noto Sans Gujarati", sans-serif; }
+  main { max-width:860px; margin:0 auto; padding:24px 16px 120px; }
+  h1 { font-size:1.4rem; margin:0 0 6px; } h2 { font-size:1.1rem; margin:28px 0 8px; }
+  .muted { color:var(--muted); font-size:.9rem; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px 14px; margin:10px 0; }
+  .sent { font-size:1.05rem; margin-bottom:8px; } mark { background:var(--hl); color:inherit; padding:0 2px; border-radius:3px; }
+  label.r { display:flex; gap:8px; align-items:flex-start; padding:3px 0; cursor:pointer; }
+  label.r.off span { text-decoration:line-through; color:var(--bad); }
+  input[type=text] { width:100%; padding:6px 8px; border:1px solid var(--line); border-radius:6px; background:var(--bg); color:var(--ink); font:inherit; }
+  .bar { position:fixed; bottom:0; left:0; right:0; background:var(--card); border-top:1px solid var(--line); padding:10px 16px; display:flex; gap:12px; align-items:center; justify-content:center; flex-wrap:wrap; }
+  button { font:inherit; padding:8px 14px; border-radius:8px; border:1px solid var(--accent); background:var(--accent); color:#fff; cursor:pointer; }
+  button.ghost { background:transparent; color:var(--accent); }
+  .opts { display:flex; gap:14px; flex-wrap:wrap; margin-top:6px; }
+  .tag { font-size:.75rem; color:var(--muted); }
+  audio { width:100%; margin:4px 0; }
+  .grid2 { display:grid; grid-template-columns:1fr 1fr; gap:10px; } @media (max-width:600px) { .grid2 { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Gujarati readings review</h1>
+  <p class="muted">About 25 minutes. Your answers save automatically in this browser. When you finish, press <b>Download answers</b>
+  and save the file as <code>D:\sarvam-gujarati\review\answers.json</code>. Nothing here says which voice or which system said what.</p>
+
+  <h2>Part C · 3 questions (1 minute)</h2>
+  <div class="card" id="policy"></div>
+
+  <h2>Part B · Listen (11 pairs, about 5 minutes)</h2>
+  <p class="muted">For each sentence, play A and B. Which one reads the <b>numbers</b> correctly, the way a Gujarati speaker would say them?</p>
+  <div id="listen"></div>
+
+  <h2>Part A · Accepted readings (about 20 minutes)</h2>
+  <p class="muted">Each card shows a sentence with the number highlighted, and the readings that count as <b>correct</b> when a voice says it.
+  Everything starts ticked. <b>Untick</b> anything that is wrong Gujarati (a wrong value, a word nobody uses, a wrong form). If a
+  correct reading is missing, type it in the box (more than one: separate with <b>;</b>). English words in a reading are fine where the
+  sentence itself mixes in English.</p>
+  <div id="items"></div>
+</main>
+<div class="bar"><span id="progress" class="muted"></span><button onclick="download()">Download answers</button><button class="ghost" onclick="if(confirm('Clear all answers?')){localStorage.removeItem(KEY);location.reload()}">Reset</button></div>
+<script>
+const DATA = __DATA__;
+const KEY = "guj_review_v1";
+let ans = {}; try { ans = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) { ans = {}; }
+ans.off = ans.off || {}; ans.add = ans.add || {}; ans.listen = ans.listen || {}; ans.policy = ans.policy || {}; ans.seen = ans.seen || {};
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(ans)); } catch (e) {} progress(); };
+const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]));
+
+const POLICY = [
+  ["literal", "Should a literal decimal reading like \"એક દશાંશ પાંચ લાખ\" (for ₹1.5 લાખ) count as correct (not natural, but not wrong)?"],
+  ["english", "In sentences that already mix English, should English readings (\"percent\", \"PM\", \"one point five GB\") count as correct?"],
+  ["rupees", "Should the English word \"rupees\" (heard as રૂપીસ / રૂપીઝ) count as correct Gujarati for ₹?"]];
+document.getElementById("policy").innerHTML = POLICY.map(([k, q]) =>
+  `<div style="margin:6px 0"><div>${esc(q)}</div><div class="opts">${["yes","no","unsure"].map(v =>
+  `<label><input type="radio" name="p_${k}" value="${v}" ${ans.policy[k]===v?"checked":""} onchange="ans.policy['${k}']=this.value;save()"> ${v}</label>`).join("")}</div></div>`).join("");
+
+document.getElementById("listen").innerHTML = DATA.listen.map(q => `
+  <div class="card"><div class="sent">${esc(q.sentence)}</div>
+  <div class="grid2"><div><b>A</b><audio controls preload="none" src="audio/${q.A}"></audio></div>
+  <div><b>B</b><audio controls preload="none" src="audio/${q.B}"></audio></div></div>
+  <div class="opts">${[["A","A is correct, B is not"],["B","B is correct, A is not"],["both","both correct"],["neither","neither correct"]].map(([v,t]) =>
+  `<label><input type="radio" name="${q.id}" value="${v}" ${ans.listen[q.id]===v?"checked":""} onchange="ans.listen['${q.id}']=this.value;save()"> ${t}</label>`).join("")}</div>
+  <input type="text" placeholder="optional note" value="${esc(ans.listen[q.id+'_note']||'')}" oninput="ans.listen['${q.id}_note']=this.value;save()"></div>`).join("");
+
+document.getElementById("items").innerHTML = DATA.items.map((it, n) => {
+  const s = esc(it.sentence).replace(esc(it.span), `<mark>${esc(it.span)}</mark>`);
+  const rs = it.readings.map((r, j) => {
+    const id = `${it.id}|${j}`; const off = !!ans.off[id];
+    return `<label class="r ${off?'off':''}"><input type="checkbox" ${off?'':'checked'} onchange="toggle('${esc(id)}',this)"><span>${esc(r)}</span></label>`; }).join("");
+  return `<div class="card" id="c${n}"><div class="tag">${n+1} / ${DATA.items.length} · ${it.set}</div><div class="sent">${s}</div>${rs}
+    <input type="text" placeholder="missing correct reading(s), separated by ;" value="${esc(ans.add[it.id]||'')}" oninput="ans.add['${esc(it.id)}']=this.value;save()"></div>`;
+}).join("");
+
+function toggle(id, el) { if (el.checked) delete ans.off[id]; else ans.off[id] = true; el.parentElement.classList.toggle("off", !el.checked); save(); }
+const obs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { ans.seen[e.target.id] = 1; save(); } }), {threshold: .6});
+document.querySelectorAll("#items .card").forEach(c => obs.observe(c));
+function progress() {
+  const l = DATA.listen.filter(q => ans.listen[q.id]).length, p = POLICY.filter(([k]) => ans.policy[k]).length;
+  document.getElementById("progress").textContent = `Questions ${p}/3 · Listening ${l}/${DATA.listen.length} · Readings seen ${Object.keys(ans.seen).length}/${DATA.items.length} · unticked ${Object.keys(ans.off).length}`;
+}
+progress();
+function download() {
+  const out = { ...ans, items: DATA.items.map(it => ({ id: it.id, span: it.span, readings: it.readings,
+    rejected: it.readings.filter((r, j) => ans.off[`${it.id}|${j}`]), added: (ans.add[it.id] || "").split(";").map(s => s.trim()).filter(Boolean) })),
+    saved_at: new Date().toISOString() };
+  const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(out, null, 1)], {type: "application/json"}));
+  a.download = "answers.json"; a.click();
+}
+</script>
+</body>
+</html>
