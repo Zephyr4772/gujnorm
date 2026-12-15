@@ -314,7 +314,9 @@ def main():
     results["undetermined_verbatim"] = undetermined_counts(head)
     results["permutation_verbatim"] = permutation_test(head)
     results["repeatability_verbatim"] = repeatability(res, refs, T["verbatim_1"], T["verbatim_2"])
-    md.append(table(results["headline_verbatim"], "Headline: Saaras v4 verbatim (pass 1), undetermined clips left out"))
+    md.append(table(results["headline_verbatim"], "Current code, gujnorm v0.1.1 (out of sample on this set): Saaras v4 verbatim (pass 1)"
+                    if custom else "Current code, gujnorm v0.1.1 (NOT held out: rules partly written after reading the benchmark text): "
+                    "Saaras v4 verbatim (pass 1)"))
 
     sens = {"verbatim_2": ("verbatim_2", False), "transcribe": ("transcribe", False),
             "codemix": ("codemix", False), "verbatim_1, digits scored as is": ("verbatim_1", True)}
@@ -378,6 +380,7 @@ def main():
             "markers": markers(res_h, refs_h, T["verbatim_1"]),
             "n_changed": sum(v010.values())}
         md.insert(0, table(results["heldout_v010"]["summary"],
+                           "gujnorm v0.1.0 (@3646f4b; both versions are out of sample on this set), verbatim pass 1" if custom else
                            "Held-out: gujnorm v0.1.0 (@3646f4b, written before the benchmark was downloaded), verbatim pass 1"))
         (out_dir / "clip_scores_verbatim_heldout.json").write_text(json.dumps(head_h, ensure_ascii=False, indent=0),
                                                                    encoding="utf-8")

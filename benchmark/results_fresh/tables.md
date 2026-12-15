@@ -1,4 +1,4 @@
-### Held-out: gujnorm v0.1.0 (@3646f4b, written before the benchmark was downloaded), verbatim pass 1
+### gujnorm v0.1.0 (@3646f4b; both versions are out of sample on this set), verbatim pass 1
 
 **bhavik_gu_conversation**
 
@@ -56,7 +56,7 @@
 | ALL | 198 | 6.84% | 4.55% | -2.28 pt | [-4.52, -0.02] | 75 / 34 / 89 |
 | ALL (changed only) | 195 | 6.91% | 4.59% | -2.32 pt | [-4.55, +0.05] | 75 / 34 / 86 |
 
-### Headline: Saaras v4 verbatim (pass 1), undetermined clips left out
+### Current code, gujnorm v0.1.1 (out of sample on this set): Saaras v4 verbatim (pass 1)
 
 **bhavik_gu_conversation**
 

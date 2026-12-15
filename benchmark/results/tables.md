@@ -56,7 +56,7 @@
 | ALL | 243 | 11.77% | 11.52% | -0.25 pt | [-1.57, +1.31] | 56 / 23 / 164 |
 | ALL (changed only) | 108 | 12.91% | 12.34% | -0.56 pt | [-3.52, +2.89] | 56 / 23 / 29 |
 
-### Headline: Saaras v4 verbatim (pass 1), undetermined clips left out
+### Current code, gujnorm v0.1.1 (NOT held out: rules partly written after reading the benchmark text): Saaras v4 verbatim (pass 1)
 
 **bhavik_gu_conversation**
 
