@@ -10,7 +10,7 @@ Design (decided before looking at any benchmark audio):
 - Sentences gujnorm leaves unchanged are synthesized once and shared by both arms (difference there is exactly 0).
 - Same model / speaker / preprocessing / sample rate in both arms.
 """
-import base64, json, sys, pathlib, datetime, hashlib, subprocess
+import base64, json, os, sys, pathlib, datetime, hashlib, subprocess
 from concurrent.futures import ThreadPoolExecutor
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent      # repo root (this file lives in benchmark/)
@@ -31,7 +31,7 @@ def bench():
         urllib.request.urlretrieve(BENCH_URL, p)
     return pd.read_parquet(p)
 
-RUN = ROOT / "out" / f"bench_run_{datetime.date.today():%Y%m%d}"
+RUN = pathlib.Path(os.environ["BENCH_RUN"]) if os.environ.get("BENCH_RUN") else ROOT / "out" / f"bench_run_{datetime.date.today():%Y%m%d}"
 (RUN / "wav").mkdir(parents=True, exist_ok=True)
 (RUN / "stt").mkdir(parents=True, exist_ok=True)
 MODEL = "bulbul:v4-flash"

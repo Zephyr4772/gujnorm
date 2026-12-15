@@ -17,13 +17,16 @@ GROUP = 20   # the batch API accepts at most 20 files per job
 
 def run_pass(run, name):
     out = run / "batch" / f"{name}.json"
-    if out.exists():
-        print(f"{name}: done already"); return
+    result = json.loads(out.read_text(encoding="utf-8")) if out.exists() else {}   # incremental: keep what is done
     mode = name.split("_")[0]
-    wavs = sorted((run / "wav").glob("*.wav"))
-    used = {r["wav"] for r in json.loads((run / "transcripts.json").read_text(encoding="utf-8"))}
-    wavs = [w for w in wavs if w.name in used]            # the benchmark clips only (not the quick fresh-check clips)
-    result = {}
+    used = set()
+    for f in ("transcripts.json", "transcripts_heldout.json"):    # benchmark clips only (not the fresh-check clips)
+        if (run / f).exists():
+            used |= {r["wav"] for r in json.loads((run / f).read_text(encoding="utf-8"))}
+    wavs = [w for w in sorted((run / "wav").glob("*.wav")) if w.name in used and w.name not in result]
+    if not wavs:
+        print(f"{name}: done already"); return
+    print(f"{name}: {len(wavs)} clips to transcribe", flush=True)
 
     def one_job(part):
         job = sv.retry(lambda: sv.client.speech_to_text_job.create_job(model="saaras:v4", mode=mode,

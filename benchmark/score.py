@@ -240,6 +240,27 @@ def audit(rows, res, transcripts, sents):
     return sorted(out, key=lambda a: -(np.mean(a["cer_gujnorm"]) - np.mean(a["cer_raw"])))
 
 
+MARKERS = {
+    "english_rupees": r"રૂપીસ|રૂપીઝ",
+    "percent": r"પર્સેન્ટ|પરસેન્ટ",
+    "decimal_word": r"દશાંશ|પોઇન્ટ|પોઈન્ટ",
+    "oclock_twice": r"વાગ્યે \S+ મિનિટ વાગ્યે",
+}
+
+
+def markers(res, refs, transcripts):
+    """Count specific misreadings in the transcripts of changed sentences, per arm (all voices and samples)."""
+    c = {k: {"raw": 0, "gujnorm": 0} for k in MARKERS}
+    n = {"raw": 0, "gujnorm": 0}
+    for r in res:
+        if not refs[r["i"]]["changed"] or r["arm"] not in n:
+            continue
+        n[r["arm"]] += 1
+        for k, p in MARKERS.items():
+            c[k][r["arm"]] += len(re.findall(p, transcripts[r["wav"]]))
+    return {"clips": n, "counts": c}
+
+
 def table(summary, title):
     lines = [f"### {title}"]
     for v, tab in summary.items():
@@ -313,6 +334,32 @@ def main():
     md.append(f"- post-hoc (not headline): with 'ચાર વત્તા બે' accepted for #76, all voices STEM Δ "
               f"{ph['STEM']['delta']*100:+.2f} pt [{ph['STEM']['ci95'][0]*100:+.2f}, {ph['STEM']['ci95'][1]*100:+.2f}], "
               f"better/worse/same {ph['STEM']['better']}/{ph['STEM']['worse']}/{ph['STEM']['same']}")
+
+    results["markers_v011"] = markers(res, refs, T["verbatim_1"])
+
+    # Held-out arm (SCORING_SPEC addendum A): gujnorm v0.1.0 @3646f4b, written before the benchmark was downloaded.
+    if (run / "transcripts_heldout.json").exists():
+        held = json.loads((run / "transcripts_heldout.json").read_text(encoding="utf-8"))
+        v010 = {s["i"]: s["v010_changed"] for s in json.loads((run / "sentences_v010.json").read_text(encoding="utf-8"))}
+        raw_rows = {(r["i"], r["voice"], r["sample"]): r for r in res + held if r["arm"] == "raw"}
+        res_h = list(raw_rows.values()) + [{**r, "arm": "gujnorm"} for r in held if r["arm"] == "gujnorm_v010"]
+        refs_h = {i: {**R, "changed": v010[i]} for i, R in refs.items()}
+        for i, ch in v010.items():                     # an unchanged sentence: its raw clip(s) stand for both arms
+            if not ch:
+                res_h = [r for r in res_h if not (r["i"] == i and r["sample"] == 2)]
+        head_h = clip_scores(res_h, refs_h, T["verbatim_1"])
+        results["heldout_v010"] = {
+            "summary": summarise(head_h, voices), "undetermined": undetermined_counts(head_h),
+            "permutation": permutation_test(head_h),
+            "verbatim_2": summarise(clip_scores(res_h, refs_h, T["verbatim_2"]), voices)["all voices"],
+            "audit": [{k: a[k] for k in ("i", "voice", "cat", "cer_raw", "cer_gujnorm")}
+                      for a in audit(head_h, res_h, T["verbatim_1"], sdict)],
+            "markers": markers(res_h, refs_h, T["verbatim_1"]),
+            "n_changed": sum(v010.values())}
+        md.insert(0, table(results["heldout_v010"]["summary"],
+                           "Held-out: gujnorm v0.1.0 (@3646f4b, written before the benchmark was downloaded), verbatim pass 1"))
+        (out_dir / "clip_scores_verbatim_heldout.json").write_text(json.dumps(head_h, ensure_ascii=False, indent=0),
+                                                                   encoding="utf-8")
 
     # transcripts of every clip and pass, keyed by benchmark sentence index (no benchmark text copied)
     export = [{"i": r["i"], "voice": r["voice"], "arm": r["arm"], "sample": r["sample"], "wav": r["wav"],

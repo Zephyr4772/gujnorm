@@ -24,21 +24,25 @@ The voices pronounce Gujarati **words** perfectly. `gujnorm` turns the written f
 
 ## On Sarvam's own benchmark (Dec 2026)
 
-Per-domain CER on the Gujarati split of [`sarvamai/tts-robustness-benchmark`](https://huggingface.co/datasets/sarvamai/tts-robustness-benchmark)
-(81 sentences), Bulbul v4-flash as-is vs with gujnorm v0.1.1, on all three Gujarati voices. The judge is Saaras v4 batch STT
-in verbatim mode, scored against accepted spoken readings (drafted with an AI assistant, not yet reviewed by a native
-speaker). The method was fixed before scoring.
-**Full method, per-voice tables, audit and limitations: [benchmark/](benchmark/README.md).**
+CER on the Gujarati split of [`sarvamai/tts-robustness-benchmark`](https://huggingface.co/datasets/sarvamai/tts-robustness-benchmark)
+(81 sentences), Bulbul v4-flash as-is vs with gujnorm, on all three Gujarati voices. The judge is Saaras v4 batch STT in
+verbatim mode. The method was committed before scoring. **Details, audit and limitations: [benchmark/](benchmark/README.md).**
+
+**Held out (gujnorm v0.1.0, written before the benchmark's sentences were seen):**
 
 | All three voices | n | CER as-is | CER with gujnorm | Δ (95% CI) |
 |---|---|---|---|---|
-| Numerics | 69 | 13.30% | **8.22%** | −5.08 pt [−8.04, −2.52] |
-| STEM | 66 | 12.34% | **7.27%** | −5.07 pt [−9.57, −1.36] |
-| All 81 sentences | 243 | 11.76% | **8.92%** | −2.84 pt [−4.42, −1.47] |
-| The 35 sentences gujnorm changes | 105 | 12.54% | **5.96%** | −6.58 pt [−9.69, −3.76] |
+| Numerics | 69 | 13.30% | **9.42%** | −3.88 pt [−6.54, −1.66] |
+| STEM | 66 | 12.35% | 15.57% | **+3.22 pt (worse)** [−0.03, +7.78] |
+| All 81 sentences | 243 | 11.77% | 11.52% | −0.25 pt [−1.57, +1.31] (no effect) |
 
-In those 35 sentences across the three voices, "rupees" in English goes from 65 to 0, "percent" from 24 to 0, and
-"…વાગ્યે ત્રીસ મિનિટ વાગ્યે" from 11 to 0. The other domains are unchanged by design (gujnorm doesn't touch them).
+- **The number rules generalise.** Even the held-out version removes every English "rupees" (65 → 0), "percent"
+  (24 → 0) and doubled "વાગ્યે" (11 → 0) in its changed sentences, and improves Numerics on all three voices.
+- **Its STEM handling did not.** It read 101325 digit by digit, half-rewrote "3 x 10^8 m/s", and corrupted
+  "1,3-butadiene". Lesson: rewriting part of a technical expression is worse than leaving it alone.
+- **The current code (v0.1.1)** fixes those, and scores Numerics 8.22% and STEM 7.27% (all 81: 11.76% → 8.92%). But those
+  fixes were written after reading the benchmark text, so this is an in-sample result, not evidence of generalisation.
+  The accepted spoken readings were drafted with an AI assistant and have not been reviewed by a native speaker yet.
 
 ## Results (Bulbul TTS → Saaras STT, 108 stress sentences that gujnorm changes)
 
