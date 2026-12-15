@@ -17,7 +17,10 @@ from translit import LATIN_RUN  # noqa: E402
 RNG = np.random.default_rng(20261215)
 CATS = ["Numerics", "STEM", "Indian Named Entities", "Abbreviations", "Code-mixed", "Romanized", "URLs/Emails/Handles"]
 CATS_ACTIVE = list(CATS)   # replaced by the sample's own categories when another reference file is used
-TRANSLIT = json.loads((HERE / "translit_cache.json").read_text(encoding="utf-8"))
+_C = HERE / "translit_cache.json"            # full cache (not committed: contains benchmark text)
+_F = HERE / "fresh" / "translit_fresh.json"   # the fresh-set part, committed (MIT text)
+TRANSLIT = {**(json.loads(_F.read_text(encoding="utf-8")) if _F.exists() else {}),
+            **(json.loads(_C.read_text(encoding="utf-8")) if _C.exists() else {})}
 DIGIT = re.compile(r"\d")
 
 

@@ -61,7 +61,7 @@ The 3 remaining misses are on the voice side: v4 says "પોણો" so it is he
 
 **On Sarvam's `tts-robustness-benchmark` (gu, 81 sentences):** gujnorm rewrites 35 sentences (Numerics 21/23,
 STEM 11/22, Code-mixed 3/7), leaves names, URLs and romanized text alone, and leaves no stray digits.
-The audio CER before/after is pending: my free credits ran out.
+Audio CER (Dec 2026, three v4 voices, with a held-out version and a fresh out-of-sample test): see [benchmark/](https://github.com/Zephyr4772/gujnorm/tree/main/benchmark).
 
 **Blind native-speaker listening test** (36 random pairs across 3 voices, clip order hidden, key kept out of the page):
 

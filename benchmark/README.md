@@ -11,8 +11,9 @@ committed before scoring (`fb8524c`), with addendum A for the held-out arm commi
 
 ## Summary
 1. **Current code, out of sample** (66 real Gujarati news sentences that no version was written against; Result 3):
-   CER **6.84% → 4.51%** (Δ −2.32 pt, 95% CI [−4.59, +0.05]; permutation p < 0.0001). Percent, time and other numbers
-   improve clearly. Money and decimals barely change, and units get very slightly worse. It found **three real bugs**:
+   CER **6.84% → 4.51%** (Δ −2.32 pt, 95% CI over sentences [−4.59, +0.05], so whether it holds on new sentences is
+   borderline). Percent and time improve with CIs well clear of 0, and counted numbers just clear it. Money and decimals
+   barely change, and units get very slightly worse. It found **three real bugs**:
    hyphenated banknote pairs ("500-1000ની નોટ") read digit by digit, a half-rewritten "1.5GB" that loses its decimal
    point, and the film title "2.0" read as "બે".
 2. **Held out, on Sarvam's benchmark** (gujnorm v0.1.0, written before the benchmark's sentences were seen; Result 1):
@@ -104,9 +105,10 @@ and scoring as above. gujnorm changes 65 of the 66 sentences.
 | unit | 30 | 1.90% | 2.09% | **+0.19 pt (worse)** | [+0.00, +0.39] | 0 / 4 / 26 |
 | **All 66 sentences** | 198 | 6.84% | 4.51% | **−2.32 pt** | [−4.59, +0.05] | 77 / 34 / 87 |
 
-- **On these sentences the improvement is certain** (permutation test p < 0.0001; 778 of 783 transcripts identical
-  across two STT passes). **Whether it carries over to new sentences** is borderline: the bootstrap CI over sentences
-  only just reaches 0. Per voice: −2.42 [−4.69, −0.10], −2.24 [−4.49, +0.07] and −2.31 [−4.50, +0.05] points.
+- **Two different questions.** Is the difference on *these* 66 sentences bigger than the variation between recordings?
+  Yes: the permutation test gives p < 0.0001, and 778 of 783 transcripts were identical across two STT passes. Would it
+  hold for *new* sentences? Borderline: the bootstrap CI over sentences, [−4.59, +0.05], just reaches 0. The second
+  question is the one that matters for adoption. Per voice: −2.42 [−4.69, −0.10], −2.24 [−4.49, +0.07] and −2.31 [−4.50, +0.05] points.
 - **Misreadings:** "percent" 31 → 0, "…વાગ્યે ત્રીસ મિનિટ વાગ્યે" 5 → 0, decimal word 90 → 72. (Raw Bulbul said "rupees"
   0 times here, because the news text writes રૂપિયા in words.)
 - **v0.1.0 gives the same result here** (−2.28 pt [−4.52, −0.02]), so on news text the benchmark-era rules neither add
@@ -129,6 +131,10 @@ and scoring as above. gujnorm changes 65 of the 66 sentences.
 ## Checks that apply to all results
 - **STT repeatability:** 552 of 558 clips (benchmark) and 778 of 783 (fresh) got identical transcripts on two separate
   verbatim passes.
+- **What the two statistics mean.** The permutation test shuffles the arm label within each (sentence, voice). It asks
+  whether the as-is/gujnorm difference is bigger than the variation between recordings of the same sentences, and
+  says nothing about other sentences. The bootstrap CI resamples whole sentences, and estimates how the average
+  would vary on a new sample of sentences. Claims about generalising rest on the CI.
 - **No digits:** no verbatim transcript of a changed sentence contained digits, so none had to be left out.
 - **Only `verbatim` can judge number reading.** Saaras `transcribe` and `codemix` write spoken numbers back as digits in
   every changed clip, in both arms. For example, in clip `80233ea9642edf66` (#74) the voice says
