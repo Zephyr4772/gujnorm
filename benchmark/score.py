@@ -16,6 +16,7 @@ from translit import LATIN_RUN  # noqa: E402
 
 RNG = np.random.default_rng(20261215)
 CATS = ["Numerics", "STEM", "Indian Named Entities", "Abbreviations", "Code-mixed", "Romanized", "URLs/Emails/Handles"]
+CATS_ACTIVE = list(CATS)   # replaced by the sample's own categories when another reference file is used
 TRANSLIT = json.loads((HERE / "translit_cache.json").read_text(encoding="utf-8"))
 DIGIT = re.compile(r"\d")
 
@@ -177,7 +178,7 @@ def summarise(rows, voices):
     out = {}
     for v in voices + ["all voices"]:
         tab = {}
-        for cat in CATS + ["ALL", "ALL (changed only)"]:
+        for cat in CATS_ACTIVE + ["ALL", "ALL (changed only)"]:
             keys = [k for k in c if (v == "all voices" or k[1] == v)
                     and (cat.startswith("ALL") or meta[k][0] == cat)
                     and (cat != "ALL (changed only)" or meta[k][1])]
@@ -279,16 +280,30 @@ def table(summary, title):
 
 
 def main():
-    run = pathlib.Path(sys.argv[1])
+    global CATS_ACTIVE
+    import argparse, importlib.util
+    ap = argparse.ArgumentParser()
+    ap.add_argument("run"); ap.add_argument("--refs", help="reference module (default: benchmark/refs.py)")
+    ap.add_argument("--out", default="results", help="output folder name under benchmark/")
+    args = ap.parse_args()
+    run = pathlib.Path(args.run)
+    custom = None
+    if args.refs:
+        spec = importlib.util.spec_from_file_location("custom_refs", args.refs)
+        custom = importlib.util.module_from_spec(spec); spec.loader.exec_module(custom)
     sents = json.loads((run / "sentences.json").read_text(encoding="utf-8"))
     res = json.loads((run / "transcripts.json").read_text(encoding="utf-8"))
     sdict = {s["i"]: s for s in sents}
     T = {p.stem: json.loads(p.read_text(encoding="utf-8")) for p in (run / "batch").glob("*.json")}
-    refs, problems = build_refs(sents)
+    if custom:
+        refs, problems = build_refs(sents, custom.SPANS, custom.WHOLE)
+        CATS_ACTIVE = list(dict.fromkeys(x["category"] for x in sents))
+    else:
+        refs, problems = build_refs(sents)
     if problems:
         raise SystemExit(f"digits left outside the accepted-reading spans: {problems}")
     voices = sorted({r["voice"] for r in res})
-    out_dir = HERE / "results"; out_dir.mkdir(exist_ok=True)
+    out_dir = HERE / args.out; out_dir.mkdir(exist_ok=True)
     results, md = {}, []
 
     head = clip_scores(res, refs, T["verbatim_1"])
@@ -314,7 +329,7 @@ def main():
                 return "n/a (no determined pairs)"
             return f"{x['delta']*100:+.2f} pt [{x['ci95'][0]*100:+.2f}, {x['ci95'][1]*100:+.2f}] (n={x['n_pairs']})"
         md.append(f"- sensitivity **{name}**: all voices, ALL Δ {f(s['ALL'])}; changed-only Δ "
-                  f"{f(s['ALL (changed only)'])}; Numerics Δ {f(s['Numerics'])}; undetermined clips (digits in "
+                  f"{f(s['ALL (changed only)'])}" + (f"; Numerics Δ {f(s['Numerics'])}" if "Numerics" in s else "") + "; undetermined clips (digits in "
                   f"transcript): raw {u['raw']['undetermined']}/{u['raw']['of']}, gujnorm "
                   f"{u['gujnorm']['undetermined']}/{u['gujnorm']['of']}")
     share = run / "share"; share.mkdir(exist_ok=True)       # for Sarvam, not committed: contains benchmark text
@@ -326,16 +341,17 @@ def main():
     # Post-hoc check, labelled as such and NOT part of the headline (SCORING_SPEC rule 2 forbids adding readings
     # after seeing transcripts): the audit found "ચાર વત્તા બે" (વત્તા = the standard Gujarati word for "+")
     # missing from the accepted readings of "[4+2]" in sentence 76.
-    import refs as _refs
-    saved = list(_refs.SPANS[76])
-    _refs.SPANS[76] = [(s, a + ["ચાર વત્તા બે"]) if s == "[4+2]" else (s, a) for s, a in saved]
-    refs_ph, _ = build_refs(sents)
-    _refs.SPANS[76] = saved
-    ph = summarise(clip_scores(res, refs_ph, T["verbatim_1"]), voices)["all voices"]
-    results["posthoc_vatta_76"] = {"STEM": ph["STEM"], "ALL": ph["ALL"]}
-    md.append(f"- post-hoc (not headline): with 'ચાર વત્તા બે' accepted for #76, all voices STEM Δ "
-              f"{ph['STEM']['delta']*100:+.2f} pt [{ph['STEM']['ci95'][0]*100:+.2f}, {ph['STEM']['ci95'][1]*100:+.2f}], "
-              f"better/worse/same {ph['STEM']['better']}/{ph['STEM']['worse']}/{ph['STEM']['same']}")
+    if not custom:
+        import refs as _refs
+        saved = list(_refs.SPANS[76])
+        _refs.SPANS[76] = [(s, a + ["ચાર વત્તા બે"]) if s == "[4+2]" else (s, a) for s, a in saved]
+        refs_ph, _ = build_refs(sents)
+        _refs.SPANS[76] = saved
+        ph = summarise(clip_scores(res, refs_ph, T["verbatim_1"]), voices)["all voices"]
+        results["posthoc_vatta_76"] = {"STEM": ph["STEM"], "ALL": ph["ALL"]}
+        md.append(f"- post-hoc (not headline): with 'ચાર વત્તા બે' accepted for #76, all voices STEM Δ "
+                  f"{ph['STEM']['delta']*100:+.2f} pt [{ph['STEM']['ci95'][0]*100:+.2f}, {ph['STEM']['ci95'][1]*100:+.2f}], "
+                  f"better/worse/same {ph['STEM']['better']}/{ph['STEM']['worse']}/{ph['STEM']['same']}")
 
     results["markers_v011"] = markers(res, refs, T["verbatim_1"])
 
@@ -345,7 +361,7 @@ def main():
         v010 = {s["i"]: s["v010_changed"] for s in json.loads((run / "sentences_v010.json").read_text(encoding="utf-8"))}
         raw_rows = {(r["i"], r["voice"], r["sample"]): r for r in res + held if r["arm"] == "raw"}
         res_h = list(raw_rows.values()) + [{**r, "arm": "gujnorm"} for r in held if r["arm"] == "gujnorm_v010"]
-        refs_h = {i: {**R, "changed": v010[i]} for i, R in refs.items()}
+        refs_h = {i: {**R, "changed": v010[i]} for i, R in refs.items()}   # same references, v0.1.0's changed set
         for i, ch in v010.items():                     # an unchanged sentence: its raw clip(s) stand for both arms
             if not ch:
                 res_h = [r for r in res_h if not (r["i"] == i and r["sample"] == 2)]

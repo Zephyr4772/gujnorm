@@ -22,27 +22,24 @@ The voices pronounce Gujarati **words** perfectly. `gujnorm` turns the written f
 (related: Indian amounts split by IndicTrans2's pre-processing, fix in
 [VarunGumma/IndicTransToolkit#32](https://github.com/VarunGumma/IndicTransToolkit/pull/32))
 
-## On Sarvam's own benchmark (Dec 2026)
+## Measured on Bulbul v4-flash, all three Gujarati voices (Dec 2026)
 
-CER on the Gujarati split of [`sarvamai/tts-robustness-benchmark`](https://huggingface.co/datasets/sarvamai/tts-robustness-benchmark)
-(81 sentences), Bulbul v4-flash as-is vs with gujnorm, on all three Gujarati voices. The judge is Saaras v4 batch STT in
-verbatim mode. The method was committed before scoring. **Details, audit and limitations: [benchmark/](benchmark/README.md).**
+The judge is Saaras v4 batch STT in verbatim mode, scored against accepted spoken readings. Every method was committed
+before its data was scored. The readings were drafted with an AI assistant and have not been reviewed by a native
+speaker yet. **Full method, per-voice tables, audits and limitations: [benchmark/](benchmark/README.md).**
 
-**Held out (gujnorm v0.1.0, written before the benchmark's sentences were seen):**
+| Test | What it shows | CER as-is → with gujnorm | Δ (95% CI) |
+|---|---|---|---|
+| **Fresh news text** (66 real sentences gujnorm was never written against) | current code, out of sample | 6.84% → **4.51%** | −2.32 pt [−4.59, +0.05] |
+| Sarvam's tts-robustness-benchmark, Numerics, **held-out** version (v0.1.0) | the approach on unseen text | 13.30% → **9.42%** | −3.88 pt [−6.54, −1.66] |
+| Same benchmark, STEM, held-out version | where it failed | 12.35% → 15.57% | **+3.22 pt (worse)** |
+| Same benchmark, all 81, current code | in sample (rules written after reading it) | 11.76% → 8.92% | −2.84 pt [−4.42, −1.47] |
 
-| All three voices | n | CER as-is | CER with gujnorm | Δ (95% CI) |
-|---|---|---|---|---|
-| Numerics | 69 | 13.30% | **9.42%** | −3.88 pt [−6.54, −1.66] |
-| STEM | 66 | 12.35% | 15.57% | **+3.22 pt (worse)** [−0.03, +7.78] |
-| All 81 sentences | 243 | 11.77% | 11.52% | −0.25 pt [−1.57, +1.31] (no effect) |
-
-- **The number rules generalise.** Even the held-out version removes every English "rupees" (65 → 0), "percent"
-  (24 → 0) and doubled "વાગ્યે" (11 → 0) in its changed sentences, and improves Numerics on all three voices.
-- **Its STEM handling did not.** It read 101325 digit by digit, half-rewrote "3 x 10^8 m/s", and corrupted
-  "1,3-butadiene". Lesson: rewriting part of a technical expression is worse than leaving it alone.
-- **The current code (v0.1.1)** fixes those, and scores Numerics 8.22% and STEM 7.27% (all 81: 11.76% → 8.92%). But those
-  fixes were written after reading the benchmark text, so this is an in-sample result, not evidence of generalisation.
-  The accepted spoken readings were drafted with an AI assistant and have not been reviewed by a native speaker yet.
+- **What carries over to new text:** percentages (31 → 0 "percent" on news), clock times, ₹ and counted numbers.
+- **What the out-of-sample tests caught:** hyphenated banknote pairs ("500-1000ની નોટ") read digit by digit, "1.5GB"
+  half-rewritten so the decimal point is lost, "2.0" (a film title) read as "બે", and, in the held-out version,
+  technical expressions such as "3 x 10^8 m/s". The common lesson: **leave a token alone rather than rewrite part of
+  it.** These are open bugs, and the evaluated version was deliberately not changed.
 
 ## Results (Bulbul TTS → Saaras STT, 108 stress sentences that gujnorm changes)
 
