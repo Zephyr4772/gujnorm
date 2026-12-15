@@ -63,3 +63,19 @@ reason that does not depend on which arm it helps. The v0 code (`score_v0.py`) a
   costs only a few characters. The Nov 2026 misread counts and the blind listening test measure the readings directly.
 - Domain sizes are small: URLs 3, Romanized 5, Abbreviations 6.
 - Audio and transcripts are published so the results can be re-scored with Sarvam's own pipeline.
+
+## Addendum A (15 Dec 2026, written before any held-out audio was generated): benchmark text was seen before v0.1.1
+**Disclosure.** The benchmark parquet was downloaded on 19 Nov 2026 at 21:26 IST (file timestamps). gujnorm commit
+`c7f5aa7` (21:32, "Close benchmark gaps") then added rules after looking at the benchmark **text** (not its audio): SI
+units (Pa, Hz, A, W, V, N, s, m), km/l, m/s and others. So v0.1.1 is **not** independent of these 81 sentences, and the
+v0.1.1 result above measures what the current code does, not how the rules generalise.
+
+**Held-out arm.** gujnorm at commit `3646f4b` (v0.1.0, committed at 21:21, *before* the benchmark was downloaded) is run
+through the identical pipeline as a third arm, `gujnorm_v010`:
+- Same TTS settings, voices and sample tags. 2 samples per voice for every sentence v0.1.0 changes, and the raw arm also
+  gets 2 samples for each of those sentences. Text identical to an already synthesised text reuses that recording (same
+  text, voice and sample tag means the same request, so this is not a new choice).
+- Same STT (Saaras v4 batch, verbatim, 2 passes), same references (`refs.py` unchanged), same scoring rules 1–7.
+- **Reporting:** both comparisons are reported side by side. The held-out arm (raw vs v0.1.0) is the answer to "does
+  this approach generalise to unseen text". The v0.1.1 arm is the answer to "what does the current code do". No rule in
+  either version is changed.
