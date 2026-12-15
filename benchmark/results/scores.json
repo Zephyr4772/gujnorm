@@ -1,0 +1,2725 @@
+{
+ "headline_verbatim": {
+  "bhavik_gu_conversation": {
+   "Numerics": {
+    "n_pairs": 23,
+    "n_dropped": 0,
+    "cer_raw": 0.13260431706519832,
+    "cer_gujnorm": 0.08397160210862628,
+    "delta": -0.048632714956572023,
+    "ci95": [
+     -0.07756951390984408,
+     -0.022909511622352174
+    ],
+    "better": 16,
+    "worse": 4,
+    "same": 3
+   },
+   "STEM": {
+    "n_pairs": 22,
+    "n_dropped": 0,
+    "cer_raw": 0.12105278292713993,
+    "cer_gujnorm": 0.07230620770566587,
+    "delta": -0.04874657522147403,
+    "ci95": [
+     -0.09317749087625907,
+     -0.012315858924298127
+    ],
+    "better": 6,
+    "worse": 2,
+    "same": 14
+   },
+   "Indian Named Entities": {
+    "n_pairs": 15,
+    "n_dropped": 0,
+    "cer_raw": 0.07683446011716702,
+    "cer_gujnorm": 0.07683446011716702,
+    "delta": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "better": 0,
+    "worse": 0,
+    "same": 15
+   },
+   "Abbreviations": {
+    "n_pairs": 6,
+    "n_dropped": 0,
+    "cer_raw": 0.012185732530560116,
+    "cer_gujnorm": 0.012185732530560116,
+    "delta": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "better": 0,
+    "worse": 0,
+    "same": 6
+   },
+   "Code-mixed": {
+    "n_pairs": 7,
+    "n_dropped": 0,
+    "cer_raw": 0.0663407656783523,
+    "cer_gujnorm": 0.0649729845233371,
+    "delta": -0.001367781155015197,
+    "ci95": [
+     -0.007142857142857141,
+     0.00303951367781155
+    ],
+    "better": 1,
+    "worse": 1,
+    "same": 5
+   },
+   "Romanized": {
+    "n_pairs": 5,
+    "n_dropped": 0,
+    "cer_raw": 0.03205128205128205,
+    "cer_gujnorm": 0.03205128205128205,
+    "delta": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "better": 0,
+    "worse": 0,
+    "same": 5
+   },
+   "URLs/Emails/Handles": {
+    "n_pairs": 3,
+    "n_dropped": 0,
+    "cer_raw": 0.6727398711991522,
+    "cer_gujnorm": 0.6727398711991522,
+    "delta": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "better": 0,
+    "worse": 0,
+    "same": 3
+   },
+   "ALL": {
+    "n_pairs": 81,
+    "n_dropped": 0,
+    "cer_raw": 0.11829078021530665,
+    "cer_gujnorm": 0.09112347691952032,
+    "delta": -0.027167303295786316,
+    "ci95": [
+     -0.04291584266447805,
+     -0.013567293679247404
+    ],
+    "better": 23,
+    "worse": 7,
+    "same": 51
+   },
+   "ALL (changed only)": {
+    "n_pairs": 35,
+    "n_dropped": 0,
+    "cer_raw": 0.1244848468729074,
+    "cer_gujnorm": 0.06161194495980192,
+    "delta": -0.06287290191310548,
+    "ci95": [
+     -0.09409856081177202,
+     -0.035055149386810286
+    ],
+    "better": 23,
+    "worse": 7,
+    "same": 5
+   }
+  },
+  "pooja_gu_conversational": {
+   "Numerics": {
+    "n_pairs": 23,
+    "n_dropped": 0,
+    "cer_raw": 0.1335458785947894,
+    "cer_gujnorm": 0.080887788603951,
+    "delta": -0.052658089990838375,
+    "ci95": [
+     -0.08223228616099486,
+     -0.02695390378485054
+    ],
+    "better": 18,
+    "worse": 1,
+    "same": 4
+   },
+   "STEM": {
+    "n_pairs": 22,
+    "n_dropped": 0,
+    "cer_raw": 0.12873057129697385,
+    "cer_gujnorm": 0.075032646286252,
+    "delta": -0.053697925010721854,
+    "ci95": [
+     -0.10174177823614775,
+     -0.013776509394860512
+    ],
+    "better": 6,
+    "worse": 1,
+    "same": 15
+   },
+   "Indian Named Entities": {
+    "n_pairs": 15,
+    "n_dropped": 0,
+    "cer_raw": 0.06969469066054707,
+    "cer_gujnorm": 0.06969469066054707,
+    "delta": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "better": 0,
+    "worse": 0,
+    "same": 15
+   },
+   "Abbreviations": {
+    "n_pairs": 6,
+    "n_dropped": 0,
+    "cer_raw": 0.0028735632183908046,
+    "cer_gujnorm": 0.0028735632183908046,
+    "delta": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "better": 0,
+    "worse": 0,
+    "same": 6
+   },
+   "Code-mixed": {
+    "n_pairs": 7,
+    "n_dropped": 0,
+    "cer_raw": 0.07143041598076856,
+    "cer_gujnorm": 0.06684581618340281,
+    "delta": -0.004584599797365753,
+    "ci95": [
+     -0.011727456940222895,
+     0.0
+    ],
+    "better": 2,
+    "worse": 0,
+    "same": 5
+   },
+   "Romanized": {
+    "n_pairs": 5,
+    "n_dropped": 0,
+    "cer_raw": 0.015384615384615385,
+    "cer_gujnorm": 0.015384615384615385,
+    "delta": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "better": 0,
+    "worse": 0,
+    "same": 5
+   },
+   "URLs/Emails/Handles": {
+    "n_pairs": 3,
+    "n_dropped": 0,
+    "cer_raw": 0.6727398711991522,
+    "cer_gujnorm": 0.6727398711991522,
+    "delta": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "better": 0,
+    "worse": 0,
+    "same": 3
+   },
+   "ALL": {
+    "n_pairs": 81,
+    "n_dropped": 0,
+    "cer_raw": 0.1180425323187413,
+    "cer_gujnorm": 0.08810941357051012,
+    "delta": -0.029933118748231163,
+    "ci95": [
+     -0.046189628324293075,
+     -0.015932833102955898
+    ],
+    "better": 26,
+    "worse": 2,
+    "same": 53
+   },
+   "ALL (changed only)": {
+    "n_pairs": 35,
+    "n_dropped": 0,
+    "cer_raw": 0.12749421085452786,
+    "cer_gujnorm": 0.05822042175147858,
+    "delta": -0.06927378910304925,
+    "ci95": [
+     -0.1015826116794662,
+     -0.03941263802687957
+    ],
+    "better": 26,
+    "worse": 2,
+    "same": 7
+   }
+  },
+  "pooja_gu_customer": {
+   "Numerics": {
+    "n_pairs": 23,
+    "n_dropped": 0,
+    "cer_raw": 0.1328550161467428,
+    "cer_gujnorm": 0.08182935854365979,
+    "delta": -0.05102565760308298,
+    "ci95": [
+     -0.07920984021217242,
+     -0.025859907222857297
+    ],
+    "better": 18,
+    "worse": 2,
+    "same": 3
+   },
+   "STEM": {
+    "n_pairs": 22,
+    "n_dropped": 0,
+    "cer_raw": 0.12048517529196964,
+    "cer_gujnorm": 0.0708752538648493,
+    "delta": -0.04960992142712033,
+    "ci95": [
+     -0.09370011054641514,
+     -0.01209745834605857
+    ],
+    "better": 5,
+    "worse": 1,
+    "same": 16
+   },
+   "Indian Named Entities": {
+    "n_pairs": 15,
+    "n_dropped": 0,
+    "cer_raw": 0.06794773517008464,
+    "cer_gujnorm": 0.06794773517008464,
+    "delta": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "better": 0,
+    "worse": 0,
+    "same": 15
+   },
+   "Abbreviations": {
+    "n_pairs": 6,
+    "n_dropped": 0,
+    "cer_raw": 0.012873563218390805,
+    "cer_gujnorm": 0.012873563218390805,
+    "delta": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "better": 0,
+    "worse": 0,
+    "same": 6
+   },
+   "Code-mixed": {
+    "n_pairs": 7,
+    "n_dropped": 0,
+    "cer_raw": 0.07203755116237183,
+    "cer_gujnorm": 0.06947929381688044,
+    "delta": -0.002558257345491391,
+    "ci95": [
+     -0.010714285714285723,
+     0.00303951367781155
+    ],
+    "better": 1,
+    "worse": 1,
+    "same": 5
+   },
+   "Romanized": {
+    "n_pairs": 5,
+    "n_dropped": 0,
+    "cer_raw": 0.020512820512820513,
+    "cer_gujnorm": 0.020512820512820513,
+    "delta": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "better": 0,
+    "worse": 0,
+    "same": 5
+   },
+   "URLs/Emails/Handles": {
+    "n_pairs": 3,
+    "n_dropped": 0,
+    "cer_raw": 0.6780308764901575,
+    "cer_gujnorm": 0.6780308764901575,
+    "delta": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "better": 0,
+    "worse": 0,
+    "same": 3
+   },
+   "ALL": {
+    "n_pairs": 81,
+    "n_dropped": 0,
+    "cer_raw": 0.11658908919544701,
+    "cer_gujnorm": 0.08840493860673102,
+    "delta": -0.028184150588715998,
+    "ci95": [
+     -0.04397145125139764,
+     -0.014308036309100634
+    ],
+    "better": 24,
+    "worse": 4,
+    "same": 53
+   },
+   "ALL (changed only)": {
+    "n_pairs": 35,
+    "n_dropped": 0,
+    "cer_raw": 0.12431686759716086,
+    "cer_gujnorm": 0.059090690520418106,
+    "delta": -0.06522617707674273,
+    "ci95": [
+     -0.09699696997147765,
+     -0.0371770772219761
+    ],
+    "better": 24,
+    "worse": 4,
+    "same": 7
+   }
+  },
+  "all voices": {
+   "Numerics": {
+    "n_pairs": 69,
+    "n_dropped": 0,
+    "cer_raw": 0.13300173726891015,
+    "cer_gujnorm": 0.08222958308541232,
+    "delta": -0.0507721541834978,
+    "ci95": [
+     -0.08039629145906152,
+     -0.025248668158944797
+    ],
+    "better": 52,
+    "worse": 7,
+    "same": 10
+   },
+   "STEM": {
+    "n_pairs": 66,
+    "n_dropped": 0,
+    "cer_raw": 0.12342284317202781,
+    "cer_gujnorm": 0.07273803595225574,
+    "delta": -0.050684807219772074,
+    "ci95": [
+     -0.09569920574614833,
+     -0.013561428724859163
+    ],
+    "better": 17,
+    "worse": 4,
+    "same": 45
+   },
+   "Indian Named Entities": {
+    "n_pairs": 45,
+    "n_dropped": 0,
+    "cer_raw": 0.07149229531593292,
+    "cer_gujnorm": 0.07149229531593292,
+    "delta": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "better": 0,
+    "worse": 0,
+    "same": 45
+   },
+   "Abbreviations": {
+    "n_pairs": 18,
+    "n_dropped": 0,
+    "cer_raw": 0.00931095298911391,
+    "cer_gujnorm": 0.00931095298911391,
+    "delta": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "better": 0,
+    "worse": 0,
+    "same": 18
+   },
+   "Code-mixed": {
+    "n_pairs": 21,
+    "n_dropped": 0,
+    "cer_raw": 0.0699362442738309,
+    "cer_gujnorm": 0.0670993648412068,
+    "delta": -0.002836879432624114,
+    "ci95": [
+     -0.009523809523809526,
+     0.0010131712259371835
+    ],
+    "better": 4,
+    "worse": 2,
+    "same": 15
+   },
+   "Romanized": {
+    "n_pairs": 15,
+    "n_dropped": 0,
+    "cer_raw": 0.02264957264957265,
+    "cer_gujnorm": 0.02264957264957265,
+    "delta": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "better": 0,
+    "worse": 0,
+    "same": 15
+   },
+   "URLs/Emails/Handles": {
+    "n_pairs": 9,
+    "n_dropped": 0,
+    "cer_raw": 0.6745035396294873,
+    "cer_gujnorm": 0.6745035396294873,
+    "delta": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "better": 0,
+    "worse": 0,
+    "same": 9
+   },
+   "ALL": {
+    "n_pairs": 243,
+    "n_dropped": 0,
+    "cer_raw": 0.11764080057649831,
+    "cer_gujnorm": 0.0892126096989205,
+    "delta": -0.028428190877577825,
+    "ci95": [
+     -0.0442092211288223,
+     -0.014708083997700416
+    ],
+    "better": 73,
+    "worse": 13,
+    "same": 157
+   },
+   "ALL (changed only)": {
+    "n_pairs": 105,
+    "n_dropped": 0,
+    "cer_raw": 0.1254319751081987,
+    "cer_gujnorm": 0.05964101907723286,
+    "delta": -0.06579095603096582,
+    "ci95": [
+     -0.09693725767799183,
+     -0.03762676140961224
+    ],
+    "better": 73,
+    "worse": 13,
+    "same": 19
+   }
+  }
+ },
+ "undetermined_verbatim": {
+  "raw": {
+   "undetermined": 0,
+   "of": 210
+  },
+  "gujnorm": {
+   "undetermined": 0,
+   "of": 210
+  }
+ },
+ "permutation_verbatim": {
+  "cells": 105,
+  "observed_mean_delta": -0.06579095603096582,
+  "p_two_sided": 0.0
+ },
+ "repeatability_verbatim": {
+  "clips": 558,
+  "identical_transcripts": 552,
+  "mean_abs_cer_diff": 0.00011015138608446562,
+  "p95_abs_cer_diff": 0.0
+ },
+ "sensitivity: verbatim_2": {
+  "summary": {
+   "bhavik_gu_conversation": {
+    "Numerics": {
+     "n_pairs": 23,
+     "n_dropped": 0,
+     "cer_raw": 0.13260431706519832,
+     "cer_gujnorm": 0.08397160210862628,
+     "delta": -0.048632714956572023,
+     "ci95": [
+      -0.07765233181067799,
+      -0.023016379329092042
+     ],
+     "better": 16,
+     "worse": 4,
+     "same": 3
+    },
+    "STEM": {
+     "n_pairs": 22,
+     "n_dropped": 0,
+     "cer_raw": 0.12105278292713993,
+     "cer_gujnorm": 0.07230620770566587,
+     "delta": -0.04874657522147403,
+     "ci95": [
+      -0.09284704165396733,
+      -0.011856949434902482
+     ],
+     "better": 6,
+     "worse": 2,
+     "same": 14
+    },
+    "Indian Named Entities": {
+     "n_pairs": 15,
+     "n_dropped": 0,
+     "cer_raw": 0.07602145198708571,
+     "cer_gujnorm": 0.07602145198708571,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 15
+    },
+    "Abbreviations": {
+     "n_pairs": 6,
+     "n_dropped": 0,
+     "cer_raw": 0.012185732530560116,
+     "cer_gujnorm": 0.012185732530560116,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 6
+    },
+    "Code-mixed": {
+     "n_pairs": 7,
+     "n_dropped": 0,
+     "cer_raw": 0.0663407656783523,
+     "cer_gujnorm": 0.0649729845233371,
+     "delta": -0.001367781155015197,
+     "ci95": [
+      -0.007142857142857141,
+      0.00303951367781155
+     ],
+     "better": 1,
+     "worse": 1,
+     "same": 5
+    },
+    "Romanized": {
+     "n_pairs": 5,
+     "n_dropped": 0,
+     "cer_raw": 0.03205128205128205,
+     "cer_gujnorm": 0.03205128205128205,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 5
+    },
+    "URLs/Emails/Handles": {
+     "n_pairs": 3,
+     "n_dropped": 0,
+     "cer_raw": 0.6727398711991522,
+     "cer_gujnorm": 0.6727398711991522,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 3
+    },
+    "ALL": {
+     "n_pairs": 81,
+     "n_dropped": 0,
+     "cer_raw": 0.11814022315418049,
+     "cer_gujnorm": 0.09097291985839416,
+     "delta": -0.027167303295786316,
+     "ci95": [
+      -0.042587047443576394,
+      -0.013619419855472499
+     ],
+     "better": 23,
+     "worse": 7,
+     "same": 51
+    },
+    "ALL (changed only)": {
+     "n_pairs": 35,
+     "n_dropped": 0,
+     "cer_raw": 0.1244848468729074,
+     "cer_gujnorm": 0.06161194495980192,
+     "delta": -0.06287290191310548,
+     "ci95": [
+      -0.09334882698411813,
+      -0.034568219275545486
+     ],
+     "better": 23,
+     "worse": 7,
+     "same": 5
+    }
+   },
+   "pooja_gu_conversational": {
+    "Numerics": {
+     "n_pairs": 23,
+     "n_dropped": 0,
+     "cer_raw": 0.1335458785947894,
+     "cer_gujnorm": 0.08082459345733828,
+     "delta": -0.05272128513745112,
+     "ci95": [
+      -0.08215850674949313,
+      -0.026728126282877834
+     ],
+     "better": 18,
+     "worse": 1,
+     "same": 4
+    },
+    "STEM": {
+     "n_pairs": 22,
+     "n_dropped": 0,
+     "cer_raw": 0.12791888298528556,
+     "cer_gujnorm": 0.075032646286252,
+     "delta": -0.05288623669903354,
+     "ci95": [
+      -0.10076271209515408,
+      -0.012634528591975402
+     ],
+     "better": 5,
+     "worse": 1,
+     "same": 16
+    },
+    "Indian Named Entities": {
+     "n_pairs": 15,
+     "n_dropped": 0,
+     "cer_raw": 0.06969469066054707,
+     "cer_gujnorm": 0.06969469066054707,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 15
+    },
+    "Abbreviations": {
+     "n_pairs": 6,
+     "n_dropped": 0,
+     "cer_raw": 0.0028735632183908046,
+     "cer_gujnorm": 0.0028735632183908046,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 6
+    },
+    "Code-mixed": {
+     "n_pairs": 7,
+     "n_dropped": 0,
+     "cer_raw": 0.07143041598076856,
+     "cer_gujnorm": 0.06684581618340281,
+     "delta": -0.004584599797365753,
+     "ci95": [
+      -0.011727456940222895,
+      0.0
+     ],
+     "better": 2,
+     "worse": 0,
+     "same": 5
+    },
+    "Romanized": {
+     "n_pairs": 5,
+     "n_dropped": 0,
+     "cer_raw": 0.015384615384615385,
+     "cer_gujnorm": 0.015384615384615385,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 5
+    },
+    "URLs/Emails/Handles": {
+     "n_pairs": 3,
+     "n_dropped": 0,
+     "cer_raw": 0.6727398711991522,
+     "cer_gujnorm": 0.6727398711991522,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 3
+    },
+    "ALL": {
+     "n_pairs": 81,
+     "n_dropped": 0,
+     "cer_raw": 0.11782207376494942,
+     "cer_gujnorm": 0.0880914692696201,
+     "delta": -0.02973060449532931,
+     "ci95": [
+      -0.04627313414497526,
+      -0.015520372850023388
+     ],
+     "better": 25,
+     "worse": 2,
+     "same": 54
+    },
+    "ALL (changed only)": {
+     "n_pairs": 35,
+     "n_dropped": 0,
+     "cer_raw": 0.1269840067728952,
+     "cer_gujnorm": 0.05817889351227592,
+     "delta": -0.06880511326061926,
+     "ci95": [
+      -0.10141767267747243,
+      -0.0395703013007439
+     ],
+     "better": 25,
+     "worse": 2,
+     "same": 8
+    }
+   },
+   "pooja_gu_customer": {
+    "Numerics": {
+     "n_pairs": 23,
+     "n_dropped": 0,
+     "cer_raw": 0.1327248417130016,
+     "cer_gujnorm": 0.08178182849263833,
+     "delta": -0.05094301322036323,
+     "ci95": [
+      -0.07902171890333061,
+      -0.025830901733104584
+     ],
+     "better": 18,
+     "worse": 2,
+     "same": 3
+    },
+    "STEM": {
+     "n_pairs": 22,
+     "n_dropped": 0,
+     "cer_raw": 0.12048517529196964,
+     "cer_gujnorm": 0.0708752538648493,
+     "delta": -0.04960992142712033,
+     "ci95": [
+      -0.09408703818867158,
+      -0.012508059316569954
+     ],
+     "better": 5,
+     "worse": 1,
+     "same": 16
+    },
+    "Indian Named Entities": {
+     "n_pairs": 15,
+     "n_dropped": 0,
+     "cer_raw": 0.06794773517008464,
+     "cer_gujnorm": 0.06794773517008464,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 15
+    },
+    "Abbreviations": {
+     "n_pairs": 6,
+     "n_dropped": 0,
+     "cer_raw": 0.012873563218390805,
+     "cer_gujnorm": 0.012873563218390805,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 6
+    },
+    "Code-mixed": {
+     "n_pairs": 7,
+     "n_dropped": 0,
+     "cer_raw": 0.07203755116237183,
+     "cer_gujnorm": 0.06947929381688044,
+     "delta": -0.002558257345491391,
+     "ci95": [
+      -0.010714285714285723,
+      0.00303951367781155
+     ],
+     "better": 1,
+     "worse": 1,
+     "same": 5
+    },
+    "Romanized": {
+     "n_pairs": 5,
+     "n_dropped": 0,
+     "cer_raw": 0.020512820512820513,
+     "cer_gujnorm": 0.020512820512820513,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 5
+    },
+    "URLs/Emails/Handles": {
+     "n_pairs": 3,
+     "n_dropped": 0,
+     "cer_raw": 0.6780308764901575,
+     "cer_gujnorm": 0.6780308764901575,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 3
+    },
+    "ALL": {
+     "n_pairs": 81,
+     "n_dropped": 0,
+     "cer_raw": 0.11655212608463161,
+     "cer_gujnorm": 0.08839144241940396,
+     "delta": -0.02816068366522767,
+     "ci95": [
+      -0.0439637549626929,
+      -0.014469159009599872
+     ],
+     "better": 24,
+     "worse": 4,
+     "same": 53
+    },
+    "ALL (changed only)": {
+     "n_pairs": 35,
+     "n_dropped": 0,
+     "cer_raw": 0.1242313243978452,
+     "cer_gujnorm": 0.05905945648688972,
+     "delta": -0.06517186791095546,
+     "ci95": [
+      -0.0961232552731559,
+      -0.036837853142636344
+     ],
+     "better": 24,
+     "worse": 4,
+     "same": 7
+    }
+   },
+   "all voices": {
+    "Numerics": {
+     "n_pairs": 69,
+     "n_dropped": 0,
+     "cer_raw": 0.1329583457909964,
+     "cer_gujnorm": 0.08219267468620092,
+     "delta": -0.05076567110479546,
+     "ci95": [
+      -0.08033729577547485,
+      -0.025439488848283592
+     ],
+     "better": 52,
+     "worse": 7,
+     "same": 10
+    },
+    "STEM": {
+     "n_pairs": 66,
+     "n_dropped": 0,
+     "cer_raw": 0.12315228040146503,
+     "cer_gujnorm": 0.07273803595225574,
+     "delta": -0.050414244449209306,
+     "ci95": [
+      -0.09515212806478848,
+      -0.012502766417897573
+     ],
+     "better": 16,
+     "worse": 4,
+     "same": 46
+    },
+    "Indian Named Entities": {
+     "n_pairs": 45,
+     "n_dropped": 0,
+     "cer_raw": 0.07122129260590582,
+     "cer_gujnorm": 0.07122129260590582,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 45
+    },
+    "Abbreviations": {
+     "n_pairs": 18,
+     "n_dropped": 0,
+     "cer_raw": 0.00931095298911391,
+     "cer_gujnorm": 0.00931095298911391,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 18
+    },
+    "Code-mixed": {
+     "n_pairs": 21,
+     "n_dropped": 0,
+     "cer_raw": 0.0699362442738309,
+     "cer_gujnorm": 0.0670993648412068,
+     "delta": -0.002836879432624114,
+     "ci95": [
+      -0.009523809523809526,
+      0.0010131712259371835
+     ],
+     "better": 4,
+     "worse": 2,
+     "same": 15
+    },
+    "Romanized": {
+     "n_pairs": 15,
+     "n_dropped": 0,
+     "cer_raw": 0.02264957264957265,
+     "cer_gujnorm": 0.02264957264957265,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 15
+    },
+    "URLs/Emails/Handles": {
+     "n_pairs": 9,
+     "n_dropped": 0,
+     "cer_raw": 0.6745035396294873,
+     "cer_gujnorm": 0.6745035396294873,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 9
+    },
+    "ALL": {
+     "n_pairs": 243,
+     "n_dropped": 0,
+     "cer_raw": 0.11750480766792049,
+     "cer_gujnorm": 0.08915194384913942,
+     "delta": -0.0283528638187811,
+     "ci95": [
+      -0.04381848482168254,
+      -0.014615775690333335
+     ],
+     "better": 72,
+     "worse": 13,
+     "same": 158
+    },
+    "ALL (changed only)": {
+     "n_pairs": 105,
+     "n_dropped": 0,
+     "cer_raw": 0.12523339268121592,
+     "cer_gujnorm": 0.05961676498632252,
+     "delta": -0.0656166276948934,
+     "ci95": [
+      -0.09684835179575466,
+      -0.0369201275699494
+     ],
+     "better": 72,
+     "worse": 13,
+     "same": 20
+    }
+   }
+  },
+  "undetermined": {
+   "raw": {
+    "undetermined": 0,
+    "of": 210
+   },
+   "gujnorm": {
+    "undetermined": 0,
+    "of": 210
+   }
+  }
+ },
+ "sensitivity: transcribe": {
+  "summary": {
+   "bhavik_gu_conversation": {
+    "Numerics": {
+     "n_pairs": 1,
+     "n_dropped": 1,
+     "cer_raw": 0.024096385542168676,
+     "cer_gujnorm": 0.024096385542168676,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 1
+    },
+    "STEM": {
+     "n_pairs": 5,
+     "n_dropped": 0,
+     "cer_raw": 0.08651021166189846,
+     "cer_gujnorm": 0.08651021166189846,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 5
+    },
+    "Indian Named Entities": {
+     "n_pairs": 14,
+     "n_dropped": 0,
+     "cer_raw": 0.07394882649205474,
+     "cer_gujnorm": 0.07394882649205474,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 14
+    },
+    "Abbreviations": {
+     "n_pairs": 6,
+     "n_dropped": 0,
+     "cer_raw": 0.012185732530560116,
+     "cer_gujnorm": 0.012185732530560116,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 6
+    },
+    "Code-mixed": {
+     "n_pairs": 3,
+     "n_dropped": 0,
+     "cer_raw": 0.026143790849673203,
+     "cer_gujnorm": 0.026143790849673203,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 3
+    },
+    "Romanized": {
+     "n_pairs": 5,
+     "n_dropped": 0,
+     "cer_raw": 0.03205128205128205,
+     "cer_gujnorm": 0.03205128205128205,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 5
+    },
+    "URLs/Emails/Handles": {
+     "n_pairs": 3,
+     "n_dropped": 0,
+     "cer_raw": 0.6301866797097905,
+     "cer_gujnorm": 0.6301866797097905,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 3
+    },
+    "ALL": {
+     "n_pairs": 37,
+     "n_dropped": 1,
+     "cer_raw": 0.09984576302320511,
+     "cer_gujnorm": 0.09984576302320511,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 37
+    },
+    "ALL (changed only)": {
+     "n_pairs": 0,
+     "n_dropped": 1,
+     "cer_raw": null,
+     "cer_gujnorm": null,
+     "delta": null,
+     "ci95": [
+      null,
+      null
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 0
+    }
+   },
+   "pooja_gu_conversational": {
+    "Numerics": {
+     "n_pairs": 1,
+     "n_dropped": 0,
+     "cer_raw": 0.024096385542168676,
+     "cer_gujnorm": 0.024096385542168676,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 1
+    },
+    "STEM": {
+     "n_pairs": 4,
+     "n_dropped": 0,
+     "cer_raw": 0.09488286547953043,
+     "cer_gujnorm": 0.09488286547953043,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 4
+    },
+    "Indian Named Entities": {
+     "n_pairs": 14,
+     "n_dropped": 0,
+     "cer_raw": 0.06634913557979454,
+     "cer_gujnorm": 0.06634913557979454,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 14
+    },
+    "Abbreviations": {
+     "n_pairs": 6,
+     "n_dropped": 0,
+     "cer_raw": 0.0028735632183908046,
+     "cer_gujnorm": 0.0028735632183908046,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 6
+    },
+    "Code-mixed": {
+     "n_pairs": 3,
+     "n_dropped": 0,
+     "cer_raw": 0.02951079421667657,
+     "cer_gujnorm": 0.02951079421667657,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 3
+    },
+    "Romanized": {
+     "n_pairs": 5,
+     "n_dropped": 0,
+     "cer_raw": 0.015384615384615385,
+     "cer_gujnorm": 0.015384615384615385,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 5
+    },
+    "URLs/Emails/Handles": {
+     "n_pairs": 3,
+     "n_dropped": 0,
+     "cer_raw": 0.6301866797097905,
+     "cer_gujnorm": 0.6301866797097905,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 3
+    },
+    "ALL": {
+     "n_pairs": 36,
+     "n_dropped": 0,
+     "cer_raw": 0.0946047950997288,
+     "cer_gujnorm": 0.0946047950997288,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 36
+    },
+    "ALL (changed only)": {
+     "n_pairs": 0,
+     "n_dropped": 0,
+     "cer_raw": null,
+     "cer_gujnorm": null,
+     "delta": null,
+     "ci95": [
+      null,
+      null
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 0
+    }
+   },
+   "pooja_gu_customer": {
+    "Numerics": {
+     "n_pairs": 1,
+     "n_dropped": 0,
+     "cer_raw": 0.028112449799196786,
+     "cer_gujnorm": 0.028112449799196786,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 1
+    },
+    "STEM": {
+     "n_pairs": 4,
+     "n_dropped": 0,
+     "cer_raw": 0.10262537218634143,
+     "cer_gujnorm": 0.10262537218634143,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 4
+    },
+    "Indian Named Entities": {
+     "n_pairs": 14,
+     "n_dropped": 0,
+     "cer_raw": 0.06517087883030462,
+     "cer_gujnorm": 0.06517087883030462,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 14
+    },
+    "Abbreviations": {
+     "n_pairs": 6,
+     "n_dropped": 0,
+     "cer_raw": 0.012873563218390805,
+     "cer_gujnorm": 0.012873563218390805,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 6
+    },
+    "Code-mixed": {
+     "n_pairs": 3,
+     "n_dropped": 0,
+     "cer_raw": 0.03287779758367994,
+     "cer_gujnorm": 0.03287779758367994,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 3
+    },
+    "Romanized": {
+     "n_pairs": 5,
+     "n_dropped": 0,
+     "cer_raw": 0.020512820512820513,
+     "cer_gujnorm": 0.020512820512820513,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 5
+    },
+    "URLs/Emails/Handles": {
+     "n_pairs": 3,
+     "n_dropped": 0,
+     "cer_raw": 0.6354776850007958,
+     "cer_gujnorm": 0.6354776850007958,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 3
+    },
+    "ALL": {
+     "n_pairs": 36,
+     "n_dropped": 0,
+     "cer_raw": 0.09821883810546393,
+     "cer_gujnorm": 0.09821883810546393,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 36
+    },
+    "ALL (changed only)": {
+     "n_pairs": 0,
+     "n_dropped": 0,
+     "cer_raw": null,
+     "cer_gujnorm": null,
+     "delta": null,
+     "ci95": [
+      null,
+      null
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 0
+    }
+   },
+   "all voices": {
+    "Numerics": {
+     "n_pairs": 3,
+     "n_dropped": 1,
+     "cer_raw": 0.025435073627844713,
+     "cer_gujnorm": 0.025435073627844713,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 3
+    },
+    "STEM": {
+     "n_pairs": 13,
+     "n_dropped": 0,
+     "cer_raw": 0.09404492376715227,
+     "cer_gujnorm": 0.09404492376715227,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 13
+    },
+    "Indian Named Entities": {
+     "n_pairs": 42,
+     "n_dropped": 0,
+     "cer_raw": 0.0684896136340513,
+     "cer_gujnorm": 0.0684896136340513,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 42
+    },
+    "Abbreviations": {
+     "n_pairs": 18,
+     "n_dropped": 0,
+     "cer_raw": 0.00931095298911391,
+     "cer_gujnorm": 0.00931095298911391,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 18
+    },
+    "Code-mixed": {
+     "n_pairs": 9,
+     "n_dropped": 0,
+     "cer_raw": 0.029510794216676565,
+     "cer_gujnorm": 0.029510794216676565,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 9
+    },
+    "Romanized": {
+     "n_pairs": 15,
+     "n_dropped": 0,
+     "cer_raw": 0.02264957264957265,
+     "cer_gujnorm": 0.02264957264957265,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 15
+    },
+    "URLs/Emails/Handles": {
+     "n_pairs": 9,
+     "n_dropped": 0,
+     "cer_raw": 0.6319503481401256,
+     "cer_gujnorm": 0.6319503481401256,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 9
+    },
+    "ALL": {
+     "n_pairs": 109,
+     "n_dropped": 1,
+     "cer_raw": 0.09757746813986724,
+     "cer_gujnorm": 0.09757746813986724,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 109
+    },
+    "ALL (changed only)": {
+     "n_pairs": 0,
+     "n_dropped": 1,
+     "cer_raw": null,
+     "cer_gujnorm": null,
+     "delta": null,
+     "ci95": [
+      null,
+      null
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 0
+    }
+   }
+  },
+  "undetermined": {
+   "raw": {
+    "undetermined": 210,
+    "of": 210
+   },
+   "gujnorm": {
+    "undetermined": 209,
+    "of": 210
+   }
+  }
+ },
+ "sensitivity: codemix": {
+  "summary": {
+   "bhavik_gu_conversation": {
+    "Numerics": {
+     "n_pairs": 1,
+     "n_dropped": 0,
+     "cer_raw": 0.0,
+     "cer_gujnorm": 0.0,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 1
+    },
+    "STEM": {
+     "n_pairs": 4,
+     "n_dropped": 0,
+     "cer_raw": 0.005263157894736842,
+     "cer_gujnorm": 0.005263157894736842,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 4
+    },
+    "Indian Named Entities": {
+     "n_pairs": 14,
+     "n_dropped": 0,
+     "cer_raw": 0.0388243249974096,
+     "cer_gujnorm": 0.0388243249974096,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 14
+    },
+    "Abbreviations": {
+     "n_pairs": 6,
+     "n_dropped": 0,
+     "cer_raw": 0.08711304321506134,
+     "cer_gujnorm": 0.08711304321506134,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 6
+    },
+    "Code-mixed": {
+     "n_pairs": 3,
+     "n_dropped": 0,
+     "cer_raw": 0.006535947712418301,
+     "cer_gujnorm": 0.006535947712418301,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 3
+    },
+    "Romanized": {
+     "n_pairs": 5,
+     "n_dropped": 0,
+     "cer_raw": 0.03205128205128205,
+     "cer_gujnorm": 0.03205128205128205,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 5
+    },
+    "URLs/Emails/Handles": {
+     "n_pairs": 3,
+     "n_dropped": 0,
+     "cer_raw": 0.1617153260586863,
+     "cer_gujnorm": 0.1617153260586863,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 3
+    },
+    "ALL": {
+     "n_pairs": 36,
+     "n_dropped": 0,
+     "cer_raw": 0.048674490900077055,
+     "cer_gujnorm": 0.048674490900077055,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 36
+    },
+    "ALL (changed only)": {
+     "n_pairs": 0,
+     "n_dropped": 0,
+     "cer_raw": null,
+     "cer_gujnorm": null,
+     "delta": null,
+     "ci95": [
+      null,
+      null
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 0
+    }
+   },
+   "pooja_gu_conversational": {
+    "Numerics": {
+     "n_pairs": 1,
+     "n_dropped": 0,
+     "cer_raw": 0.0,
+     "cer_gujnorm": 0.0,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 1
+    },
+    "STEM": {
+     "n_pairs": 4,
+     "n_dropped": 0,
+     "cer_raw": 0.0,
+     "cer_gujnorm": 0.0,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 4
+    },
+    "Indian Named Entities": {
+     "n_pairs": 14,
+     "n_dropped": 0,
+     "cer_raw": 0.02487663232610645,
+     "cer_gujnorm": 0.02487663232610645,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 14
+    },
+    "Abbreviations": {
+     "n_pairs": 6,
+     "n_dropped": 0,
+     "cer_raw": 0.08711304321506134,
+     "cer_gujnorm": 0.08711304321506134,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 6
+    },
+    "Code-mixed": {
+     "n_pairs": 3,
+     "n_dropped": 0,
+     "cer_raw": 0.006535947712418301,
+     "cer_gujnorm": 0.006535947712418301,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 3
+    },
+    "Romanized": {
+     "n_pairs": 5,
+     "n_dropped": 0,
+     "cer_raw": 0.015384615384615385,
+     "cer_gujnorm": 0.015384615384615385,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 5
+    },
+    "URLs/Emails/Handles": {
+     "n_pairs": 3,
+     "n_dropped": 0,
+     "cer_raw": 0.15022107318512307,
+     "cer_gujnorm": 0.15022107318512307,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 3
+    },
+    "ALL": {
+     "n_pairs": 36,
+     "n_dropped": 0,
+     "cer_raw": 0.03939292365198775,
+     "cer_gujnorm": 0.03939292365198775,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 36
+    },
+    "ALL (changed only)": {
+     "n_pairs": 0,
+     "n_dropped": 0,
+     "cer_raw": null,
+     "cer_gujnorm": null,
+     "delta": null,
+     "ci95": [
+      null,
+      null
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 0
+    }
+   },
+   "pooja_gu_customer": {
+    "Numerics": {
+     "n_pairs": 1,
+     "n_dropped": 0,
+     "cer_raw": 0.0,
+     "cer_gujnorm": 0.0,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 1
+    },
+    "STEM": {
+     "n_pairs": 4,
+     "n_dropped": 0,
+     "cer_raw": 0.024752475247524754,
+     "cer_gujnorm": 0.024752475247524754,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 4
+    },
+    "Indian Named Entities": {
+     "n_pairs": 14,
+     "n_dropped": 0,
+     "cer_raw": 0.03842938465420622,
+     "cer_gujnorm": 0.03842938465420622,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 14
+    },
+    "Abbreviations": {
+     "n_pairs": 6,
+     "n_dropped": 0,
+     "cer_raw": 0.08711304321506134,
+     "cer_gujnorm": 0.08711304321506134,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 6
+    },
+    "Code-mixed": {
+     "n_pairs": 3,
+     "n_dropped": 0,
+     "cer_raw": 0.006535947712418301,
+     "cer_gujnorm": 0.006535947712418301,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 3
+    },
+    "Romanized": {
+     "n_pairs": 4,
+     "n_dropped": 0,
+     "cer_raw": 0.02564102564102564,
+     "cer_gujnorm": 0.02564102564102564,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 4
+    },
+    "URLs/Emails/Handles": {
+     "n_pairs": 3,
+     "n_dropped": 0,
+     "cer_raw": 0.15551207847612836,
+     "cer_gujnorm": 0.15551207847612836,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 3
+    },
+    "ALL": {
+     "n_pairs": 35,
+     "n_dropped": 0,
+     "cer_raw": 0.049954506473402764,
+     "cer_gujnorm": 0.049954506473402764,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 35
+    },
+    "ALL (changed only)": {
+     "n_pairs": 0,
+     "n_dropped": 0,
+     "cer_raw": null,
+     "cer_gujnorm": null,
+     "delta": null,
+     "ci95": [
+      null,
+      null
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 0
+    }
+   },
+   "all voices": {
+    "Numerics": {
+     "n_pairs": 3,
+     "n_dropped": 0,
+     "cer_raw": 0.0,
+     "cer_gujnorm": 0.0,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 3
+    },
+    "STEM": {
+     "n_pairs": 12,
+     "n_dropped": 0,
+     "cer_raw": 0.010005211047420531,
+     "cer_gujnorm": 0.010005211047420531,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 12
+    },
+    "Indian Named Entities": {
+     "n_pairs": 42,
+     "n_dropped": 0,
+     "cer_raw": 0.03404344732590742,
+     "cer_gujnorm": 0.03404344732590742,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 42
+    },
+    "Abbreviations": {
+     "n_pairs": 18,
+     "n_dropped": 0,
+     "cer_raw": 0.08711304321506133,
+     "cer_gujnorm": 0.08711304321506133,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 18
+    },
+    "Code-mixed": {
+     "n_pairs": 9,
+     "n_dropped": 0,
+     "cer_raw": 0.006535947712418301,
+     "cer_gujnorm": 0.006535947712418301,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 9
+    },
+    "Romanized": {
+     "n_pairs": 14,
+     "n_dropped": 0,
+     "cer_raw": 0.024267399267399268,
+     "cer_gujnorm": 0.024267399267399268,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 14
+    },
+    "URLs/Emails/Handles": {
+     "n_pairs": 9,
+     "n_dropped": 0,
+     "cer_raw": 0.15581615923997924,
+     "cer_gujnorm": 0.15581615923997924,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 9
+    },
+    "ALL": {
+     "n_pairs": 107,
+     "n_dropped": 0,
+     "cer_raw": 0.045970417293863836,
+     "cer_gujnorm": 0.045970417293863836,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 107
+    },
+    "ALL (changed only)": {
+     "n_pairs": 0,
+     "n_dropped": 0,
+     "cer_raw": null,
+     "cer_gujnorm": null,
+     "delta": null,
+     "ci95": [
+      null,
+      null
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 0
+    }
+   }
+  },
+  "undetermined": {
+   "raw": {
+    "undetermined": 210,
+    "of": 210
+   },
+   "gujnorm": {
+    "undetermined": 210,
+    "of": 210
+   }
+  }
+ },
+ "sensitivity: verbatim_1, digits scored as is": {
+  "summary": {
+   "bhavik_gu_conversation": {
+    "Numerics": {
+     "n_pairs": 23,
+     "n_dropped": 0,
+     "cer_raw": 0.13260431706519832,
+     "cer_gujnorm": 0.08397160210862628,
+     "delta": -0.048632714956572023,
+     "ci95": [
+      -0.07833681205692263,
+      -0.022280769575442835
+     ],
+     "better": 16,
+     "worse": 4,
+     "same": 3
+    },
+    "STEM": {
+     "n_pairs": 22,
+     "n_dropped": 0,
+     "cer_raw": 0.12105278292713993,
+     "cer_gujnorm": 0.07230620770566587,
+     "delta": -0.04874657522147403,
+     "ci95": [
+      -0.09195889893486711,
+      -0.01179277775022456
+     ],
+     "better": 6,
+     "worse": 2,
+     "same": 14
+    },
+    "Indian Named Entities": {
+     "n_pairs": 15,
+     "n_dropped": 0,
+     "cer_raw": 0.07683446011716702,
+     "cer_gujnorm": 0.07683446011716702,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 15
+    },
+    "Abbreviations": {
+     "n_pairs": 6,
+     "n_dropped": 0,
+     "cer_raw": 0.012185732530560116,
+     "cer_gujnorm": 0.012185732530560116,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 6
+    },
+    "Code-mixed": {
+     "n_pairs": 7,
+     "n_dropped": 0,
+     "cer_raw": 0.0663407656783523,
+     "cer_gujnorm": 0.0649729845233371,
+     "delta": -0.001367781155015197,
+     "ci95": [
+      -0.007142857142857141,
+      0.00303951367781155
+     ],
+     "better": 1,
+     "worse": 1,
+     "same": 5
+    },
+    "Romanized": {
+     "n_pairs": 5,
+     "n_dropped": 0,
+     "cer_raw": 0.03205128205128205,
+     "cer_gujnorm": 0.03205128205128205,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 5
+    },
+    "URLs/Emails/Handles": {
+     "n_pairs": 3,
+     "n_dropped": 0,
+     "cer_raw": 0.6727398711991522,
+     "cer_gujnorm": 0.6727398711991522,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 3
+    },
+    "ALL": {
+     "n_pairs": 81,
+     "n_dropped": 0,
+     "cer_raw": 0.11829078021530665,
+     "cer_gujnorm": 0.09112347691952032,
+     "delta": -0.027167303295786316,
+     "ci95": [
+      -0.04211795287411457,
+      -0.013977433888802956
+     ],
+     "better": 23,
+     "worse": 7,
+     "same": 51
+    },
+    "ALL (changed only)": {
+     "n_pairs": 35,
+     "n_dropped": 0,
+     "cer_raw": 0.1244848468729074,
+     "cer_gujnorm": 0.06161194495980192,
+     "delta": -0.06287290191310548,
+     "ci95": [
+      -0.09464853604037463,
+      -0.03465953146524273
+     ],
+     "better": 23,
+     "worse": 7,
+     "same": 5
+    }
+   },
+   "pooja_gu_conversational": {
+    "Numerics": {
+     "n_pairs": 23,
+     "n_dropped": 0,
+     "cer_raw": 0.1335458785947894,
+     "cer_gujnorm": 0.080887788603951,
+     "delta": -0.052658089990838375,
+     "ci95": [
+      -0.08199490269229218,
+      -0.026672171706541473
+     ],
+     "better": 18,
+     "worse": 1,
+     "same": 4
+    },
+    "STEM": {
+     "n_pairs": 22,
+     "n_dropped": 0,
+     "cer_raw": 0.12873057129697385,
+     "cer_gujnorm": 0.075032646286252,
+     "delta": -0.053697925010721854,
+     "ci95": [
+      -0.10049918674454095,
+      -0.013636363636363636
+     ],
+     "better": 6,
+     "worse": 1,
+     "same": 15
+    },
+    "Indian Named Entities": {
+     "n_pairs": 15,
+     "n_dropped": 0,
+     "cer_raw": 0.06969469066054707,
+     "cer_gujnorm": 0.06969469066054707,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 15
+    },
+    "Abbreviations": {
+     "n_pairs": 6,
+     "n_dropped": 0,
+     "cer_raw": 0.0028735632183908046,
+     "cer_gujnorm": 0.0028735632183908046,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 6
+    },
+    "Code-mixed": {
+     "n_pairs": 7,
+     "n_dropped": 0,
+     "cer_raw": 0.07143041598076856,
+     "cer_gujnorm": 0.06684581618340281,
+     "delta": -0.004584599797365753,
+     "ci95": [
+      -0.011727456940222895,
+      0.0
+     ],
+     "better": 2,
+     "worse": 0,
+     "same": 5
+    },
+    "Romanized": {
+     "n_pairs": 5,
+     "n_dropped": 0,
+     "cer_raw": 0.015384615384615385,
+     "cer_gujnorm": 0.015384615384615385,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 5
+    },
+    "URLs/Emails/Handles": {
+     "n_pairs": 3,
+     "n_dropped": 0,
+     "cer_raw": 0.6727398711991522,
+     "cer_gujnorm": 0.6727398711991522,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 3
+    },
+    "ALL": {
+     "n_pairs": 81,
+     "n_dropped": 0,
+     "cer_raw": 0.1180425323187413,
+     "cer_gujnorm": 0.08810941357051012,
+     "delta": -0.029933118748231163,
+     "ci95": [
+      -0.0464064417533509,
+      -0.015849593756742993
+     ],
+     "better": 26,
+     "worse": 2,
+     "same": 53
+    },
+    "ALL (changed only)": {
+     "n_pairs": 35,
+     "n_dropped": 0,
+     "cer_raw": 0.12749421085452786,
+     "cer_gujnorm": 0.05822042175147858,
+     "delta": -0.06927378910304925,
+     "ci95": [
+      -0.10203887049180127,
+      -0.040089904662071164
+     ],
+     "better": 26,
+     "worse": 2,
+     "same": 7
+    }
+   },
+   "pooja_gu_customer": {
+    "Numerics": {
+     "n_pairs": 23,
+     "n_dropped": 0,
+     "cer_raw": 0.1328550161467428,
+     "cer_gujnorm": 0.08182935854365979,
+     "delta": -0.05102565760308298,
+     "ci95": [
+      -0.07930182303520744,
+      -0.02632348937572659
+     ],
+     "better": 18,
+     "worse": 2,
+     "same": 3
+    },
+    "STEM": {
+     "n_pairs": 22,
+     "n_dropped": 0,
+     "cer_raw": 0.12048517529196964,
+     "cer_gujnorm": 0.0708752538648493,
+     "delta": -0.04960992142712033,
+     "ci95": [
+      -0.09500351626080474,
+      -0.011749927744058338
+     ],
+     "better": 5,
+     "worse": 1,
+     "same": 16
+    },
+    "Indian Named Entities": {
+     "n_pairs": 15,
+     "n_dropped": 0,
+     "cer_raw": 0.06794773517008464,
+     "cer_gujnorm": 0.06794773517008464,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 15
+    },
+    "Abbreviations": {
+     "n_pairs": 6,
+     "n_dropped": 0,
+     "cer_raw": 0.012873563218390805,
+     "cer_gujnorm": 0.012873563218390805,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 6
+    },
+    "Code-mixed": {
+     "n_pairs": 7,
+     "n_dropped": 0,
+     "cer_raw": 0.07203755116237183,
+     "cer_gujnorm": 0.06947929381688044,
+     "delta": -0.002558257345491391,
+     "ci95": [
+      -0.010714285714285723,
+      0.00303951367781155
+     ],
+     "better": 1,
+     "worse": 1,
+     "same": 5
+    },
+    "Romanized": {
+     "n_pairs": 5,
+     "n_dropped": 0,
+     "cer_raw": 0.020512820512820513,
+     "cer_gujnorm": 0.020512820512820513,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 5
+    },
+    "URLs/Emails/Handles": {
+     "n_pairs": 3,
+     "n_dropped": 0,
+     "cer_raw": 0.6780308764901575,
+     "cer_gujnorm": 0.6780308764901575,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 3
+    },
+    "ALL": {
+     "n_pairs": 81,
+     "n_dropped": 0,
+     "cer_raw": 0.11658908919544701,
+     "cer_gujnorm": 0.08840493860673102,
+     "delta": -0.028184150588715998,
+     "ci95": [
+      -0.04411015648329946,
+      -0.014489061671247912
+     ],
+     "better": 24,
+     "worse": 4,
+     "same": 53
+    },
+    "ALL (changed only)": {
+     "n_pairs": 35,
+     "n_dropped": 0,
+     "cer_raw": 0.12431686759716086,
+     "cer_gujnorm": 0.059090690520418106,
+     "delta": -0.06522617707674273,
+     "ci95": [
+      -0.09698804401594144,
+      -0.03711255630132569
+     ],
+     "better": 24,
+     "worse": 4,
+     "same": 7
+    }
+   },
+   "all voices": {
+    "Numerics": {
+     "n_pairs": 69,
+     "n_dropped": 0,
+     "cer_raw": 0.13300173726891015,
+     "cer_gujnorm": 0.08222958308541232,
+     "delta": -0.0507721541834978,
+     "ci95": [
+      -0.0795552198672262,
+      -0.02590064713526609
+     ],
+     "better": 52,
+     "worse": 7,
+     "same": 10
+    },
+    "STEM": {
+     "n_pairs": 66,
+     "n_dropped": 0,
+     "cer_raw": 0.12342284317202781,
+     "cer_gujnorm": 0.07273803595225574,
+     "delta": -0.050684807219772074,
+     "ci95": [
+      -0.09526367008915441,
+      -0.013434101037274186
+     ],
+     "better": 17,
+     "worse": 4,
+     "same": 45
+    },
+    "Indian Named Entities": {
+     "n_pairs": 45,
+     "n_dropped": 0,
+     "cer_raw": 0.07149229531593292,
+     "cer_gujnorm": 0.07149229531593292,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 45
+    },
+    "Abbreviations": {
+     "n_pairs": 18,
+     "n_dropped": 0,
+     "cer_raw": 0.00931095298911391,
+     "cer_gujnorm": 0.00931095298911391,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 18
+    },
+    "Code-mixed": {
+     "n_pairs": 21,
+     "n_dropped": 0,
+     "cer_raw": 0.0699362442738309,
+     "cer_gujnorm": 0.0670993648412068,
+     "delta": -0.002836879432624114,
+     "ci95": [
+      -0.009523809523809526,
+      0.0010131712259371835
+     ],
+     "better": 4,
+     "worse": 2,
+     "same": 15
+    },
+    "Romanized": {
+     "n_pairs": 15,
+     "n_dropped": 0,
+     "cer_raw": 0.02264957264957265,
+     "cer_gujnorm": 0.02264957264957265,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 15
+    },
+    "URLs/Emails/Handles": {
+     "n_pairs": 9,
+     "n_dropped": 0,
+     "cer_raw": 0.6745035396294873,
+     "cer_gujnorm": 0.6745035396294873,
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "better": 0,
+     "worse": 0,
+     "same": 9
+    },
+    "ALL": {
+     "n_pairs": 243,
+     "n_dropped": 0,
+     "cer_raw": 0.11764080057649831,
+     "cer_gujnorm": 0.0892126096989205,
+     "delta": -0.028428190877577825,
+     "ci95": [
+      -0.044541978887173476,
+      -0.014768199085674744
+     ],
+     "better": 73,
+     "worse": 13,
+     "same": 157
+    },
+    "ALL (changed only)": {
+     "n_pairs": 105,
+     "n_dropped": 0,
+     "cer_raw": 0.1254319751081987,
+     "cer_gujnorm": 0.05964101907723286,
+     "delta": -0.06579095603096582,
+     "ci95": [
+      -0.0968996224951449,
+      -0.03741760735131543
+     ],
+     "better": 73,
+     "worse": 13,
+     "same": 19
+    }
+   }
+  },
+  "undetermined": {
+   "raw": {
+    "undetermined": 0,
+    "of": 210
+   },
+   "gujnorm": {
+    "undetermined": 0,
+    "of": 210
+   }
+  }
+ },
+ "audit_verbatim": [
+  {
+   "i": 76,
+   "voice": "bhavik_gu_conversation",
+   "cat": "STEM",
+   "cer_raw": [
+    0.36879432624113473,
+    0.3617021276595745
+   ],
+   "cer_gujnorm": [
+    0.3971631205673759,
+    0.3900709219858156
+   ]
+  },
+  {
+   "i": 76,
+   "voice": "pooja_gu_conversational",
+   "cat": "STEM",
+   "cer_raw": [
+    0.36879432624113473,
+    0.3617021276595745
+   ],
+   "cer_gujnorm": [
+    0.3971631205673759,
+    0.3900709219858156
+   ]
+  },
+  {
+   "i": 76,
+   "voice": "pooja_gu_customer",
+   "cat": "STEM",
+   "cer_raw": [
+    0.36879432624113473,
+    0.3617021276595745
+   ],
+   "cer_gujnorm": [
+    0.3900709219858156,
+    0.3900709219858156
+   ]
+  },
+  {
+   "i": 22,
+   "voice": "bhavik_gu_conversation",
+   "cat": "Numerics",
+   "cer_raw": [
+    0.043137254901960784,
+    0.0392156862745098
+   ],
+   "cer_gujnorm": [
+    0.047058823529411764,
+    0.054901960784313725
+   ]
+  }
+ ],
+ "posthoc_vatta_76": {
+  "STEM": {
+   "n_pairs": 66,
+   "n_dropped": 0,
+   "cer_raw": 0.12342284317202781,
+   "cer_gujnorm": 0.07144854530106294,
+   "delta": -0.05197429787096486,
+   "ci95": [
+    -0.09662829117309812,
+    -0.014343403453570068
+   ],
+   "better": 18,
+   "worse": 1,
+   "same": 47
+  },
+  "ALL": {
+   "n_pairs": 243,
+   "n_dropped": 0,
+   "cer_raw": 0.11764080057649831,
+   "cer_gujnorm": 0.08886237767020147,
+   "delta": -0.028778422906296848,
+   "ci95": [
+    -0.044761173632147884,
+    -0.014969873027758363
+   ],
+   "better": 74,
+   "worse": 10,
+   "same": 159
+  }
+ }
+}

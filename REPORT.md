@@ -4,7 +4,7 @@
 [GitHub](https://github.com/Zephyr4772) · [Hugging Face](https://huggingface.co/sinhal) ·
 [LinkedIn](https://www.linkedin.com/in/sinhaljjoshi)
 
-*Independent evaluation by a native Gujarati speaker, November 2026.
+*Independent evaluation, November 2026, by a native Gujarati speaker working with an AI coding assistant.
 Code, test set and results: [github.com/Zephyr4772/gujnorm](https://github.com/Zephyr4772/gujnorm) ·
 before/after audio: [github.com/Zephyr4772/gujnorm/tree/main/samples](https://github.com/Zephyr4772/gujnorm/tree/main/samples)*
 

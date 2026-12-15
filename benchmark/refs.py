@@ -1,8 +1,9 @@
 # -*- coding: utf-8 -*-
 """Accepted spoken forms for the Gujarati split of Sarvam's tts-robustness-benchmark (81 sentences).
 
-Written by hand for this comparison, independently of gujnorm (gujnorm's output is never used as a reference).
-DRAFT: needs the native speaker's review before any score is reported.
+Drafted by the author with an AI assistant for this comparison, from the benchmark text and not from gujnorm's output
+(gujnorm's output is never used as a reference). Not reviewed by a native speaker; see SCORING_SPEC.md.
+score.py drops every reading that contains digits (spoken forms only), and adds Gujarati-script forms of Latin words.
 
 Each sentence's references = the original written text, plus every combination of the accepted readings below
 (span -> alternatives), substituted into the original text. CER per sentence = the minimum over

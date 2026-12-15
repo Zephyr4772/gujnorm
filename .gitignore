@@ -15,3 +15,5 @@ ALL_FINDINGS.pdf
 applications/
 BENCH_REFS_REVIEW.md
 keys.txt
+benchmark/translit_cache.json
+benchmark/results/transcripts.json

@@ -13,11 +13,24 @@ Design (decided before looking at any benchmark audio):
 import base64, json, sys, pathlib, datetime, hashlib, subprocess
 from concurrent.futures import ThreadPoolExecutor
 
-import pandas as pd
-import gujnorm
-import sv
+ROOT = pathlib.Path(__file__).resolve().parent.parent      # repo root (this file lives in benchmark/)
+sys.path.insert(0, str(ROOT))
+import pandas as pd  # noqa: E402
+import gujnorm  # noqa: E402
+import sv  # noqa: E402
 
-ROOT = pathlib.Path(__file__).parent
+BENCH_URL = ("https://huggingface.co/datasets/sarvamai/tts-robustness-benchmark/resolve/main/"
+             "data/train-00000-of-00001.parquet")   # the copy used here has md5 a004c1efb83e4e5d25f57b9b4da76bbc
+
+
+def bench():
+    p = ROOT / "out" / "bench" / "bench.parquet"
+    if not p.exists():
+        import urllib.request
+        p.parent.mkdir(parents=True, exist_ok=True)
+        urllib.request.urlretrieve(BENCH_URL, p)
+    return pd.read_parquet(p)
+
 RUN = ROOT / "out" / f"bench_run_{datetime.date.today():%Y%m%d}"
 (RUN / "wav").mkdir(parents=True, exist_ok=True)
 (RUN / "stt").mkdir(parents=True, exist_ok=True)
@@ -94,7 +107,7 @@ def fresh():
 
 
 def audio():
-    d = pd.read_parquet(ROOT / "out" / "bench" / "bench.parquet")
+    d = bench()
     g = d[d.language == "gu"].reset_index(drop=True)
     rows = []
     for i, r in g.iterrows():

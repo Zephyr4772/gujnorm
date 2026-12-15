@@ -22,6 +22,24 @@ The voices pronounce Gujarati **words** perfectly. `gujnorm` turns the written f
 (related: Indian amounts split by IndicTrans2's pre-processing, fix in
 [VarunGumma/IndicTransToolkit#32](https://github.com/VarunGumma/IndicTransToolkit/pull/32))
 
+## On Sarvam's own benchmark (Dec 2026)
+
+Per-domain CER on the Gujarati split of [`sarvamai/tts-robustness-benchmark`](https://huggingface.co/datasets/sarvamai/tts-robustness-benchmark)
+(81 sentences), Bulbul v4-flash as-is vs with gujnorm v0.1.1, on all three Gujarati voices. The judge is Saaras v4 batch STT
+in verbatim mode, scored against accepted spoken readings (drafted with an AI assistant, not yet reviewed by a native
+speaker). The method was fixed before scoring.
+**Full method, per-voice tables, audit and limitations: [benchmark/](benchmark/README.md).**
+
+| All three voices | n | CER as-is | CER with gujnorm | Δ (95% CI) |
+|---|---|---|---|---|
+| Numerics | 69 | 13.30% | **8.22%** | −5.08 pt [−8.04, −2.52] |
+| STEM | 66 | 12.34% | **7.27%** | −5.07 pt [−9.57, −1.36] |
+| All 81 sentences | 243 | 11.76% | **8.92%** | −2.84 pt [−4.42, −1.47] |
+| The 35 sentences gujnorm changes | 105 | 12.54% | **5.96%** | −6.58 pt [−9.69, −3.76] |
+
+In those 35 sentences across the three voices, "rupees" in English goes from 65 to 0, "percent" from 24 to 0, and
+"…વાગ્યે ત્રીસ મિનિટ વાગ્યે" from 11 to 0. The other domains are unchanged by design (gujnorm doesn't touch them).
+
 ## Results (Bulbul TTS → Saaras STT, 108 stress sentences that gujnorm changes)
 
 | Voice | Sentences misread: before → after (of 108) |
@@ -37,7 +55,7 @@ x.5/x.25/x.75 (13/13) is misread on every voice. Counts: `stats.py` → `results
 - **Blind native-speaker A/B test** (36 pairs): where Sarvam misread the sentence, the listener judged Sarvam correct
   0/20 and gujnorm 19/20, and preferred gujnorm 18 to 1 (sign test p = 0.00008). Where both clips had the same words,
   there was no significant difference (p = 0.27).
-- On Sarvam's `tts-robustness-benchmark` (gu): it rewrites 35/81 sentences (Numerics 21/23) and leaves no stray digits.
+- On Sarvam's `tts-robustness-benchmark` (gu): it rewrites 35/81 sentences (Numerics 21/23) and leaves no stray digits; audio CER results are above.
 - 100 unit tests pass.
 - The audio numbers above were measured with v0.1.0. v0.1.1 adds the native-speaker spelling fixes (પિસ્તાલીસ…) and joined
   postpositions (છવ્વીસમાં), and still needs an audio re-run.
