@@ -107,13 +107,15 @@ def dist_lattice(hyp, segs):
 
 
 # ---------- scoring ----------
-def build_refs(sents):
+def build_refs(sents, spans=None, whole=None):
+    spans = SPANS if spans is None else spans
+    whole_d = WHOLE if whole is None else whole
     refs, problems = {}, []
     for s in sents:
-        segs, fixed_digits = lattice(s["text"], SPANS.get(s["i"], []))
+        segs, fixed_digits = lattice(s["text"], spans.get(s["i"], []))
         if fixed_digits:
             problems.append((s["i"], fixed_digits))
-        whole = [norm(w) for w in WHOLE.get(s["i"], [])]
+        whole = [norm(w) for w in whole_d.get(s["i"], [])]
         refs[s["i"]] = {"segs": segs, "whole": whole, "len": sum(len(seg[0]) for seg in segs),
                         "cat": s["category"], "changed": s["changed"]}
     return refs, problems
