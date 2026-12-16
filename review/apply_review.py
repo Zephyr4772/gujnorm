@@ -17,7 +17,7 @@ L = lambda p: json.loads(pathlib.Path(p).read_text(encoding="utf-8"))
 BC = L(ROOT / "review" / "answers.json")
 KEY = L(ROOT / "review" / "key.json")
 
-from reviewed_refs import SPANS_B as BSr, SPANS_F as FSr, LOG  # noqa: E402
+from reviewed_refs import SPANS_B as BSr, SPANS_F as FSr, LOG, SPANS_B_POSTHOC as BSp, SPANS_F_POSTHOC as FSp  # noqa: E402
 
 
 def score_run(run, SP, WH, cats):
@@ -47,6 +47,8 @@ B = ROOT / "out" / "bench_run_20261214"; F = ROOT / "out" / "fresh_run"
 fcats = list(dict.fromkeys(s["category"] for s in L(F / "sentences.json")))
 res = {"benchmark": {"pre_registered": score_run(B, BS, BW, list(score.CATS)), "reviewed": score_run(B, BSr, BW, list(score.CATS))},
        "fresh": {"pre_registered": score_run(F, FS, FW, fcats), "reviewed": score_run(F, FSr, FW, fcats)}}
+res["benchmark"]["posthoc_not_blind"] = score_run(B, BSp, BW, list(score.CATS))
+res["fresh"]["posthoc_not_blind"] = score_run(F, FSp, FW, fcats)
 
 # sanity: the pre-registered deltas must equal the published ones
 pub_b = L(ROOT / "benchmark" / "results" / "scores.json"); pub_f = L(ROOT / "benchmark" / "results_fresh" / "scores.json")
@@ -87,6 +89,12 @@ for setname, label, cats in (("benchmark", "Benchmark", ["Numerics", "STEM", "AL
         for c in cats:
             p = res[setname]["pre_registered"][arm]["all voices"][c]; r = res[setname]["reviewed"][arm]["all voices"][c]
             md.append(row(f"{label}, {armlab}, {c}", p, r))
+md += ["", "Post-hoc, not blind (reviewer shown 4 forms gujnorm writes; 3 accepted, see reviewed_refs.POSTHOC), all voices:"]
+for setname, label, arm, c in (("benchmark", "Benchmark", "v011", "Numerics"), ("benchmark", "Benchmark", "v011", "ALL"),
+                               ("fresh", "News", "v011", "time"), ("fresh", "News", "v011", "ALL"), ("fresh", "News", "v010", "ALL")):
+    x = res[setname]["posthoc_not_blind"][arm]["all voices"][c]
+    md.append(f"- {label}, {arm}, {c}: {x['cer_raw']*100:.2f}% → {x['cer_gujnorm']*100:.2f}%, Δ {x['delta']*100:+.2f} "
+              f"[{x['ci95'][0]*100:+.2f}, {x['ci95'][1]*100:+.2f}]")
 md += ["", f"Permutation p (reviewed): benchmark v0.1.0 {res['benchmark']['reviewed']['v010_permutation']['p_two_sided']:.4f}, "
        f"v0.1.1 {res['benchmark']['reviewed']['v011_permutation']['p_two_sided']:.4f}; news v0.1.0 "
        f"{res['fresh']['reviewed']['v010_permutation']['p_two_sided']:.4f}, v0.1.1 {res['fresh']['reviewed']['v011_permutation']['p_two_sided']:.4f}",

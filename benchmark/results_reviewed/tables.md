@@ -29,6 +29,13 @@ Changes to the accepted readings: 23 rejected by the reviewer, 3 more by the '�
 | News, v0.1.1, other | 6.44% → 2.34%, Δ -4.09 [-9.21, -0.08] | 6.44% → 2.34%, Δ -4.09 [-9.21, -0.08] |
 | News, v0.1.1, ALL | 6.84% → 4.51%, Δ -2.32 [-4.57, +0.03] | 7.77% → 5.11%, Δ -2.66 [-4.96, -0.37] |
 
+Post-hoc, not blind (reviewer shown 4 forms gujnorm writes; 3 accepted, see reviewed_refs.POSTHOC), all voices:
+- Benchmark, v011, Numerics: 14.13% → 7.84%, Δ -6.29 [-10.70, -2.70]
+- Benchmark, v011, ALL: 12.28% → 8.81%, Δ -3.47 [-5.43, -1.82]
+- News, v011, time: 21.85% → 17.61%, Δ -4.23 [-8.49, -0.85]
+- News, v011, ALL: 7.77% → 4.90%, Δ -2.87 [-5.18, -0.59]
+- News, v010, ALL: 7.77% → 4.94%, Δ -2.83 [-5.11, -0.57]
+
 Permutation p (reviewed): benchmark v0.1.0 0.2681, v0.1.1 0.0000; news v0.1.0 0.0000, v0.1.1 0.0000
 
 ### Blind listening (Part B, 11 pairs, raw vs v0.1.1, one voice, sample 1)

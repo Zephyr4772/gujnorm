@@ -61,3 +61,25 @@ def reviewed(SP, tag):
 SPANS_B, _lb = reviewed(BS, "B")
 SPANS_F, _lf = reviewed(FS, "F")
 LOG = _lb + _lf
+
+# Post-hoc, NOT part of the reviewed results above (16 Dec 2026). The reviewer was shown four forms that gujnorm writes
+# and that were never on the review list, knowing they came from gujnorm, so this check is not blind. Accepted:
+# "અગિયાર ને પચાસ વાગ્યે", "સાંજે છ વાગ્યા (સુધીમાં)", "સવારે સાડા નવ વાગ્યા(થી)". Rejected: "એકસો ટકા" ("just use સો ટકા").
+# "સાંજે સાડા છ વાગ્યા" (#74, same sentence and pattern as the accepted 9:30 form) is added with them.
+# Also judged: gujnorm's "બે" for the film title "2.0" is "technically correct but sparsely used ... no one uses
+# robot બે", so it stays unaccepted and is listed as a gujnorm bug.
+POSTHOC = {
+    "F1:11:50 વાગ્યે": ["અગિયાર ને પચાસ વાગ્યે"],
+    "B31:6 PM": ["સાંજે છ વાગ્યા"],
+    "B74:09:30 AM": ["સવારે સાડા નવ વાગ્યા"],
+    "B74:06:30 PM": ["સાંજે સાડા છ વાગ્યા"],
+}
+
+
+def with_posthoc(SP, tag):
+    return {i: [(span, alts + POSTHOC.get(f"{tag}{i}:{span}", [])) for span, alts in spans] for i, spans in SP.items()}
+
+
+SPANS_B_POSTHOC = with_posthoc(SPANS_B, "B")
+SPANS_F_POSTHOC = with_posthoc(SPANS_F, "F")
+assert sum(f"{t}{i}:{s}" in POSTHOC for t, SP in (("B", SPANS_B), ("F", SPANS_F)) for i, sp in SP.items() for s, _ in sp) == len(POSTHOC)

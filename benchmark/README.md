@@ -15,7 +15,8 @@ committed before scoring (`fb8524c`), with addendum A for the held-out arm commi
    borderline). Percent improves with a CI well clear of 0, and counted numbers just clear it. Money and decimals
    barely change, and units get very slightly worse. The "time" gain is **not real** (see Result 3). The test found
    **three gujnorm bugs**: hyphenated banknote pairs ("500-1000ની નોટ") read digit by digit, a half-rewritten "1.5GB"
-   that loses its decimal point, and news-style times with a dot ("11.55 વાગ્યા") read as decimals.
+   that loses its decimal point, and news-style times with a dot ("11.55 વાગ્યા") read as decimals. The native review
+   adds smaller ones (below).
 2. **Held out, on Sarvam's benchmark** (gujnorm v0.1.0, written before the benchmark's sentences were seen; Result 1):
    Numerics improve (−3.88 pt [−6.54, −1.65]), STEM gets worse (+3.22 pt), and the overall result is null.
 3. **Current code on Sarvam's benchmark** (Result 2): large gains (all 81: −2.84 pt; Numerics −5.08, STEM −5.07), but in
@@ -134,8 +135,9 @@ and scoring as above. gujnorm changes 65 of the 66 sentences.
   - **#39, #44 "1.5GB", +7 to +12 pt. A gujnorm bug** [listening: Bulbul alone correct, in both]. Only the "1" is rewritten ("એક.5GB"), so Bulbul says
     "એક પાંચ જીબી", **losing the decimal point**. This is the same failure as v0.1.0's "1,3-butadiene": rewriting part
     of a token is worse than leaving it alone.
-  - **#38 film title "2.0", +3 pt.** gujnorm writes "બે", dropping ".0", and Bulbul alone says "બે શૂન્ય". The listener
-    judged gujnorm's version correct and Bulbul's wrong [listening: gujnorm correct], so this is not counted as a bug.
+  - **#38 film title "2.0", +3 pt. A minor gujnorm bug.** gujnorm writes "બે", dropping ".0", and Bulbul alone says
+    "બે શૂન્ય" [listening: gujnorm correct]. Asked directly, the reviewer said "બે" is technically correct but nobody says
+    it: the title is said in English ("two"). gujnorm should leave titles alone.
   - **#53 "KBC-10:", +7 pt.** gujnorm doesn't touch "KBC-10", but Bulbul reads it differently in the two texts
     ("દસથી" vs "વન ઝીરો"). A context effect in the voice, not a gujnorm change [listening: Bulbul alone correct].
   - **#52, #63, #5, ≤ +2.6 pt.** Transcription differences in unrelated words (spellings such as "બાઇક"/"બાઈક")
@@ -180,12 +182,20 @@ without being shown which arm or voice produced anything ([review/](../review/))
   [results_reviewed/listening.json](results_reviewed/listening.json). The automatic audit counts all 11 as harm, so it
   overstates it.
 - **New gaps found in review:** Bulbul reads "રૂ." as "ru" (#21); gujnorm leaves "કિમી" (without dots) unexpanded.
-- **Bias that remains, against gujnorm.** The readings were written from the source text, not from gujnorm's output, and
-  some of gujnorm's own forms are not on the list. Read perfectly, gujnorm's text would still lose points in 7 of 35
-  changed benchmark sentences and 21 of 65 news sentences. Some of these are gujnorm's real bugs listed above. Others are
-  forms nobody reviewed, such as "રાત્રે આઠ વાગ્યે" for "08:00 PM" and "અગિયાર ને પચાસ વાગ્યે" for "11:50 વાગ્યે". The
-  latter is why the reviewed "time" result is near 0. Adding readings after seeing which arm produced them would break
-  the spec, so they were left out; the results understate gujnorm wherever these forms are correct.
+- **gujnorm's own text, checked against the reviewed readings.** The readings were written from the source text, not
+  from gujnorm's output. Scored as if read perfectly, gujnorm's text loses points in 7 of 35 changed benchmark sentences
+  and 21 of 65 news sentences. Every case was sorted:
+  - **gujnorm errors (12 news sentences):** the bugs above (#0, #2, #3 dot times; #19, #21 banknotes; #39, #44
+    "1.5GB"; #38 "2.0"), plus forms the reviewer rejected: "2016-17" → "બે હજાર સોળ-સત્તર", "6.40 લાખ" → "છ દશાંશ ચાર શૂન્ય
+    લાખ", "73.34" spelled "તોતેર" (for "તોંતેર"), and "100%" → "એકસો ટકા" ("just use સો ટકા").
+  - **Left for the voice (5):** gujnorm doesn't rewrite "p.a.", "per bbl", "32KM", a number right after a comma
+    (",80 ટકા") or one joined to a word ("51ગામો"). Whatever Bulbul says there counts for both arms.
+  - **Correct forms missing from the list (4):** "ચાર વત્તા બે" for "[4+2]" (#76, the post-hoc check in Result 2),
+    "અગિયાર ને પચાસ વાગ્યે" (11:50), "સાંજે છ વાગ્યા" (6 PM) and "સવારે સાડા નવ વાગ્યા" (09:30 AM). The reviewer accepted the last three when asked, but was told they came from gujnorm, so this
+    check is **post-hoc and not blind**. With them (and "સાંજે સાડા છ વાગ્યા", same sentence and pattern), the news result is
+    −2.87 [−5.18, −0.59] and the benchmark −3.47 [−5.43, −1.82]. These are not headline numbers.
+  - **The rest (7)** differ only in Latin-script words that gujnorm leaves for the voice (model names, "MP", "KBC-10"); a
+    text-level check can't judge those.
 
 ## Checks that apply to all results
 - **STT repeatability:** 552 of 558 clips (benchmark) and 778 of 783 (fresh) got identical transcripts on two separate

@@ -39,8 +39,8 @@ conclusions (reviewed numbers in brackets below). **Full method, per-voice table
 - **What carries over to new text:** percentages (31 → 0 "percent" on news), ₹ and counted numbers, and clock times
   written with a colon.
 - **What the out-of-sample tests caught:** hyphenated banknote pairs ("500-1000ની નોટ") read digit by digit, "1.5GB"
-  half-rewritten so the decimal point is lost, news-style times with a dot ("11.55 વાગ્યા") read as decimals, and, in
-  the held-out version, technical expressions such as "3 x 10^8 m/s". The common lesson: **leave a token alone rather than rewrite part of
+  half-rewritten so the decimal point is lost, news-style times with a dot ("11.55 વાગ્યા") read as decimals, the film title "2.0"
+  turned into "બે", and, in the held-out version, technical expressions such as "3 x 10^8 m/s". The common lesson: **leave a token alone rather than rewrite part of
   it.** These are open bugs, and the evaluated version was deliberately not changed.
 - **Blind listening** on the 11 sentences where gujnorm scored worse: gujnorm correct in 4, Bulbul alone in 4, both in 1,
   neither in 2. The automatic audit overstates harm.
