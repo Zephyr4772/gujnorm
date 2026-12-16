@@ -133,3 +133,23 @@ A record of where the review differed from addendum C, written after the answers
 - **Random numbers.** Bootstrap and permutation tests previously shared one generator, so a CI depended on how many
   draws came before it. Each now draws from its own generator with the same seed (`score.py`). All published tables
   were regenerated; bounds moved by up to about 0.25 points, and no point estimate changed.
+
+## Addendum E (17 Dec 2026, written before any of its listening): checking the judge on a random sample
+**Why.** Every CER result assumes Saaras transcribes what the voice actually said. The blind listening in addendum C
+covered only sentences picked because gujnorm scored worse, so it cannot tell whether the scorer is right in general.
+
+**Sample.** The frame is every (sentence, voice) cell that gujnorm v0.1.1 changes: 105 on the benchmark and 195 on the
+news set. 15 cells are drawn at random from each (seed 20261217, `review/build_judge_check.py`), without looking at
+scores or transcripts. Each cell gives one pair: sample 1 as-is and sample 1 with gujnorm v0.1.1, in random order.
+
+**Listening.** The native speaker, blind to the arm, marks each pair: A correct, B correct, both or neither. "Correct"
+means every number, symbol and abbreviation is read in a way a Gujarati listener would accept.
+
+**Analysis** (`review/score_judge_check.py`):
+1. **Listener direction:** gujnorm only correct → gujnorm better; as-is only correct → as-is better; both or neither → tie.
+2. **Scorer direction:** CER (native-reviewed readings, verbatim pass 1) of the same two clips. A difference of at most
+   1 CER point counts as a tie (primary); exact equality is reported as a sensitivity.
+3. **Reported:** the 3 × 3 agreement table, the agreement rate, every disagreement with what was heard and transcribed,
+   and the listener's own net result (gujnorm-only minus as-is-only, sign test), for each set and pooled.
+4. **No threshold is set.** The result is reported whatever it shows. Low agreement means the CER results are less
+   reliable than they look, and that will be said next to them.
