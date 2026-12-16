@@ -1,0 +1,788 @@
+{
+ "B0:5 A": {
+  "પાંચ એમ્પિયર": "unused",
+  "પાંચ એમ્પીયર": "used by 1 transcript(s)",
+  "5 એમ્પિયર": "ignored (digits)",
+  "five ampere": "unused"
+ },
+ "B6:April 21": {
+  "એપ્રિલ એકવીસ": "used by 1 transcript(s)",
+  "એકવીસ એપ્રિલ": "used by 1 transcript(s)",
+  "April twenty first": "unused"
+ },
+ "B6:7 વાગે": {
+  "સાત વાગે": "used by 2 transcript(s)",
+  "સાત વાગ્યે": "unused"
+ },
+ "B7:₹199": {
+  "એકસો નવ્વાણું રૂપિયા": "used by 8 transcript(s)",
+  "199 રૂપિયા": "ignored (digits)",
+  "રૂપિયા એકસો નવ્વાણું": "unused"
+ },
+ "B9:Rs. 12000": {
+  "બાર હજાર રૂપિયા": "used by 17 transcript(s)",
+  "12000 રૂપિયા": "ignored (digits)",
+  "રૂપિયા બાર હજાર": "unused",
+  "twelve thousand rupees": "unused"
+ },
+ "B9:5 out of 10": {
+  "પાંચ out of દસ": "unused",
+  "five out of ten": "unused",
+  "પાંચ આઉટ ઓફ દસ": "unused",
+  "દસમાંથી પાંચ": "unused"
+ },
+ "B10:₹10 Cr": {
+  "દસ કરોડ રૂપિયા": "used by 9 transcript(s)",
+  "10 કરોડ રૂપિયા": "ignored (digits)",
+  "₹10 કરોડ": "ignored (digits)",
+  "રૂપિયા દસ કરોડ": "used by 4 transcript(s)"
+ },
+ "B12:1.2% p.a.": {
+  "એક દશાંશ બે ટકા પ્રતિ વર્ષ": "unused",
+  "એક પોઇન્ટ બે ટકા પ્રતિ વર્ષ": "unused",
+  "એક દશાંશ બે ટકા વાર્ષિક": "used by 3 transcript(s)",
+  "1.2 ટકા પ્રતિ વર્ષ": "ignored (digits)",
+  "one point two percent per annum": "unused"
+ },
+ "B14:9876543210": {
+  "નવ આઠ સાત છ પાંચ ચાર ત્રણ બે એક શૂન્ય": "used by 4 transcript(s)",
+  "નવ આઠ સાત છ પાંચ ચાર ત્રણ બે એક ઝીરો": "unused",
+  "nine eight seven six five four three two one zero": "unused"
+ },
+ "B15:1.8%": {
+  "એક દશાંશ આઠ ટકા": "used by 2 transcript(s)",
+  "એક પોઇન્ટ આઠ ટકા": "unused",
+  "1.8 ટકા": "ignored (digits)",
+  "one point eight percent": "unused"
+ },
+ "B15:₹2,900": {
+  "બે હજાર નવસો રૂપિયા": "only reading",
+  "2900 રૂપિયા": "ignored (digits)",
+  "₹2900": "ignored (digits)"
+ },
+ "B17:March 12, 1930": {
+  "માર્ચ બાર ઓગણીસો ત્રીસ": "used by 6 transcript(s)",
+  "12 માર્ચ 1930": "ignored (digits)",
+  "બાર માર્ચ ઓગણીસો ત્રીસ": "used by 10 transcript(s)"
+ },
+ "B17:241 miles": {
+  "બસો એકતાલીસ miles": "used by 16 transcript(s)",
+  "બસો એકતાલીસ માઇલ": "unused",
+  "two hundred forty one miles": "unused"
+ },
+ "B19:0.9%": {
+  "શૂન્ય દશાંશ નવ ટકા": "used by 6 transcript(s)",
+  "શૂન્ય પોઇન્ટ નવ ટકા": "unused",
+  "0.9 ટકા": "ignored (digits)",
+  "zero point nine percent": "unused"
+ },
+ "B19:$81.20 per bbl": {
+  "એક્યાસી ડોલર વીસ સેન્ટ પ્રતિ બેરલ": "used by 2 transcript(s)",
+  "એક્યાસી દશાંશ બે શૂન્ય ડોલર પ્રતિ બેરલ": "used by 4 transcript(s)",
+  "એક્યાસી પોઇન્ટ બે ડોલર per barrel": "unused",
+  "81.20 ડોલર પ્રતિ બેરલ": "ignored (digits)",
+  "eighty one dollars twenty cents per barrel": "unused"
+ },
+ "B19:$1.05": {
+  "એક ડોલર પાંચ સેન્ટ": "used by 2 transcript(s)",
+  "એક દશાંશ શૂન્ય પાંચ ડોલર": "used by 4 transcript(s)",
+  "1.05 ડોલર": "ignored (digits)",
+  "one dollar five cents": "unused"
+ },
+ "B19:$76.50": {
+  "છોતેર ડોલર પચાસ સેન્ટ": "used by 1 transcript(s)",
+  "છોંતેર ડોલર પચાસ સેન્ટ": "unused",
+  "સાડા છોતેર ડોલર": "used by 1 transcript(s)",
+  "76.50 ડોલર": "ignored (digits)",
+  "seventy six dollars fifty cents": "unused",
+  "છોતેર દશાંશ પચાસ ડોલર": "used by 3 transcript(s)",
+  "છોતેર પોઇન્ટ પચાસ ડોલર": "unused"
+ },
+ "B20:BA-112": {
+  "BA એકસો બાર": "unused",
+  "બી એ એકસો બાર": "unused",
+  "બીએ એકસો બાર": "unused",
+  "BA one one two": "used by 5 transcript(s)",
+  "બી એ એક એક બે": "unused"
+ },
+ "B20:08:00 PM": {
+  "રાત્રે આઠ": "used by 3 transcript(s)",
+  "સાંજે આઠ": "unused",
+  "આઠ PM": "unused",
+  "8 PM": "ignored (digits)",
+  "આઠ પીએમ": "unused",
+  "eight PM": "unused"
+ },
+ "B20:Terminal 4": {
+  "Terminal ચાર": "unused",
+  "ટર્મિનલ ચાર": "unused",
+  "Terminal four": "unused"
+ },
+ "B21:₹950": {
+  "નવસો પચાસ રૂપિયા": "used by 4 transcript(s)",
+  "950 રૂપિયા": "ignored (digits)",
+  "રૂપિયા નવસો પચાસ": "unused"
+ },
+ "B22:7:30 AM": {
+  "સવારે સાડા સાત": "used by 6 transcript(s)",
+  "સાડા સાત AM": "unused",
+  "સાત ત્રીસ AM": "unused",
+  "સાત વાગીને ત્રીસ મિનિટ": "used by 5 transcript(s)",
+  "seven thirty AM": "unused",
+  "સાડા સાત": "unused"
+ },
+ "B26:100 °C": {
+  "સો ડિગ્રી સેલ્સિયસ": "unused",
+  "એકસો ડિગ્રી સેલ્સિયસ": "used by 2 transcript(s)",
+  "100 ડિગ્રી સેલ્સિયસ": "ignored (digits)",
+  "100°C": "ignored (digits)"
+ },
+ "B28:September 24, 2007": {
+  "સપ્ટેમ્બર ચોવીસ બે હજાર સાત": "used by 3 transcript(s)",
+  "24 સપ્ટેમ્બર 2007": "ignored (digits)",
+  "ચોવીસ સપ્ટેમ્બર બે હજાર સાત": "used by 6 transcript(s)",
+  "September twenty four two thousand seven": "unused"
+ },
+ "B28:MS Dhoni": {
+  "એમએસ Dhoni": "unused",
+  "એમ એસ ધોની": "unused",
+  "એમએસ ધોની": "unused"
+ },
+ "B28:5 runs": {
+  "પાંચ runs": "unused",
+  "five runs": "unused",
+  "પાંચ રન": "unused"
+ },
+ "B28:850 million": {
+  "આઠસો પચાસ million": "unused",
+  "eight hundred fifty million": "unused",
+  "આઠસો પચાસ મિલિયન": "unused",
+  "પંચ્યાસી કરોડ": "unused"
+ },
+ "B30:15 km": {
+  "પંદર કિલોમીટર": "used by 1 transcript(s)",
+  "15 કિલોમીટર": "ignored (digits)",
+  "પંદર કિમી": "unused",
+  "fifteen kilometers": "unused"
+ },
+ "B31:6 PM": {
+  "સાંજે છ": "used by 10 transcript(s)",
+  "છ PM": "unused",
+  "છ પીએમ": "unused",
+  "સાંજના છ": "unused",
+  "six PM": "unused"
+ },
+ "B31:AI": {
+  "એઆઈ": "unused",
+  "એ આઈ": "unused"
+ },
+ "B33:60 W": {
+  "સાઠ વોટ": "used by 5 transcript(s)",
+  "60 વોટ": "ignored (digits)",
+  "sixty watt": "unused"
+ },
+ "B34:5:30 AM": {
+  "સવારે સાડા પાંચ": "used by 11 transcript(s)",
+  "સાડા પાંચ AM": "unused",
+  "પાંચ ત્રીસ AM": "unused",
+  "પાંચ વાગીને ત્રીસ મિનિટ": "used by 5 transcript(s)",
+  "સાડા પાંચ": "unused"
+ },
+ "B34:75 m": {
+  "પંચોતેર મીટર": "used by 10 transcript(s)",
+  "75 મીટર": "ignored (digits)",
+  "પંચોતેર m": "used by 6 transcript(s)"
+ },
+ "B34:300km": {
+  "ત્રણસો કિલોમીટર": "used by 16 transcript(s)",
+  "300 કિલોમીટર": "ignored (digits)",
+  "ત્રણસો km": "unused"
+ },
+ "B34:15km": {
+  "પંદર કિલોમીટર": "used by 16 transcript(s)",
+  "15 કિલોમીટર": "ignored (digits)",
+  "પંદર km": "unused"
+ },
+ "B39:220 V": {
+  "બસો વીસ વોલ્ટ": "used by 4 transcript(s)",
+  "220 વોલ્ટ": "ignored (digits)",
+  "two hundred twenty volt": "unused"
+ },
+ "B46:10 N": {
+  "દસ ન્યૂટન": "used by 5 transcript(s)",
+  "10 ન્યૂટન": "ignored (digits)",
+  "ten newton": "unused"
+ },
+ "B48:3 x 10^8 m/s": {
+  "ત્રણ ગુણ્યા દસની ઘાત આઠ મીટર પ્રતિ સેકન્ડ": "unused",
+  "ત્રણ ગુણ્યા દસ ની ઘાત આઠ મીટર પ્રતિ સેકન્ડ": "unused",
+  "ત્રણ ગુણ્યા દસ ટુ ધ પાવર આઠ મીટર પ્રતિ સેકન્ડ": "used by 4 transcript(s)",
+  "ત્રણ ગુણ્યા દસ ઘાત આઠ મીટર પર સેકન્ડ": "unused",
+  "three into ten to the power eight meter per second": "unused"
+ },
+ "B50:Q3": {
+  "ક્યુ થ્રી": "used by 15 transcript(s)",
+  "ક્યુ ત્રણ": "unused",
+  "ક્યૂ3": "ignored (digits)"
+ },
+ "B50:Rs. 12,500 Cr": {
+  "બાર હજાર પાંચસો કરોડ રૂપિયા": "used by 15 transcript(s)",
+  "12,500 કરોડ રૂપિયા": "ignored (digits)",
+  "રૂપિયા બાર હજાર પાંચસો કરોડ": "unused",
+  "સાડા બાર હજાર કરોડ રૂપિયા": "unused"
+ },
+ "B50:11.5 %": {
+  "અગિયાર દશાંશ પાંચ ટકા": "used by 5 transcript(s)",
+  "સાડા અગિયાર ટકા": "used by 10 transcript(s)",
+  "11.5%": "ignored (digits)",
+  "અગિયાર પોઇન્ટ પાંચ ટકા": "unused",
+  "eleven point five percent": "unused"
+ },
+ "B50:YoY": {
+  "વાય ઓ વાય": "unused",
+  "વાયઓવાય": "unused",
+  "year on year": "used by 15 transcript(s)"
+ },
+ "B50:Rs. 520": {
+  "પાંચસો વીસ રૂપિયા": "used by 15 transcript(s)",
+  "520 રૂપિયા": "ignored (digits)",
+  "રૂપિયા પાંચસો વીસ": "unused"
+ },
+ "B50:10 grams": {
+  "દસ grams": "used by 15 transcript(s)",
+  "દસ ગ્રામ": "unused",
+  "ten grams": "unused"
+ },
+ "B50:Rs. 65,500": {
+  "પાંસઠ હજાર પાંચસો રૂપિયા": "used by 15 transcript(s)",
+  "65,500 રૂપિયા": "ignored (digits)",
+  "રૂપિયા પાંસઠ હજાર પાંચસો": "unused",
+  "સાડા પાંસઠ હજાર રૂપિયા": "unused"
+ },
+ "B51:₹60,000 per 10g": {
+  "સાઠ હજાર રૂપિયા પ્રતિ દસ ગ્રામ": "unused",
+  "60,000 રૂપિયા પ્રતિ 10 ગ્રામ": "ignored (digits)",
+  "સાઠ હજાર રૂપિયા per દસ ગ્રામ": "used by 3 transcript(s)",
+  "સાઠ હજાર રૂપિયા દર દસ ગ્રામ": "unused"
+ },
+ "B52:1H NMR": {
+  "વન એચ એન એમ આર": "unused",
+  "એક એચ એનએમઆર": "unused",
+  "one H NMR": "unused"
+ },
+ "B52:(δ)": {
+  "ડેલ્ટા": "unused",
+  "delta": "unused"
+ },
+ "B52:TMS, Si(CH3)4": {
+  "ટીએમએસ એસ આઈ સી એચ થ્રી ફોર": "used by 9 transcript(s)",
+  "TMS Si CH3 4": "ignored (digits)",
+  "ટી એમ એસ સિલિકોન સી એચ ત્રણ ચાર": "unused"
+ },
+ "B52:ppm": {
+  "પીપીએમ": "unused",
+  "પી પી એમ": "unused"
+ },
+ "B55:101325 Pa": {
+  "એક લાખ એક હજાર ત્રણસો પચ્ચીસ પાસ્કલ": "used by 2 transcript(s)",
+  "એક લાખ એક હજાર ત્રણસો પચીસ પાસ્કલ": "used by 3 transcript(s)",
+  "101325 પાસ્કલ": "ignored (digits)"
+ },
+ "B60:10 માંથી": {
+  "દસ માંથી": "unused",
+  "દસમાંથી": "unused",
+  "ten માંથી": "unused"
+ },
+ "B61:8765432109": {
+  "આઠ સાત છ પાંચ ચાર ત્રણ બે એક શૂન્ય નવ": "used by 11 transcript(s)",
+  "આઠ સાત છ પાંચ ચાર ત્રણ બે એક ઝીરો નવ": "unused"
+ },
+ "B61:₹2500": {
+  "બે હજાર પાંચસો રૂપિયા": "used by 11 transcript(s)",
+  "2500 રૂપિયા": "ignored (digits)",
+  "રૂપિયા બે હજાર પાંચસો": "unused",
+  "પચ્ચીસસો રૂપિયા": "unused"
+ },
+ "B61:EMI": {
+  "ઇએમઆઇ": "unused",
+  "ઈ એમ આઈ": "used by 4 transcript(s)"
+ },
+ "B61:15/03/2025": {
+  "પંદર માર્ચ બે હજાર પચ્ચીસ": "used by 11 transcript(s)",
+  "પંદર માર્ચ બે હજાર પચીસ": "unused",
+  "પંદર ત્રણ બે હજાર પચીસ": "unused",
+  "પંદર સ્લેશ શૂન્ય ત્રણ સ્લેશ બે હજાર પચીસ": "unused"
+ },
+ "B63:18–20 km/l": {
+  "અઢારથી વીસ કિલોમીટર પ્રતિ લિટર": "used by 1 transcript(s)",
+  "અઢાર થી વીસ કિલોમીટર પ્રતિ લીટર": "used by 1 transcript(s)",
+  "18-20 km/l": "ignored (digits)",
+  "eighteen to twenty kilometers per liter": "unused"
+ },
+ "B67:9988776655": {
+  "નવ નવ આઠ આઠ સાત સાત છ છ પાંચ પાંચ": "used by 8 transcript(s)",
+  "ડબલ નવ ડબલ આઠ ડબલ સાત ડબલ છ ડબલ પાંચ": "unused"
+ },
+ "B67:OTP": {
+  "ઓટીપી": "unused",
+  "ઓ ટી પી": "unused"
+ },
+ "B67:7890": {
+  "સાત આઠ નવ શૂન્ય": "used by 8 transcript(s)",
+  "સાત હજાર આઠસો નેવું": "unused",
+  "અઠ્યોતેર નેવું": "unused"
+ },
+ "B67:10 મિનિટ": {
+  "દસ મિનિટ": "only reading"
+ },
+ "B71:882/1": {
+  "આઠસો બ્યાસી સ્લેશ એક": "unused",
+  "આઠસો બ્યાસી બટા એક": "used by 12 transcript(s)",
+  "આઠસો બ્યાસી ભાગ્યા એક": "unused",
+  "આઠ આઠ બે સ્લેશ એક": "unused"
+ },
+ "B71:10:00 AM": {
+  "સવારે દસ": "unused",
+  "સવારે દસ વાગ્યે": "used by 7 transcript(s)",
+  "દસ AM": "unused",
+  "દસ વાગ્યે": "used by 5 transcript(s)",
+  "ten AM": "unused"
+ },
+ "B71:7/12": {
+  "સાત બાર": "unused",
+  "સાત બટા બાર": "used by 8 transcript(s)",
+  "સાત સ્લેશ બાર": "unused",
+  "સાતબાર": "unused"
+ },
+ "B72:30 s": {
+  "ત્રીસ સેકન્ડ": "used by 2 transcript(s)",
+  "30 સેકન્ડ": "ignored (digits)",
+  "thirty seconds": "unused"
+ },
+ "B74:09:30 AM": {
+  "સવારે સાડા નવ": "unused",
+  "સાડા નવ AM": "unused",
+  "9:30 AM": "ignored (digits)",
+  "નવ ત્રીસ AM": "unused",
+  "નવ વાગીને ત્રીસ મિનિટ": "used by 1 transcript(s)",
+  "સાડા નવ વાગ્યા": "used by 2 transcript(s)"
+ },
+ "B74:06:30 PM": {
+  "સાંજે સાડા છ": "unused",
+  "સાડા છ PM": "unused",
+  "6:30 PM": "ignored (digits)",
+  "સાડા છ વાગ્યા": "used by 2 transcript(s)"
+ },
+ "B75:50 kg": {
+  "પચાસ કિલોગ્રામ": "used by 1 transcript(s)",
+  "પચાસ કિલો": "used by 2 transcript(s)",
+  "50 કિલોગ્રામ": "ignored (digits)",
+  "fifty kg": "unused"
+ },
+ "B76:1,3-butadiene": {
+  "વન થ્રી butadiene": "used by 3 transcript(s)",
+  "એક ત્રણ butadiene": "used by 10 transcript(s)",
+  "વન થ્રી બ્યુટાડાઇન": "unused"
+ },
+ "B76:C4H6": {
+  "સી ફોર એચ સિક્સ": "used by 18 transcript(s)",
+  "સી ચાર એચ છ": "unused"
+ },
+ "B76:C2H4": {
+  "સી ટુ એચ ફોર": "used by 18 transcript(s)",
+  "સી બે એચ ચાર": "unused"
+ },
+ "B76:[4+2]": {
+  "ફોર પ્લસ ટુ": "unused",
+  "ચાર પ્લસ બે": "used by 18 transcript(s)",
+  "four plus two": "unused"
+ },
+ "B76:C6H10": {
+  "સી સિક્સ એચ ટેન": "used by 18 transcript(s)",
+  "સી છ એચ દસ": "unused"
+ },
+ "B77:₹11,200": {
+  "અગિયાર હજાર બસો રૂપિયા": "used by 4 transcript(s)",
+  "11,200 રૂપિયા": "ignored (digits)",
+  "રૂપિયા અગિયાર હજાર બસો": "unused"
+ },
+ "F0:11.55 વાગ્યા": {
+  "અગિયાર વાગીને પંચાવન મિનિટ": "unused",
+  "બાર વાગ્યામાં પાંચ મિનિટ": "unused",
+  "અગિયાર વાગ્યે પંચાવન મિનિટ": "unused"
+ },
+ "F1:11:50 વાગ્યે": {
+  "અગિયાર વાગીને પચાસ મિનિટે": "used by 3 transcript(s)",
+  "અગિયાર વાગીને પચાસ મિનિટ": "unused",
+  "બાર વાગ્યામાં દસ મિનિટે": "unused"
+ },
+ "F2:3.30 વાગ્યે": {
+  "સાડા ત્રણ વાગ્યે": "used by 2 transcript(s)",
+  "ત્રણ વાગીને ત્રીસ મિનિટે": "unused"
+ },
+ "F3:4.15 કલાકે": {
+  "સવા ચાર કલાકે": "used by 2 transcript(s)",
+  "સવા ચાર વાગ્યે": "unused",
+  "ચાર વાગીને પંદર મિનિટે": "unused"
+ },
+ "F4:75 કિમી": {
+  "પંચોતેર કિલોમીટર": "unused",
+  "પંચોતેર કિમી": "unused",
+  "પંચોતેર કિ મી": "unused"
+ },
+ "F5:100 કિમી": {
+  "સો કિલોમીટર": "unused",
+  "એકસો કિલોમીટર": "unused",
+  "સો કિમી": "unused",
+  "એકસો કિમી": "used by 2 transcript(s)"
+ },
+ "F6:10 કિલોમીટર": {
+  "દસ કિલોમીટર": "only reading"
+ },
+ "F7:19 હજારમાં": {
+  "ઓગણીસ હજારમાં": "only reading"
+ },
+ "F7:700kg": {
+  "સાતસો કિલો": "used by 1 transcript(s)",
+  "સાતસો કિલોગ્રામ": "used by 1 transcript(s)",
+  "સાતસો કેજી": "unused",
+  "સાતસો કે જી": "unused"
+ },
+ "F8:200 કિમી": {
+  "બસો કિલોમીટર": "unused",
+  "બસો કિમી": "used by 2 transcript(s)"
+ },
+ "F9:470 કિમી": {
+  "ચારસો સિત્તેર કિલોમીટર": "unused",
+  "ચારસો સિત્તેર કિમી": "used by 1 transcript(s)"
+ },
+ "F10:125 કિમી": {
+  "એકસો પચીસ કિલોમીટર": "unused",
+  "એકસો પચ્ચીસ કિલોમીટર": "unused",
+  "સવાસો કિલોમીટર": "unused",
+  "એકસો પચીસ કિમી": "unused",
+  "એકસો પચ્ચીસ કિમી": "used by 1 transcript(s)"
+ },
+ "F11:15કિલોના": {
+  "પંદર કિલોના": "only reading"
+ },
+ "F11:15 લિટર": {
+  "પંદર લિટર": "used by 5 transcript(s)",
+  "પંદર લીટર": "unused"
+ },
+ "F12:1 લીટરમાં": {
+  "એક લીટરમાં": "used by 1 transcript(s)",
+  "એક લિટરમાં": "used by 1 transcript(s)"
+ },
+ "F12:32KM": {
+  "બત્રીસ કિલોમીટર": "used by 2 transcript(s)",
+  "બત્રીસ કેએમ": "unused",
+  "બત્રીસ કે એમ": "unused",
+  "બત્રીસ કિમી": "unused"
+ },
+ "F13:400 રૂપિયા": {
+  "ચારસો રૂપિયા": "only reading"
+ },
+ "F13:10 ગ્રામનો": {
+  "દસ ગ્રામનો": "only reading"
+ },
+ "F14:5-10 હજારની": {
+  "પાંચથી દસ હજારની": "unused",
+  "પાંચ થી દસ હજારની": "unused",
+  "પાંચ દસ હજારની": "unused"
+ },
+ "F15:10-10 ના": {
+  "દસ દસ ના": "unused",
+  "દસ-દસના": "unused",
+  "દસ દસના": "unused"
+ },
+ "F16:2016-17": {
+  "બે હજાર સોળથી સત્તર": "used by 1 transcript(s)",
+  "બે હજાર સોળ થી બે હજાર સત્તર": "used by 1 transcript(s)",
+  "વીસ સોળ સત્તર": "unused"
+ },
+ "F17:30-31 મે": {
+  "ત્રીસ એકત્રીસ મે": "unused",
+  "ત્રીસથી એકત્રીસ મે": "unused",
+  "ત્રીસ અને એકત્રીસ મે": "unused",
+  "ત્રીસ થી એકત્રીસ મે": "unused"
+ },
+ "F18:65-78 હજાર": {
+  "પાંસઠથી અઠ્ઠોતેર હજાર": "unused",
+  "પાંસઠ થી ઇઠ્યોતેર હજાર": "unused",
+  "પાંસઠથી ઇઠ્યોતેર હજાર": "unused"
+ },
+ "F19:500-1000ની": {
+  "પાંચસો હજારની": "unused",
+  "પાંચસો અને હજારની": "unused",
+  "પાંચસો એક હજારની": "used by 4 transcript(s)",
+  "પાંચસો-હજારની": "unused",
+  "પાંચસોથી હજારની": "unused"
+ },
+ "F20:50-60 લાખ": {
+  "પચાસથી સાઠ લાખ": "unused",
+  "પચાસ થી સાઠ લાખ": "unused",
+  "પચાસ સાઠ લાખ": "unused"
+ },
+ "F21:રૂ.500-1000ની": {
+  "પાંચસો હજાર રૂપિયાની": "unused",
+  "પાંચસો અને હજાર રૂપિયાની": "unused",
+  "પાંચસો એક હજાર રૂપિયાની": "used by 2 transcript(s)"
+ },
+ "F21:રૂ.2000ની": {
+  "બે હજાર રૂપિયાની": "used by 1 transcript(s)",
+  "રૂપિયા બે હજારની": "used by 1 transcript(s)"
+ },
+ "F22:30%": {
+  "ત્રીસ ટકા": "used by 1 transcript(s)",
+  "થર્ટી પર્સેન્ટ": "used by 2 transcript(s)"
+ },
+ "F22:70%": {
+  "સિત્તેર ટકા": "used by 1 transcript(s)",
+  "સેવન્ટી પર્સેન્ટ": "used by 1 transcript(s)"
+ },
+ "F23:8.2%": {
+  "આઠ દશાંશ બે ટકા": "used by 3 transcript(s)",
+  "આઠ પોઇન્ટ બે ટકા": "unused",
+  "એઇટ પોઇન્ટ ટુ પર્સેન્ટ": "unused"
+ },
+ "F24:48 દુકાનો": {
+  "અડતાલીસ દુકાનો": "used by 2 transcript(s)",
+  "અડતાળીસ દુકાનો": "used by 1 transcript(s)"
+ },
+ "F24:80 ટકા": {
+  "એંસી ટકા": "only reading"
+ },
+ "F25:3 ટકા": {
+  "ત્રણ ટકા": "only reading"
+ },
+ "F26:50%": {
+  "પચાસ ટકા": "used by 1 transcript(s)",
+  "ફિફ્ટી પર્સેન્ટ": "used by 1 transcript(s)"
+ },
+ "F27:42 દવાઓનાં": {
+  "બેતાલીસ દવાઓનાં": "used by 3 transcript(s)",
+  "બેતાળીસ દવાઓનાં": "used by 1 transcript(s)"
+ },
+ "F27:85 ટકા": {
+  "પંચ્યાસી ટકા": "used by 4 transcript(s)",
+  "પંચાસી ટકા": "unused"
+ },
+ "F28:4 ટકાનો": {
+  "ચાર ટકાનો": "only reading"
+ },
+ "F29:8 ટકા": {
+  "આઠ ટકા": "only reading"
+ },
+ "F30:8%": {
+  "આઠ ટકા": "used by 1 transcript(s)",
+  "એઇટ પર્સેન્ટ": "used by 2 transcript(s)"
+ },
+ "F31:399ના": {
+  "ત્રણસો નવ્વાણુંના": "used by 4 transcript(s)",
+  "ત્રણસો નવ્વાણુના": "unused",
+  "થ્રી નાઇન નાઇનના": "unused"
+ },
+ "F31:100%": {
+  "સો ટકા": "used by 1 transcript(s)",
+  "હન્ડ્રેડ પર્સેન્ટ": "used by 1 transcript(s)"
+ },
+ "F32:18 મહિનામાં": {
+  "અઢાર મહિનામાં": "only reading"
+ },
+ "F32:2.19 ટકા": {
+  "બે દશાંશ એક નવ ટકા": "used by 1 transcript(s)",
+  "બે પોઇન્ટ એક નવ ટકા": "used by 1 transcript(s)",
+  "બે દશાંશ ઓગણીસ ટકા": "unused",
+  "બે પોઇન્ટ ઓગણીસ ટકા": "unused"
+ },
+ "F33:15 ટકા": {
+  "પંદર ટકા": "only reading"
+ },
+ "F34:6.40 લાખ": {
+  "છ લાખ ચાલીસ હજાર": "unused",
+  "છ દશાંશ ચાર લાખ": "used by 3 transcript(s)",
+  "છ પોઇન્ટ ચાર લાખ": "used by 2 transcript(s)",
+  "છ પોઇન્ટ ચાલીસ લાખ": "unused"
+ },
+ "F35:3.5 વર્ષમાં": {
+  "સાડા ત્રણ વર્ષમાં": "used by 2 transcript(s)",
+  "ત્રણ દશાંશ પાંચ વર્ષમાં": "unused",
+  "ત્રણ પોઇન્ટ પાંચ વર્ષમાં": "used by 4 transcript(s)"
+ },
+ "F35:10 હજાર": {
+  "દસ હજાર": "only reading"
+ },
+ "F36:0.34": {
+  "શૂન્ય દશાંશ ત્રણ ચાર": "used by 1 transcript(s)",
+  "શૂન્ય પોઇન્ટ ત્રણ ચાર": "used by 1 transcript(s)",
+  "ઝીરો પોઇન્ટ થ્રી ફોર": "unused",
+  "શૂન્ય પોઇન્ટ ચોત્રીસ": "unused"
+ },
+ "F36:6T": {
+  "સિક્સ ટી": "used by 2 transcript(s)",
+  "છ ટી": "unused"
+ },
+ "F37:20 મેગાપિક્સલ": {
+  "વીસ મેગાપિક્સલ": "only reading"
+ },
+ "F37:Nokia 8.1": {
+  "નોકિયા આઠ પોઇન્ટ એક": "used by 1 transcript(s)",
+  "નોકિયા આઠ દશાંશ એક": "used by 1 transcript(s)",
+  "Nokia એઇટ પોઇન્ટ વન": "unused",
+  "નોકિયા એઇટ પોઇન્ટ વન": "unused"
+ },
+ "F38:2.0નું": {
+  "ટુ પોઇન્ટ ઓનું": "unused",
+  "ટુ પોઇન્ટ ઝીરોનું": "unused",
+  "બે પોઇન્ટ શૂન્યનું": "unused",
+  "બે પોઇન્ટ ઓનું": "used by 2 transcript(s)",
+  "ટુ પોઇન્ટ ઓ નું": "unused"
+ },
+ "F39:1.5GB": {
+  "દોઢ જીબી": "unused",
+  "એક પોઇન્ટ પાંચ જીબી": "unused",
+  "એક દશાંશ પાંચ જીબી": "used by 3 transcript(s)",
+  "વન પોઇન્ટ ફાઇવ જીબી": "unused",
+  "દોઢ GB": "unused"
+ },
+ "F40:73.34ની": {
+  "તોંતેર દશાંશ ત્રણ ચારની": "used by 3 transcript(s)",
+  "તોતેર પોઇન્ટ ત્રણ ચારની": "unused",
+  "તોંતેર રૂપિયા ચોત્રીસ પૈસાની": "unused",
+  "તોતેર રૂપિયા ચોત્રીસ પૈસાની": "unused",
+  "તોંતેર પોઇન્ટ ચોત્રીસની": "used by 2 transcript(s)"
+ },
+ "F41:રૂ.2.43": {
+  "બે રૂપિયા તેતાલીસ પૈસા": "used by 2 transcript(s)",
+  "બે રૂપિયા તેંતાળીસ પૈસા": "unused",
+  "રૂપિયા બે દશાંશ ચાર ત્રણ": "used by 3 transcript(s)",
+  "બે દશાંશ ચાર ત્રણ રૂપિયા": "unused",
+  "રૂપિયા બે પોઇન્ટ તેતાલીસ": "unused",
+  "બે પોઇન્ટ તેતાલીસ રૂપિયા": "unused"
+ },
+ "F41:રૂ.3.60નો": {
+  "ત્રણ રૂપિયા સાઠ પૈસાનો": "used by 5 transcript(s)",
+  "રૂપિયા ત્રણ દશાંશ છ શૂન્યનો": "unused",
+  "ત્રણ દશાંશ છ રૂપિયાનો": "unused",
+  "ત્રણ પોઇન્ટ છ રૂપિયાનો": "unused",
+  "ત્રણ રૂપિયા સાઈઠ પૈસાનો": "used by 1 transcript(s)"
+ },
+ "F42:Nokia 7.1": {
+  "નોકિયા સાત પોઇન્ટ એક": "used by 1 transcript(s)",
+  "નોકિયા સાત દશાંશ એક": "used by 1 transcript(s)",
+  "Nokia સેવન પોઇન્ટ વન": "unused",
+  "નોકિયા સેવન પોઇન્ટ વન": "unused"
+ },
+ "F43:943.2 કરોડ": {
+  "નવસો તેતાલીસ દશાંશ બે કરોડ": "used by 2 transcript(s)",
+  "નવસો તેંતાળીસ દશાંશ બે કરોડ": "unused",
+  "નવસો તેતાલીસ પોઇન્ટ બે કરોડ": "unused",
+  "નવસો તેંતાલીસ પોઇન્ટ બે કરોડ": "unused"
+ },
+ "F44:1.5GB": {
+  "દોઢ જીબી": "unused",
+  "એક પોઇન્ટ પાંચ જીબી": "unused",
+  "એક દશાંશ પાંચ જીબી": "used by 3 transcript(s)",
+  "વન પોઇન્ટ ફાઇવ જીબી": "unused",
+  "દોઢ GB": "unused"
+ },
+ "F45:2.2 લાખ": {
+  "બે દશાંશ બે લાખ": "used by 1 transcript(s)",
+  "બે પોઇન્ટ બે લાખ": "used by 2 transcript(s)",
+  "બે લાખ વીસ હજાર": "unused"
+ },
+ "F46:૧૩૭ કરોડની": {
+  "એકસો સાડત્રીસ કરોડની": "only reading"
+ },
+ "F46:51ગામો": {
+  "એકાવન ગામો": "only reading"
+ },
+ "F47:350 રૂપિયા": {
+  "ત્રણસો પચાસ રૂપિયા": "only reading"
+ },
+ "F47:3 અરબ 33 કરોડનું": {
+  "ત્રણ અરબ તેત્રીસ કરોડનું": "used by 1 transcript(s)",
+  "ત્રણ અબજ તેત્રીસ કરોડનું": "unused"
+ },
+ "F48:129 રૂપિયા": {
+  "એકસો ઓગણત્રીસ રૂપિયા": "only reading"
+ },
+ "F49:રૂ.10 હજાર": {
+  "દસ હજાર રૂપિયા": "used by 1 transcript(s)",
+  "રૂપિયા દસ હજાર": "used by 2 transcript(s)"
+ },
+ "F50:5000 રૂપિયા": {
+  "પાંચ હજાર રૂપિયા": "only reading"
+ },
+ "F51:200 કરોડને": {
+  "બસો કરોડને": "only reading"
+ },
+ "F52:21 કરોડ": {
+  "એકવીસ કરોડ": "only reading"
+ },
+ "F53:KBC-10:": {
+  "KBC દસ": "unused",
+  "કેબીસી દસ": "unused",
+  "કે બી સી દસ": "unused",
+  "KBC ટેન": "unused"
+ },
+ "F53:50 લાખનો": {
+  "પચાસ લાખનો": "only reading"
+ },
+ "F54:5500 કરોડનું": {
+  "પાંચ હજાર પાંચસો કરોડનું": "used by 1 transcript(s)",
+  "પંચાવનસો કરોડનું": "unused"
+ },
+ "F55:3 લાખ કરોડ": {
+  "ત્રણ લાખ કરોડ": "only reading"
+ },
+ "F56:19 રૂપિયામાં": {
+  "ઓગણીસ રૂપિયામાં": "only reading"
+ },
+ "F56:54 દિવસની": {
+  "ચોપન દિવસની": "only reading"
+ },
+ "F57:48 MP": {
+  "અડતાલીસ મેગાપિક્સલ": "unused",
+  "અડતાળીસ મેગાપિક્સલ": "unused",
+  "અડતાલીસ એમપી": "unused",
+  "અડતાળીસ એમપી": "used by 2 transcript(s)",
+  "અડતાલીસ એમ પી": "unused",
+  "ફોર્ટી એઇટ એમપી": "unused"
+ },
+ "F57:10 હજાર": {
+  "દસ હજાર": "only reading"
+ },
+ "F58:2017:": {
+  "બે હજાર સત્તર": "used by 6 transcript(s)",
+  "વીસ સત્તર": "unused"
+ },
+ "F59:40 હજારનો": {
+  "ચાલીસ હજારનો": "used by 1 transcript(s)",
+  "ચાળીસ હજારનો": "unused"
+ },
+ "F60:10 મૂડ": {
+  "દસ મૂડ": "only reading"
+ },
+ "F60:10 સ્ટેટમેન્ટ્સ": {
+  "દસ સ્ટેટમેન્ટ્સ": "only reading"
+ },
+ "F61:2018:": {
+  "બે હજાર અઢાર": "used by 3 transcript(s)",
+  "વીસ અઢાર": "unused"
+ },
+ "F62:2008ની": {
+  "બે હજાર આઠની": "only reading"
+ },
+ "F63:10 ફેમસ": {
+  "દસ ફેમસ": "only reading"
+ },
+ "F65:નંબર 9 પરથી 3 પર": {
+  "નંબર નવ પરથી ત્રણ પર": "only reading"
+ },
+ "F65:નંબર 1 પર": {
+  "નંબર એક પર": "used by 4 transcript(s)",
+  "નંબર વન પર": "unused"
+ }
+}

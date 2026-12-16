@@ -117,3 +117,19 @@ Every sentence that is worse beyond sample noise is listed, including product na
    "native-reviewed readings".
 4. Part B is reported as counts (gujnorm correct / raw correct / both / neither), with the key published afterwards.
 5. gujnorm is not changed.
+
+## Addendum D (16 Dec 2026, written after the review): how the review was actually run
+A record of where the review differed from addendum C, written after the answers came in.
+- **Score-affecting readings only.** Part A was shortened (`review/build_focus.py`). Each reading was tested against
+  every transcript (all arms, voices and both verbatim passes; `review/used_readings.py`), and only readings whose
+  removal changes some clip's edit distance were shown: 189 of 486. The rest contain digits (ignored by rule 2) or are
+  never the closest match, so rejecting them changes no score.
+- **Follow-up round.** Rejections can make a hidden reading the closest match. After the first round, 10 such readings
+  were found (`used_readings.py <out> reviewed`) and judged by the reviewer (9 kept, 1 rejected); a second check found
+  none left.
+- **Free-text additions** were turned into readings in `review/reviewed_refs.py`, each with the note it came from. Two
+  ambiguous points were confirmed with the reviewer: the $76.50 note, and that "રૂ." read as "ru" is wrong everywhere
+  (it had been rejected in two cards and kept in two).
+- **Random numbers.** Bootstrap and permutation tests previously shared one generator, so a CI depended on how many
+  draws came before it. Each now draws from its own generator with the same seed (`score.py`). All published tables
+  were regenerated; bounds moved by up to about 0.25 points, and no point estimate changed.

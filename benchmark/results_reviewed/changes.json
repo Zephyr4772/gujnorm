@@ -1,0 +1,162 @@
+[
+ {
+  "change": "rejected",
+  "span_id": "B0:5 A",
+  "reading": "પાંચ એ"
+ },
+ {
+  "change": "rejected",
+  "span_id": "B6:April 21",
+  "reading": "21 એપ્રિલ"
+ },
+ {
+  "change": "rejected",
+  "span_id": "B6:April 21",
+  "reading": "April twenty one"
+ },
+ {
+  "change": "added",
+  "span_id": "B9:5 out of 10",
+  "reading": "દસમાંથી પાંચ"
+ },
+ {
+  "change": "rejected",
+  "span_id": "B12:1.2% p.a.",
+  "reading": "એક દશાંશ બે ટકા પી એ"
+ },
+ {
+  "change": "rejected",
+  "span_id": "B15:₹2,900",
+  "reading": "રૂપિયા બે હજાર નવસો"
+ },
+ {
+  "change": "rejected",
+  "span_id": "B17:March 12, 1930",
+  "reading": "March twelve nineteen thirty"
+ },
+ {
+  "change": "rejected",
+  "span_id": "B17:241 miles",
+  "reading": "બસો એકતાળીસ miles"
+ },
+ {
+  "change": "rejected",
+  "span_id": "B17:241 miles",
+  "reading": "બસો એકતાળીસ માઇલ"
+ },
+ {
+  "change": "rejected",
+  "span_id": "B19:$76.50",
+  "reading": "છોતેર દશાંશ પાંચ શૂન્ય ડોલર"
+ },
+ {
+  "change": "added",
+  "span_id": "B19:$76.50",
+  "reading": "છોતેર દશાંશ પચાસ ડોલર"
+ },
+ {
+  "change": "added",
+  "span_id": "B19:$76.50",
+  "reading": "છોતેર પોઇન્ટ પચાસ ડોલર"
+ },
+ {
+  "change": "rejected",
+  "span_id": "B63:18–20 km/l",
+  "reading": "અઢાર વીસ કિલોમીટર પ્રતિ લિટર"
+ },
+ {
+  "change": "rejected",
+  "span_id": "B74:06:30 PM",
+  "reading": "છ ત્રીસ PM"
+ },
+ {
+  "change": "rejected",
+  "span_id": "F0:11.55 વાગ્યા",
+  "reading": "અગિયાર પંચાવન વાગ્યા"
+ },
+ {
+  "change": "rejected",
+  "span_id": "F1:11:50 વાગ્યે",
+  "reading": "અગિયાર પચાસ વાગ્યે"
+ },
+ {
+  "change": "rejected",
+  "span_id": "F2:3.30 વાગ્યે",
+  "reading": "ત્રણ ત્રીસ વાગ્યે"
+ },
+ {
+  "change": "rejected",
+  "span_id": "F3:4.15 કલાકે",
+  "reading": "ચાર પંદર કલાકે"
+ },
+ {
+  "change": "rejected",
+  "span_id": "F16:2016-17",
+  "reading": "બે હજાર સોળ સત્તર"
+ },
+ {
+  "change": "rejected",
+  "span_id": "F16:2016-17",
+  "reading": "બે હજાર સોળ સત્તર"
+ },
+ {
+  "change": "rejected",
+  "span_id": "F18:65-78 હજાર",
+  "reading": "પાંસઠ અઠ્ઠોતેર હજાર"
+ },
+ {
+  "change": "rejected",
+  "span_id": "F21:રૂ.500-1000ની",
+  "reading": "રૂપિયા પાંચસો હજારની"
+ },
+ {
+  "change": "rejected",
+  "span_id": "F21:રૂ.500-1000ની",
+  "reading": "રૂ પાંચસો હજારની"
+ },
+ {
+  "change": "rejected (ru rule)",
+  "span_id": "F21:રૂ.2000ની",
+  "reading": "રૂ બે હજારની"
+ },
+ {
+  "change": "rejected",
+  "span_id": "F34:6.40 લાખ",
+  "reading": "છ દશાંશ ચાર શૂન્ય લાખ"
+ },
+ {
+  "change": "rejected",
+  "span_id": "F40:73.34ની",
+  "reading": "તોતેર દશાંશ ત્રણ ચાર ની"
+ },
+ {
+  "change": "rejected",
+  "span_id": "F41:રૂ.2.43",
+  "reading": "રૂ બે પોઇન્ટ ચાર ત્રણ"
+ },
+ {
+  "change": "added",
+  "span_id": "F41:રૂ.2.43",
+  "reading": "રૂપિયા બે પોઇન્ટ તેતાલીસ"
+ },
+ {
+  "change": "added",
+  "span_id": "F41:રૂ.2.43",
+  "reading": "બે પોઇન્ટ તેતાલીસ રૂપિયા"
+ },
+ {
+  "change": "rejected (ru rule)",
+  "span_id": "F41:રૂ.3.60નો",
+  "reading": "રૂ ત્રણ પોઇન્ટ છ શૂન્યનો"
+ },
+ {
+  "change": "added",
+  "span_id": "F41:રૂ.3.60નો",
+  "reading": "ત્રણ રૂપિયા સાઈઠ પૈસાનો"
+ },
+ {
+  "change": "rejected (ru rule)",
+  "span_id": "F49:રૂ.10 હજાર",
+  "reading": "રૂ દસ હજાર"
+ }
+]

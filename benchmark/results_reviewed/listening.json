@@ -1,0 +1,120 @@
+{
+ "counts": {
+  "gujnorm only": 4,
+  "raw only": 4,
+  "both": 1,
+  "neither": 2
+ },
+ "pairs": [
+  {
+   "q": "L01",
+   "set": "news",
+   "i": 19,
+   "voice": "pooja_gu_customer",
+   "A": "gujnorm",
+   "B": "raw",
+   "answer": "B",
+   "correct": "raw only"
+  },
+  {
+   "q": "L02",
+   "set": "news",
+   "i": 21,
+   "voice": "pooja_gu_customer",
+   "A": "raw",
+   "B": "gujnorm",
+   "answer": "neither",
+   "correct": "neither"
+  },
+  {
+   "q": "L03",
+   "set": "news",
+   "i": 39,
+   "voice": "pooja_gu_customer",
+   "A": "gujnorm",
+   "B": "raw",
+   "answer": "B",
+   "correct": "raw only"
+  },
+  {
+   "q": "L04",
+   "set": "news",
+   "i": 44,
+   "voice": "pooja_gu_customer",
+   "A": "raw",
+   "B": "gujnorm",
+   "answer": "A",
+   "correct": "raw only"
+  },
+  {
+   "q": "L05",
+   "set": "news",
+   "i": 38,
+   "voice": "pooja_gu_customer",
+   "A": "raw",
+   "B": "gujnorm",
+   "answer": "B",
+   "correct": "gujnorm only"
+  },
+  {
+   "q": "L06",
+   "set": "news",
+   "i": 53,
+   "voice": "pooja_gu_customer",
+   "A": "gujnorm",
+   "B": "raw",
+   "answer": "B",
+   "correct": "raw only"
+  },
+  {
+   "q": "L07",
+   "set": "news",
+   "i": 52,
+   "voice": "pooja_gu_customer",
+   "A": "raw",
+   "B": "gujnorm",
+   "answer": "both",
+   "correct": "both"
+  },
+  {
+   "q": "L08",
+   "set": "news",
+   "i": 63,
+   "voice": "pooja_gu_customer",
+   "A": "gujnorm",
+   "B": "raw",
+   "answer": "neither",
+   "correct": "neither"
+  },
+  {
+   "q": "L09",
+   "set": "news",
+   "i": 5,
+   "voice": "pooja_gu_customer",
+   "A": "gujnorm",
+   "B": "raw",
+   "answer": "A",
+   "correct": "gujnorm only"
+  },
+  {
+   "q": "L10",
+   "set": "benchmark",
+   "i": 76,
+   "voice": "pooja_gu_customer",
+   "A": "raw",
+   "B": "gujnorm",
+   "answer": "B",
+   "correct": "gujnorm only"
+  },
+  {
+   "q": "L11",
+   "set": "benchmark",
+   "i": 22,
+   "voice": "bhavik_gu_conversation",
+   "A": "raw",
+   "B": "gujnorm",
+   "answer": "B",
+   "correct": "gujnorm only"
+  }
+ ]
+}

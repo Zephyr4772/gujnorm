@@ -14,7 +14,8 @@ sys.path.insert(0, str(HERE))
 from refs import SPANS, WHOLE  # noqa: E402
 from translit import LATIN_RUN  # noqa: E402
 
-RNG = np.random.default_rng(20261215)
+SEED = 20261215   # every bootstrap and permutation draws from a fresh generator with this seed, so results
+                  # do not depend on how many draws came before (fixed 16 Dec 2026; earlier CIs shared one generator)
 CATS = ["Numerics", "STEM", "Indian Named Entities", "Abbreviations", "Code-mixed", "Romanized", "URLs/Emails/Handles"]
 CATS_ACTIVE = list(CATS)   # replaced by the sample's own categories when another reference file is used
 _C = HERE / "translit_cache.json"            # full cache (not committed: contains benchmark text)
@@ -163,6 +164,7 @@ def boot_ci(x, groups=None, n=10000):
     """95% bootstrap CI of the mean of x. With groups (the benchmark sentence of each value), whole sentences are
     resampled, so the three voices of one sentence stay together (they are not independent)."""
     x = np.asarray(x, dtype=float)
+    RNG = np.random.default_rng(SEED)
     if len(x) == 0:
         return (None, None)
     if groups is None:
@@ -204,6 +206,7 @@ def permutation_test(rows, n=10000):
     c, meta = cells(rows)
     cl = [(np.array(c[k]["raw"] + c[k]["gujnorm"]), len(c[k]["raw"])) for k in c
           if meta[k][1] and c[k]["raw"] and c[k]["gujnorm"]]
+    RNG = np.random.default_rng(SEED)
     obs = np.mean([x[nr:].mean() - x[:nr].mean() for x, nr in cl])
     null = np.empty(n)
     for b in range(n):

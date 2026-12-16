@@ -25,21 +25,25 @@ The voices pronounce Gujarati **words** perfectly. `gujnorm` turns the written f
 ## Measured on Bulbul v4-flash, all three Gujarati voices (Dec 2026)
 
 The judge is Saaras v4 batch STT in verbatim mode, scored against accepted spoken readings. Every method was committed
-before its data was scored. The readings were drafted with an AI assistant and have not been reviewed by a native
-speaker yet. **Full method, per-voice tables, audits and limitations: [benchmark/](benchmark/README.md).**
+before its data was scored. The readings were drafted with an AI assistant; a native speaker then reviewed every
+reading that changes a score, blind to which version produced the audio, and the review changes none of the
+conclusions (reviewed numbers in brackets below). **Full method, per-voice tables, audits and limitations: [benchmark/](benchmark/README.md).**
 
 | Test | What it shows | CER as-is → with gujnorm | Δ (95% CI) |
 |---|---|---|---|
-| **Fresh news text** (66 real sentences gujnorm was never written against) | current code, out of sample | 6.84% → **4.51%** | −2.32 pt [−4.59, +0.05] |
-| Sarvam's tts-robustness-benchmark, Numerics, **held-out** version (v0.1.0) | the approach on unseen text | 13.30% → **9.42%** | −3.88 pt [−6.54, −1.66] |
-| Same benchmark, STEM, held-out version | where it failed | 12.35% → 15.57% | **+3.22 pt (worse)** |
-| Same benchmark, all 81, current code | in sample (rules written after reading it) | 11.76% → 8.92% | −2.84 pt [−4.42, −1.47] |
+| **Fresh news text** (66 real sentences gujnorm was never written against) | current code, out of sample | 6.84% → **4.51%** | −2.32 pt [−4.57, +0.03] (reviewed: −2.66 [−4.96, −0.37]) |
+| Sarvam's tts-robustness-benchmark, Numerics, **held-out** version (v0.1.0) | the approach on unseen text | 13.30% → **9.42%** | −3.88 pt [−6.54, −1.65] (reviewed: −3.96 [−6.48, −1.80]) |
+| Same benchmark, STEM, held-out version | where it failed | 12.35% → 15.57% | **+3.22 pt (worse)** [−0.02, +7.75] |
+| Same benchmark, all 81, current code | in sample (rules written after reading it) | 11.76% → 8.92% | −2.84 pt [−4.42, −1.47] (reviewed: −3.15 [−4.83, −1.68]) |
 
-- **What carries over to new text:** percentages (31 → 0 "percent" on news), clock times, ₹ and counted numbers.
+- **What carries over to new text:** percentages (31 → 0 "percent" on news), ₹ and counted numbers, and clock times
+  written with a colon.
 - **What the out-of-sample tests caught:** hyphenated banknote pairs ("500-1000ની નોટ") read digit by digit, "1.5GB"
-  half-rewritten so the decimal point is lost, "2.0" (a film title) read as "બે", and, in the held-out version,
-  technical expressions such as "3 x 10^8 m/s". The common lesson: **leave a token alone rather than rewrite part of
+  half-rewritten so the decimal point is lost, news-style times with a dot ("11.55 વાગ્યા") read as decimals, and, in
+  the held-out version, technical expressions such as "3 x 10^8 m/s". The common lesson: **leave a token alone rather than rewrite part of
   it.** These are open bugs, and the evaluated version was deliberately not changed.
+- **Blind listening** on the 11 sentences where gujnorm scored worse: gujnorm correct in 4, Bulbul alone in 4, both in 1,
+  neither in 2. The automatic audit overstates harm.
 
 ## Results (Bulbul TTS → Saaras STT, 108 stress sentences that gujnorm changes)
 
