@@ -248,7 +248,7 @@ as scored: [results_reviewed/judge_check.md](results_reviewed/judge_check.md).
 | Benchmark, v0.1.1, all 81 | −3.15 [−4.83, −1.68] | −2.81 [−4.43, −1.42] |
 
 - **What this means.** If English "percent" is acceptable, as this listener says, gujnorm's percent rule changes
-  style, not correctness, and the news result is again borderline (about −1.9 pt, CI touching 0). The held-out
+  style, not correctness, and the news result is again borderline (about −1.9 pt, CI includes 0). The held-out
   Numerics gain on the benchmark survives (−2.75 [−4.76, −1.15]). Whether "percent"
   counts as an error is Sarvam's call; both versions are reported.
 
