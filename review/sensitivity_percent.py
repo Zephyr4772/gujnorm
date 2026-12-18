@@ -3,8 +3,8 @@
 
 In the blind judge check the listener accepted a Gujarati number followed by the English word "percent"
 (e.g. "આઠ દશાંશ બે પર્સેન્ટ"); the references only credit ટકા, or a fully English reading. Asked afterwards,
-the listener confirmed the mixed percent form is acceptable, and that a Gujarati number followed by English
-"rupees" (રૂપીસ) is not. This script adds, to the native-reviewed references, a copy of every reading that
+the listener said the mixed percent form is heard in everyday speech but is adopted, not standard Gujarati, and that
+a Gujarati number followed by English "rupees" (રૂપીસ) is wrong. This script scores the everyday-speech view. This script adds, to the native-reviewed references, a copy of every reading that
 contains ટકા with ટકા replaced by પર્સેન્ટ / પરસેન્ટ, and re-scores. Nothing else changes.
 
   python review/sensitivity_percent.py

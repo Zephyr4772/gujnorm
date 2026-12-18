@@ -37,8 +37,8 @@ conclusions (reviewed numbers in brackets below). **Full method, per-voice table
 | Same benchmark, all 81, current code | in sample (rules written after reading it) | 11.76% → 8.92% | −2.84 pt [−4.42, −1.47] (reviewed: −3.15 [−4.83, −1.68]) |
 
 - **What carries over to new text:** ₹ and counted numbers, and clock times written with a colon. Percentages too
-  (31 → 0 "percent" on news), but a blind native listener accepts a Gujarati number + English "percent", and with
-  that accepted the percent gain disappears and the news result is −1.90 [−4.14, +0.29]
+  (31 → 0 "percent" on news), by the standard-Gujarati readings. A Gujarati number + English "percent" is common in
+  everyday speech; if that is accepted, the percent gain disappears and the news result is −1.90 [−4.14, +0.29]
   ([judge check](benchmark/README.md#judge-check-on-a-random-sample-addendum-e)).
 - **What the out-of-sample tests caught:** hyphenated banknote pairs ("500-1000ની નોટ") read digit by digit, "1.5GB"
   half-rewritten so the decimal point is lost, news-style times with a dot ("11.55 વાગ્યા") read as decimals, the film title "2.0"

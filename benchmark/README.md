@@ -12,8 +12,8 @@ committed before scoring (`fb8524c`), with addendum A for the held-out arm commi
 ## Summary
 1. **Current code, out of sample** (66 real Gujarati news sentences that no version was written against; Result 3):
    CER **6.84% → 4.51%** (Δ −2.32 pt, 95% CI over sentences [−4.57, +0.03], so whether it holds on new sentences is
-   borderline). Percent improves with a CI well clear of 0, but only because the readings demand ટકા: a blind native
-   listener accepts a Gujarati number + English "percent", and with that reading accepted the percent gain disappears
+   borderline). Percent improves with a CI well clear of 0 by the standard-Gujarati readings (ટકા). A Gujarati number
+   + English "percent" is common in everyday speech but not standard; if it is accepted, the percent gain disappears
    and the overall CI is [−4.14, +0.29] (judge check below). Counted numbers just clear 0. Money and decimals
    barely change, and units get very slightly worse. The "time" gain is **not real** (see Result 3). The test found
    **three gujnorm bugs**: hyphenated banknote pairs ("500-1000ની નોટ") read digit by digit, a half-rewritten "1.5GB"
@@ -29,10 +29,11 @@ committed before scoring (`fb8524c`), with addendum A for the held-out arm commi
    overstates harm.
 5. **Across every test**, the misreadings Sarvam listed disappear: English "rupees", "percent" (31 → 0 on news,
    24 → 0 on the benchmark) and "…વાગ્યે ત્રીસ મિનિટ વાગ્યે". The native listener counts English "rupees" after a
-   Gujarati number as wrong, but English "percent" as acceptable, so the "percent" change is a style choice, not a fix.
+   Gujarati number as wrong. English "percent" after one is adopted in everyday speech but is not standard Gujarati,
+   so that fix counts only under the standard-Gujarati view (the one these readings and Sarvam's list use).
 6. **Judge check** (addendum E, 30 random changed pairs, blind): the listener heard no difference in correctness in
-   24 of 30; scorer and listener agree on 17 of 30. Most disagreements come from the readings, not the audio, and one
-   of them (English "percent") removes the clearest news gain. See "Judge check" below.
+   24 of 30; scorer and listener agree on 17 of 30. Most disagreements come from the readings, not the audio: while
+   listening, the reviewer accepted everyday forms that the standard-Gujarati readings reject. See "Judge check" below.
 
 ## Two versions of gujnorm, and why both are reported
 - **v0.1.0 (commit `3646f4b`, 19 Nov 21:21 IST) is held out.** It was written before the benchmark's sentences were
@@ -220,9 +221,10 @@ as scored: [results_reviewed/judge_check.md](results_reviewed/judge_check.md).
   1 point. So most of the measured CER gain is in readings the listener accepts either way.
 - **All 13 disagreements, by cause:**
   - **English "rupees" / "percent" after a Gujarati number (5).** The listener marked both clips correct (#7 twice,
-    #77; news #23, #31); the readings credit only રૂપિયા / ટકા. Asked afterwards, the reviewer ruled "percent"
-    acceptable and "rupees" not ("બે હજાર નવસો" and "rupees don't go together"). So the scorer was right on the three
-    rupees pairs, and the readings were too strict on the two percent pairs.
+    #77; news #23, #31); the readings credit only રૂપિયા / ટકા. Asked afterwards, the reviewer said "rupees" does not go
+    with a Gujarati number, and "percent" after one is heard in everyday speech but is adopted, not standard Gujarati.
+    By the standard-Gujarati view the scorer was right on all five; by the everyday-speech view, on the three rupees
+    pairs only.
   - **Correct forms missing from the reviewed readings (2):** #74 times and #76 "વત્તા", both already in the post-hoc
     list above.
   - **STT spelling noise in other words (2):** news #33 ("પગાર" agreement), #55 ("પસ્કલ"/"પાસ્કલ").
@@ -233,7 +235,7 @@ as scored: [results_reviewed/judge_check.md](results_reviewed/judge_check.md).
   - **Opposite verdicts (1):** news #38, "2.0" (see the audit above; the reviewer later ruled both wrong).
   - **Unexplained (1):** #9, the listener marked only the as-is clip correct, but both transcripts read the numbers the
     same, apart from "રૂપીઝ" in the as-is clip. STT may have missed something audible; not resolved.
-- **Post-hoc (not pre-registered):** with a Gujarati number + "પર્સેન્ટ"/"પરસેન્ટ" accepted (62 readings added,
+- **Post-hoc (not pre-registered), everyday-speech view:** with a Gujarati number + "પર્સેન્ટ"/"પરસેન્ટ" accepted (62 readings added,
   `review/sensitivity_percent.py`), the two percent pairs become ties, and the results change as follows (reviewed
   readings → + mixed percent, all voices; [results_reviewed/sensitivity_percent.md](results_reviewed/sensitivity_percent.md)):
 
@@ -247,10 +249,10 @@ as scored: [results_reviewed/judge_check.md](results_reviewed/judge_check.md).
 | Benchmark, v0.1.1, Numerics | −5.17 [−8.22, −2.48] | −3.96 [−6.73, −1.72] |
 | Benchmark, v0.1.1, all 81 | −3.15 [−4.83, −1.68] | −2.81 [−4.43, −1.42] |
 
-- **What this means.** If English "percent" is acceptable, as this listener says, gujnorm's percent rule changes
-  style, not correctness, and the news result is again borderline (about −1.9 pt, CI includes 0). The held-out
-  Numerics gain on the benchmark survives (−2.75 [−4.76, −1.15]). Whether "percent"
-  counts as an error is Sarvam's call; both versions are reported.
+- **What this means.** The headline numbers use the standard-Gujarati view, and by that view the percent gain is real.
+  If everyday mixed speech is the target instead, gujnorm's percent rule changes style, not correctness, and the news
+  result is borderline (about −1.9 pt, CI includes 0); the held-out Numerics gain on the benchmark survives (−2.75
+  [−4.76, −1.15]). Which standard Bulbul should follow is Sarvam's call; both are reported.
 
 ## Checks that apply to all results
 - **STT repeatability:** 552 of 558 clips (benchmark) and 778 of 783 (fresh) got identical transcripts on two separate
