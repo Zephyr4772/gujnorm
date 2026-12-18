@@ -36,14 +36,19 @@ conclusions (reviewed numbers in brackets below). **Full method, per-voice table
 | Same benchmark, STEM, held-out version | where it failed | 12.35% → 15.57% | **+3.22 pt (worse)** [−0.02, +7.75] |
 | Same benchmark, all 81, current code | in sample (rules written after reading it) | 11.76% → 8.92% | −2.84 pt [−4.42, −1.47] (reviewed: −3.15 [−4.83, −1.68]) |
 
-- **What carries over to new text:** percentages (31 → 0 "percent" on news), ₹ and counted numbers, and clock times
-  written with a colon.
+- **What carries over to new text:** ₹ and counted numbers, and clock times written with a colon. Percentages too
+  (31 → 0 "percent" on news), but a blind native listener accepts a Gujarati number + English "percent", and with
+  that accepted the percent gain disappears and the news result is −1.90 [−4.14, +0.29]
+  ([judge check](benchmark/README.md#judge-check-on-a-random-sample-addendum-e)).
 - **What the out-of-sample tests caught:** hyphenated banknote pairs ("500-1000ની નોટ") read digit by digit, "1.5GB"
   half-rewritten so the decimal point is lost, news-style times with a dot ("11.55 વાગ્યા") read as decimals, the film title "2.0"
   turned into "બે", and, in the held-out version, technical expressions such as "3 x 10^8 m/s". The common lesson: **leave a token alone rather than rewrite part of
   it.** These are open bugs, and the evaluated version was deliberately not changed.
 - **Blind listening** on the 11 sentences where gujnorm scored worse: gujnorm correct in 4, Bulbul alone in 4, both in 1,
   neither in 2. The automatic audit overstates harm.
+- **Judge check** on 30 random changed pairs (blind, plan committed first): the listener heard no difference in
+  correctness in 24 of 30, and agreed with the scorer's direction in 17 of 30. Most disagreements trace to the
+  accepted readings, not the audio.
 
 ## Results (Bulbul TTS → Saaras STT, 108 stress sentences that gujnorm changes)
 

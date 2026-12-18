@@ -12,7 +12,9 @@ committed before scoring (`fb8524c`), with addendum A for the held-out arm commi
 ## Summary
 1. **Current code, out of sample** (66 real Gujarati news sentences that no version was written against; Result 3):
    CER **6.84% → 4.51%** (Δ −2.32 pt, 95% CI over sentences [−4.57, +0.03], so whether it holds on new sentences is
-   borderline). Percent improves with a CI well clear of 0, and counted numbers just clear it. Money and decimals
+   borderline). Percent improves with a CI well clear of 0, but only because the readings demand ટકા: a blind native
+   listener accepts a Gujarati number + English "percent", and with that reading accepted the percent gain disappears
+   and the overall CI is [−4.14, +0.29] (judge check below). Counted numbers just clear 0. Money and decimals
    barely change, and units get very slightly worse. The "time" gain is **not real** (see Result 3). The test found
    **three gujnorm bugs**: hyphenated banknote pairs ("500-1000ની નોટ") read digit by digit, a half-rewritten "1.5GB"
    that loses its decimal point, and news-style times with a dot ("11.55 વાગ્યા") read as decimals. The native review
@@ -26,7 +28,11 @@ committed before scoring (`fb8524c`), with addendum A for the held-out arm commi
    scored worse found gujnorm correct in 4, Bulbul alone in 4, both in 1 and neither in 2. The automatic audit
    overstates harm.
 5. **Across every test**, the misreadings Sarvam listed disappear: English "rupees", "percent" (31 → 0 on news,
-   24 → 0 on the benchmark) and "…વાગ્યે ત્રીસ મિનિટ વાગ્યે".
+   24 → 0 on the benchmark) and "…વાગ્યે ત્રીસ મિનિટ વાગ્યે". The native listener counts English "rupees" after a
+   Gujarati number as wrong, but English "percent" as acceptable, so the "percent" change is a style choice, not a fix.
+6. **Judge check** (addendum E, 30 random changed pairs, blind): the listener heard no difference in correctness in
+   24 of 30; scorer and listener agree on 17 of 30. Most disagreements come from the readings, not the audio, and one
+   of them (English "percent") removes the clearest news gain. See "Judge check" below.
 
 ## Two versions of gujnorm, and why both are reported
 - **v0.1.0 (commit `3646f4b`, 19 Nov 21:21 IST) is held out.** It was written before the benchmark's sentences were
@@ -120,7 +126,7 @@ and scoring as above. gujnorm changes 65 of the 66 sentences.
   વાગ્યા"), and Bulbul alone says the same with "પોઇન્ટ". Both are wrong. gujnorm "wins" these 9 pairs (−1.4 to −1.7 pt
   each) only because દશાંશ is one character shorter than પોઇન્ટ. The one real gain is #1 ("11:50 વાગ્યે"), where Bulbul
   alone says "વાગ્યે" twice. The harm audit below looks only for pairs where gujnorm is worse, so it could not catch this.
-- **Misreadings:** "percent" 31 → 0, "…વાગ્યે ત્રીસ મિનિટ વાગ્યે" 5 → 0, decimal word 90 → 72. (Raw Bulbul said "rupees"
+- **Misreadings:** "percent" 31 → 0 (but see the judge check: the native listener accepts it), "…વાગ્યે ત્રીસ મિનિટ વાગ્યે" 5 → 0, decimal word 90 → 72. (Raw Bulbul said "rupees"
   0 times here, because the news text writes રૂપિયા in words.)
 - **v0.1.0 gives the same result here** (−2.28 pt [−4.53, +0.07]), so on news text the benchmark-era rules neither add
   to nor take away from the result.
@@ -136,8 +142,9 @@ and scoring as above. gujnorm changes 65 of the 66 sentences.
     "એક પાંચ જીબી", **losing the decimal point**. This is the same failure as v0.1.0's "1,3-butadiene": rewriting part
     of a token is worse than leaving it alone.
   - **#38 film title "2.0", +3 pt. A minor gujnorm bug.** gujnorm writes "બે", dropping ".0", and Bulbul alone says
-    "બે શૂન્ય" [listening: gujnorm correct]. Asked directly, the reviewer said "બે" is technically correct but nobody says
-    it: the title is said in English ("two"). gujnorm should leave titles alone.
+    "બે શૂન્ય" [listening: gujnorm correct; blind again in the judge check, same verdict]. Asked directly afterwards, the
+    reviewer ruled both wrong: the title is said "two point oh" (or, read literally, "બે દશાંશ શૂન્ય"). gujnorm should
+    leave titles alone.
   - **#53 "KBC-10:", +7 pt.** gujnorm doesn't touch "KBC-10", but Bulbul reads it differently in the two texts
     ("દસથી" vs "વન ઝીરો"). A context effect in the voice, not a gujnorm change [listening: Bulbul alone correct].
   - **#52, #63, #5, ≤ +2.6 pt.** Transcription differences in unrelated words (spellings such as "બાઇક"/"બાઈક")
@@ -197,6 +204,54 @@ without being shown which arm or voice produced anything ([review/](../review/))
   - **The rest (7)** differ only in Latin-script words that gujnorm leaves for the voice (model names, "MP", "KBC-10"); a
     text-level check can't judge those.
 
+### Judge check on a random sample (addendum E)
+Addendum E was committed before any listening. 30 changed (sentence, voice) pairs, 15 from each set, were drawn at
+random (seed 20261217), and the reviewer marked each clip pair blind: only A correct, only B, both, or neither. The
+scorer's direction for the same two clips uses CER with the reviewed readings (a gap of at most 1 pt is a tie). Results
+as scored: [results_reviewed/judge_check.md](results_reviewed/judge_check.md).
+
+| | pairs | listener and scorer agree | listener: gujnorm only / as-is only / no difference |
+|---|---|---|---|
+| Benchmark | 15 | 7 | 2 / 1 / 12 |
+| News | 15 | 10 | 3 / 0 / 12 |
+| **Pooled** | 30 | **17** | **5 / 1 / 24** (sign test p = 0.22) |
+
+- **The listener heard no difference in correctness in 24 of 30 changed pairs.** In 13, the scorer found a gap over
+  1 point. So most of the measured CER gain is in readings the listener accepts either way.
+- **All 13 disagreements, by cause:**
+  - **English "rupees" / "percent" after a Gujarati number (5).** The listener marked both clips correct (#7 twice,
+    #77; news #23, #31); the readings credit only રૂપિયા / ટકા. Asked afterwards, the reviewer ruled "percent"
+    acceptable and "rupees" not ("બે હજાર નવસો" and "rupees don't go together"). So the scorer was right on the three
+    rupees pairs, and the readings were too strict on the two percent pairs.
+  - **Correct forms missing from the reviewed readings (2):** #74 times and #76 "વત્તા", both already in the post-hoc
+    list above.
+  - **STT spelling noise in other words (2):** news #33 ("પગાર" agreement), #55 ("પસ્કલ"/"પાસ્કલ").
+  - **A clear error under the 1-point tie (1):** in #22, Bulbul alone says "સાત વાગ્યે ત્રીસ મિનિટ વાગ્યે"; the listener
+    heard it, but in a long sentence it costs under 1 point of CER. Whole-sentence CER dilutes single errors.
+  - **Both clips wrong (1):** news #21, the banknote sentence; the listener said neither, the scorer ranks one above
+    the other.
+  - **Opposite verdicts (1):** news #38, "2.0" (see the audit above; the reviewer later ruled both wrong).
+  - **Unexplained (1):** #9, the listener marked only the as-is clip correct, but both transcripts read the numbers the
+    same, apart from "રૂપીઝ" in the as-is clip. STT may have missed something audible; not resolved.
+- **Post-hoc (not pre-registered):** with a Gujarati number + "પર્સેન્ટ"/"પરસેન્ટ" accepted (62 readings added,
+  `review/sensitivity_percent.py`), the two percent pairs become ties, and the results change as follows (reviewed
+  readings → + mixed percent, all voices; [results_reviewed/sensitivity_percent.md](results_reviewed/sensitivity_percent.md)):
+
+| Comparison | reviewed readings | + mixed percent |
+|---|---|---|
+| News, v0.1.1, percent | −4.32 [−7.38, −1.52] | **−0.16 [−0.61, +0.18]** |
+| News, v0.1.1, all 66 | −2.66 [−4.96, −0.37] | **−1.90 [−4.14, +0.29]** |
+| News, v0.1.0, all 66 | −2.61 [−4.90, −0.34] | −1.86 [−4.06, +0.31] |
+| Benchmark, v0.1.0 (held out), Numerics | −3.96 [−6.48, −1.80] | −2.75 [−4.76, −1.15] |
+| Benchmark, v0.1.0 (held out), all 81 | −0.27 [−1.58, +1.21] | +0.07 [−1.10, +1.47] |
+| Benchmark, v0.1.1, Numerics | −5.17 [−8.22, −2.48] | −3.96 [−6.73, −1.72] |
+| Benchmark, v0.1.1, all 81 | −3.15 [−4.83, −1.68] | −2.81 [−4.43, −1.42] |
+
+- **What this means.** If English "percent" is acceptable, as this listener says, gujnorm's percent rule changes
+  style, not correctness, and the news result is again borderline (about −1.9 pt, CI touching 0). The held-out
+  Numerics gain on the benchmark survives (−2.75 [−4.76, −1.15]). Whether "percent"
+  counts as an error is Sarvam's call; both versions are reported.
+
 ## Checks that apply to all results
 - **STT repeatability:** 552 of 558 clips (benchmark) and 778 of 783 (fresh) got identical transcripts on two separate
   verbatim passes.
@@ -233,7 +288,9 @@ without being shown which arm or voice produced anything ([review/](../review/))
   (the fresh test), `batch_stt.py` (batch STT),
   `translit.py` (English → Gujarati forms), `refs.py` (accepted readings), `score.py` (scoring).
 - **Review:** [review/](../review/) has the page builders, the answers, `reviewed_refs.py` (the reviewed readings) and
-  `apply_review.py`; `results_reviewed/` has the re-scored tables, every change, and the listening key.
+  `apply_review.py`; `results_reviewed/` has the re-scored tables, every change, and the listening key. The judge
+  check: `build_judge_check.py`, `score_judge_check.py` → `results_reviewed/judge_check.{json,md}`; the post-hoc
+  percent check: `sensitivity_percent.py` → `results_reviewed/sensitivity_percent.{json,md}`.
 - **Results:** `results/scores.json` holds every table, CI, permutation test, audit and sensitivity run, and the
   error-word counts for both versions. `results/clip_scores_verbatim*.json` has per-clip CER, keyed by benchmark
   sentence index. `results_fresh/` has the same for the fresh test, and `fresh/` holds its sentences and readings.
