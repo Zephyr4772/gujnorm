@@ -1,0 +1,462 @@
+{
+ "summary": {
+  "benchmark": {
+   "n": 15,
+   "agree": 7,
+   "agree_exact_tie": 5,
+   "table_listener_by_scorer": {
+    "gujnorm": {
+     "gujnorm": 1,
+     "tie": 1,
+     "raw": 0
+    },
+    "tie": {
+     "gujnorm": 5,
+     "tie": 6,
+     "raw": 1
+    },
+    "raw": {
+     "gujnorm": 0,
+     "tie": 1,
+     "raw": 0
+    }
+   },
+   "listener_gujnorm_only": 2,
+   "listener_raw_only": 1,
+   "listener_ties": 12,
+   "sign_test_p": 1.0,
+   "answers": {
+    "A": 2,
+    "B": 1,
+    "both": 12,
+    "neither": 0
+   }
+  },
+  "news": {
+   "n": 15,
+   "agree": 10,
+   "agree_exact_tie": 10,
+   "table_listener_by_scorer": {
+    "gujnorm": {
+     "gujnorm": 2,
+     "tie": 0,
+     "raw": 1
+    },
+    "tie": {
+     "gujnorm": 2,
+     "tie": 8,
+     "raw": 2
+    },
+    "raw": {
+     "gujnorm": 0,
+     "tie": 0,
+     "raw": 0
+    }
+   },
+   "listener_gujnorm_only": 3,
+   "listener_raw_only": 0,
+   "listener_ties": 12,
+   "sign_test_p": 0.25,
+   "answers": {
+    "A": 1,
+    "B": 2,
+    "both": 10,
+    "neither": 2
+   }
+  },
+  "pooled": {
+   "n": 30,
+   "agree": 17,
+   "agree_exact_tie": 15,
+   "table_listener_by_scorer": {
+    "gujnorm": {
+     "gujnorm": 3,
+     "tie": 1,
+     "raw": 1
+    },
+    "tie": {
+     "gujnorm": 7,
+     "tie": 14,
+     "raw": 3
+    },
+    "raw": {
+     "gujnorm": 0,
+     "tie": 1,
+     "raw": 0
+    }
+   },
+   "listener_gujnorm_only": 5,
+   "listener_raw_only": 1,
+   "listener_ties": 24,
+   "sign_test_p": 0.21875,
+   "answers": {
+    "A": 3,
+    "B": 3,
+    "both": 22,
+    "neither": 2
+   }
+  }
+ },
+ "pairs": [
+  {
+   "q": "J01",
+   "set": "news",
+   "i": 33,
+   "voice": "pooja_gu_conversational",
+   "answer": "both",
+   "listener": "tie",
+   "scorer": "raw",
+   "scorer_exact": "raw",
+   "cer_raw": 0.0,
+   "cer_gujnorm": 0.05128205128205128
+  },
+  {
+   "q": "J02",
+   "set": "benchmark",
+   "i": 26,
+   "voice": "pooja_gu_customer",
+   "answer": "both",
+   "listener": "tie",
+   "scorer": "tie",
+   "scorer_exact": "tie",
+   "cer_raw": 0.0,
+   "cer_gujnorm": 0.0
+  },
+  {
+   "q": "J03",
+   "set": "news",
+   "i": 9,
+   "voice": "pooja_gu_conversational",
+   "answer": "both",
+   "listener": "tie",
+   "scorer": "tie",
+   "scorer_exact": "tie",
+   "cer_raw": 0.01694915254237288,
+   "cer_gujnorm": 0.01694915254237288
+  },
+  {
+   "q": "J04",
+   "set": "benchmark",
+   "i": 28,
+   "voice": "bhavik_gu_conversation",
+   "answer": "both",
+   "listener": "tie",
+   "scorer": "tie",
+   "scorer_exact": "raw",
+   "cer_raw": 0.08868501529051988,
+   "cer_gujnorm": 0.09480122324159021
+  },
+  {
+   "q": "J05",
+   "set": "benchmark",
+   "i": 6,
+   "voice": "pooja_gu_conversational",
+   "answer": "both",
+   "listener": "tie",
+   "scorer": "tie",
+   "scorer_exact": "tie",
+   "cer_raw": 0.012195121951219513,
+   "cer_gujnorm": 0.012195121951219513
+  },
+  {
+   "q": "J06",
+   "set": "news",
+   "i": 31,
+   "voice": "pooja_gu_conversational",
+   "answer": "both",
+   "listener": "tie",
+   "scorer": "gujnorm",
+   "scorer_exact": "gujnorm",
+   "cer_raw": 0.19672131147540983,
+   "cer_gujnorm": 0.08196721311475409
+  },
+  {
+   "q": "J07",
+   "set": "news",
+   "i": 20,
+   "voice": "bhavik_gu_conversation",
+   "answer": "B",
+   "listener": "gujnorm",
+   "scorer": "gujnorm",
+   "scorer_exact": "gujnorm",
+   "cer_raw": 0.21875,
+   "cer_gujnorm": 0.03125
+  },
+  {
+   "q": "J08",
+   "set": "benchmark",
+   "i": 9,
+   "voice": "pooja_gu_conversational",
+   "answer": "B",
+   "listener": "raw",
+   "scorer": "tie",
+   "scorer_exact": "gujnorm",
+   "cer_raw": 0.06976744186046512,
+   "cer_gujnorm": 0.06395348837209303
+  },
+  {
+   "q": "J09",
+   "set": "news",
+   "i": 38,
+   "voice": "pooja_gu_conversational",
+   "answer": "B",
+   "listener": "gujnorm",
+   "scorer": "raw",
+   "scorer_exact": "raw",
+   "cer_raw": 0.07936507936507936,
+   "cer_gujnorm": 0.1111111111111111
+  },
+  {
+   "q": "J10",
+   "set": "benchmark",
+   "i": 7,
+   "voice": "bhavik_gu_conversation",
+   "answer": "both",
+   "listener": "tie",
+   "scorer": "gujnorm",
+   "scorer_exact": "gujnorm",
+   "cer_raw": 0.10309278350515463,
+   "cer_gujnorm": 0.07216494845360824
+  },
+  {
+   "q": "J11",
+   "set": "news",
+   "i": 62,
+   "voice": "bhavik_gu_conversation",
+   "answer": "both",
+   "listener": "tie",
+   "scorer": "tie",
+   "scorer_exact": "tie",
+   "cer_raw": 0.07142857142857142,
+   "cer_gujnorm": 0.07142857142857142
+  },
+  {
+   "q": "J12",
+   "set": "news",
+   "i": 42,
+   "voice": "bhavik_gu_conversation",
+   "answer": "both",
+   "listener": "tie",
+   "scorer": "tie",
+   "scorer_exact": "tie",
+   "cer_raw": 0.0,
+   "cer_gujnorm": 0.0
+  },
+  {
+   "q": "J13",
+   "set": "benchmark",
+   "i": 74,
+   "voice": "pooja_gu_customer",
+   "answer": "both",
+   "listener": "tie",
+   "scorer": "gujnorm",
+   "scorer_exact": "gujnorm",
+   "cer_raw": 0.5128205128205128,
+   "cer_gujnorm": 0.358974358974359
+  },
+  {
+   "q": "J14",
+   "set": "benchmark",
+   "i": 77,
+   "voice": "bhavik_gu_conversation",
+   "answer": "both",
+   "listener": "tie",
+   "scorer": "gujnorm",
+   "scorer_exact": "gujnorm",
+   "cer_raw": 0.24166666666666667,
+   "cer_gujnorm": 0.225
+  },
+  {
+   "q": "J15",
+   "set": "benchmark",
+   "i": 76,
+   "voice": "pooja_gu_conversational",
+   "answer": "both",
+   "listener": "tie",
+   "scorer": "raw",
+   "scorer_exact": "raw",
+   "cer_raw": 0.36879432624113473,
+   "cer_gujnorm": 0.3971631205673759
+  },
+  {
+   "q": "J16",
+   "set": "news",
+   "i": 45,
+   "voice": "pooja_gu_customer",
+   "answer": "both",
+   "listener": "tie",
+   "scorer": "tie",
+   "scorer_exact": "tie",
+   "cer_raw": 0.03508771929824561,
+   "cer_gujnorm": 0.03508771929824561
+  },
+  {
+   "q": "J17",
+   "set": "benchmark",
+   "i": 7,
+   "voice": "pooja_gu_customer",
+   "answer": "both",
+   "listener": "tie",
+   "scorer": "gujnorm",
+   "scorer_exact": "gujnorm",
+   "cer_raw": 0.09278350515463918,
+   "cer_gujnorm": 0.07216494845360824
+  },
+  {
+   "q": "J18",
+   "set": "news",
+   "i": 61,
+   "voice": "bhavik_gu_conversation",
+   "answer": "A",
+   "listener": "gujnorm",
+   "scorer": "gujnorm",
+   "scorer_exact": "gujnorm",
+   "cer_raw": 0.15151515151515152,
+   "cer_gujnorm": 0.015151515151515152
+  },
+  {
+   "q": "J19",
+   "set": "benchmark",
+   "i": 55,
+   "voice": "bhavik_gu_conversation",
+   "answer": "both",
+   "listener": "tie",
+   "scorer": "gujnorm",
+   "scorer_exact": "gujnorm",
+   "cer_raw": 0.022727272727272728,
+   "cer_gujnorm": 0.0
+  },
+  {
+   "q": "J20",
+   "set": "news",
+   "i": 0,
+   "voice": "pooja_gu_conversational",
+   "answer": "neither",
+   "listener": "tie",
+   "scorer": "tie",
+   "scorer_exact": "tie",
+   "cer_raw": 0.22857142857142856,
+   "cer_gujnorm": 0.22857142857142856
+  },
+  {
+   "q": "J21",
+   "set": "news",
+   "i": 33,
+   "voice": "bhavik_gu_conversation",
+   "answer": "both",
+   "listener": "tie",
+   "scorer": "tie",
+   "scorer_exact": "tie",
+   "cer_raw": 0.0,
+   "cer_gujnorm": 0.0
+  },
+  {
+   "q": "J22",
+   "set": "benchmark",
+   "i": 31,
+   "voice": "pooja_gu_customer",
+   "answer": "both",
+   "listener": "tie",
+   "scorer": "tie",
+   "scorer_exact": "tie",
+   "cer_raw": 0.027093596059113302,
+   "cer_gujnorm": 0.027093596059113302
+  },
+  {
+   "q": "J23",
+   "set": "news",
+   "i": 23,
+   "voice": "bhavik_gu_conversation",
+   "answer": "both",
+   "listener": "tie",
+   "scorer": "gujnorm",
+   "scorer_exact": "gujnorm",
+   "cer_raw": 0.12162162162162163,
+   "cer_gujnorm": 0.013513513513513514
+  },
+  {
+   "q": "J24",
+   "set": "news",
+   "i": 42,
+   "voice": "pooja_gu_customer",
+   "answer": "both",
+   "listener": "tie",
+   "scorer": "tie",
+   "scorer_exact": "tie",
+   "cer_raw": 0.0,
+   "cer_gujnorm": 0.0
+  },
+  {
+   "q": "J25",
+   "set": "news",
+   "i": 43,
+   "voice": "bhavik_gu_conversation",
+   "answer": "both",
+   "listener": "tie",
+   "scorer": "tie",
+   "scorer_exact": "tie",
+   "cer_raw": 0.0125,
+   "cer_gujnorm": 0.0125
+  },
+  {
+   "q": "J26",
+   "set": "benchmark",
+   "i": 6,
+   "voice": "pooja_gu_customer",
+   "answer": "both",
+   "listener": "tie",
+   "scorer": "tie",
+   "scorer_exact": "tie",
+   "cer_raw": 0.012195121951219513,
+   "cer_gujnorm": 0.012195121951219513
+  },
+  {
+   "q": "J27",
+   "set": "benchmark",
+   "i": 22,
+   "voice": "bhavik_gu_conversation",
+   "answer": "A",
+   "listener": "gujnorm",
+   "scorer": "tie",
+   "scorer_exact": "raw",
+   "cer_raw": 0.043137254901960784,
+   "cer_gujnorm": 0.047058823529411764
+  },
+  {
+   "q": "J28",
+   "set": "benchmark",
+   "i": 31,
+   "voice": "bhavik_gu_conversation",
+   "answer": "both",
+   "listener": "tie",
+   "scorer": "tie",
+   "scorer_exact": "raw",
+   "cer_raw": 0.024630541871921183,
+   "cer_gujnorm": 0.03201970443349754
+  },
+  {
+   "q": "J29",
+   "set": "benchmark",
+   "i": 15,
+   "voice": "pooja_gu_conversational",
+   "answer": "A",
+   "listener": "gujnorm",
+   "scorer": "gujnorm",
+   "scorer_exact": "gujnorm",
+   "cer_raw": 0.16417910447761194,
+   "cer_gujnorm": 0.0
+  },
+  {
+   "q": "J30",
+   "set": "news",
+   "i": 21,
+   "voice": "pooja_gu_conversational",
+   "answer": "neither",
+   "listener": "tie",
+   "scorer": "raw",
+   "scorer_exact": "raw",
+   "cer_raw": 0.1935483870967742,
+   "cer_gujnorm": 0.3709677419354839
+  }
+ ]
+}
